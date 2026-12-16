@@ -25,7 +25,7 @@ git clone git@github.com:conflux-fans/conflux-scaffold-nft-example.git
 yarn install
 ```
 
-在`conflux-scaffold-nft-example`的文件夹目录中，您将看到一个类似于典型 Conflux Scaffold 仓库的文件夹结构。 然而，hardhat文件夹中包含一个叫做"ConfluxNFT.sol"的新合约，它导入了很多openzepplin合约。
+在`conflux-scaffold-nft-example`的文件夹目录中，您将看到一个类似于典型 Conflux Scaffold 仓库的文件夹结构。然而，hardhat文件夹中包含一个叫做"ConfluxNFT.sol"的新合约，它导入了很多openzepplin合约。
 
 The [openzepplin wizard](https://wizard.openzeppelin.com/#erc721)是一个很有用的网站，可以帮助你组合NFT 合约代码，但最好从 hardhat 文件夹中的 node_modules 库中查看这些库，并审查 Solidity 合约中使用的函数。 Once you have compiled and deployed the contract, review the debugger section in the frontend to see if the contract is constructed to your purposes.
 
@@ -33,7 +33,7 @@ The [openzepplin wizard](https://wizard.openzeppelin.com/#erc721)是一个很有
 yarn chain
 ```
 
-设置好hardhat链之后，打开一个新的终端。 您可以测试您的智能合约然后部署它
+设置好hardhat链之后，打开一个新的终端。您可以测试您的智能合约然后部署它
 
 ```bash
 yarn deploy
@@ -62,16 +62,16 @@ npx hardhat verify --network confluxESpaceTestnet [Contract Address]
 The added instructions onto hardhat are in the packages/hardhat/hardhat.config.ts file where etherscan is adjusted to include the block explorer url.
 
 :::note
-合约的部署者及所有者可以通过将 `./packages/hardhat/.env.example` 重命名为 `./packages/hardhat/.env` ，并在 DEPLOYER_PRIVATE_KEY= 中放入您的私钥来更改。 然而，默认使用一个默认的“公开”私钥用于 hardhat 测试目的。
+合约的部署者及所有者可以通过将 `./packages/hardhat/.env.example` 重命名为 `./packages/hardhat/.env` ，并在 DEPLOYER_PRIVATE_KEY= 中放入您的私钥来更改。然而，默认使用一个默认的“公开”私钥用于 hardhat 测试目的。
 :::
 
-一旦您部署了合约，您可以启动您的前端来查看它是如何与合约进行交互的。 您应该能看到类似于以下的界面。 合约调试页面类似于其他网页端部署应用，如 Remix。
+一旦您部署了合约，您可以启动您的前端来查看它是如何与合约进行交互的。您应该能看到类似于以下的界面。合约调试页面类似于其他网页端部署应用，如 Remix。
 
 ![Front-end](../img/Home.png)
 
 ## 前端
 
-一旦您把前端搭建好了，就可以尝试铸造一个NFT。 您应该能够在前端看到以下内容被铸造出来。
+一旦您把前端搭建好了，就可以尝试铸造一个NFT。您应该能够在前端看到以下内容被铸造出来。
 
 ![Minting NFT](../img/NFTExample.png)
 
@@ -86,7 +86,7 @@ You will see that the interaction with the contract is similar to Conflux Scaffo
 
 NFT 要上传到 IPFS 的实际元数据包含在conflux-scaffold-nft-example/packages/nextjs/utils/simpleNFT/nftsMetadata.json文件中。
 
-每当铸造一个代币时，智能合约中的代币计数器会增加 1，tokenURI 会查看 JSON 文件，找到将要添加到 IPFS 和智能合约的 NFT 元数据。 该仓库提供了一个默认的 IPFS，您可以用于测试目的发布用于铸造 NFT的元数据。
+每当铸造一个代币时，智能合约中的代币计数器会增加 1，tokenURI 会查看 JSON 文件，找到将要添加到 IPFS 和智能合约的 NFT 元数据。该仓库提供了一个默认的 IPFS，您可以用于测试目的发布用于铸造 NFT的元数据。
 
 其他使用 Conflux Scaffold 的示例（并且需要对任何修订的合约名称进行修改）可以在以下前端页面中找到：
 
@@ -99,7 +99,7 @@ In each of these pages, the contract instance is set up to either read or write 
 
 ## 在 Vercel 上部署应用
 
-就是这样！ 一旦您已经准备好智能合约和前端，您就可以开始部署您的应用了。 在前端的 /packages/nextjs/scaffold.config.ts 文件中，如果您不再使用 hardhat 进行测试，并希望与部署在 Conflux eSpace 或 Conflux Testnet 上的合约进行交互，请移除 chains.hardhat。
+就是这样！一旦您已经准备好智能合约和前端，您就可以开始部署您的应用了。在前端的 /packages/nextjs/scaffold.config.ts 文件中，如果您不再使用 hardhat 进行测试，并希望与部署在 Conflux eSpace 或 Conflux Testnet 上的合约进行交互，请移除 chains.hardhat。
 
 ```bash
 yarn vercel
