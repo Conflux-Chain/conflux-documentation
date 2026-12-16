@@ -17,15 +17,15 @@ keywords:
 tags: [ Tokenomics ]
 ---
 
-Conflux 的经济模型旨在鼓励用户参与和网络发展，同时确保技术的稳定性。 一个精心设计的经济模型对于一个去中心化的系统有效运行是必不可少的。 Blockchain technology establishes trust and promotes efficient relationships among cooperators, accelerating the transfer of value.
+Conflux 的经济模型旨在鼓励用户参与和网络发展，同时确保技术的稳定性。一个精心设计的经济模型对于一个去中心化的系统有效运行是必不可少的。 Blockchain technology establishes trust and promotes efficient relationships among cooperators, accelerating the transfer of value.
 
 ## Conflux Economic Model Overview
 
 ### 关键要素
 
-**1. Value System:** Public blockchain systems require tokens to serve as a measurable unit with economic value. 代币明确了资产所有权，并作为价值互动的交易媒介。 代币也与存储资源相关联，并可以作为长期激励分配。
+**1. Value System:** Public blockchain systems require tokens to serve as a measurable unit with economic value. 代币明确了资产所有权，并作为价值互动的交易媒介。代币也与存储资源相关联，并可以作为长期激励分配。
 
-**2. Governance Rules:** Governance rules involve the distribution and use of tokens, as well as their economic impact under different conditions. 代币可以作为利息分配给用户，或者作为区块奖励分配给矿工。 代币也可以兑换成法定货币或其他数字货币。
+**2. Governance Rules:** Governance rules involve the distribution and use of tokens, as well as their economic impact under different conditions. 代币可以作为利息分配给用户，或者作为区块奖励分配给矿工。代币也可以兑换成法定货币或其他数字货币。
 
 **3. Community Collaboration:** Blockchain systems should be "open to everyone and beneficial to all participants." 所有用户都有权无障碍地进入系统，成为股东，为系统的建设做出贡献，并从自己的努力中受益。
 
