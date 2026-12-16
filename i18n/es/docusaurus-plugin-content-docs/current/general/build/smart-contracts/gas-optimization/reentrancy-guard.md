@@ -13,12 +13,7 @@ keywords:
   - ReentrancyGuardBool
   - ReentrancyGuardUint01
   - ReentrancyGuardUint12
-tags:
-  [
-    Reentrancy Guard,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Reentrancy Guard, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Low-Cost Reentrancy Guard
