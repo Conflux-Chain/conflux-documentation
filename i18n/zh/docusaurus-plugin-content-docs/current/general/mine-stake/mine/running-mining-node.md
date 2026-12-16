@@ -89,7 +89,7 @@ conflux
 
 ## 运行 GPU 挖矿程序
 
-Conflux GPU 挖矿程序 **cfxmine** 需要与 Conflux 全节点程序一起运行。 按照以下步骤：
+Conflux GPU 挖矿程序 **cfxmine** 需要与 Conflux 全节点程序一起运行。按照以下步骤：
 
 - 在命令提示符（cmd）中打开 **run** 可执行文件所在的目录，并启动全节点，请按照以下步骤操作：
 
@@ -157,7 +157,7 @@ conflux
 
 ## 运行 GPU 挖矿程序
 
-Conflux GPU 挖矿程序 **cfxmine** 需要与 Conflux 全节点程序一起运行。 按照以下步骤：
+Conflux GPU 挖矿程序 **cfxmine** 需要与 Conflux 全节点程序一起运行。按照以下步骤：
 
 - 在 Bash（或任何符合 POSIX 标准的 Shell）中，启动全节点，请按照以下步骤操作：
 
