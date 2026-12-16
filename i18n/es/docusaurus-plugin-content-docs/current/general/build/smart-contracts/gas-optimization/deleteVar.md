@@ -11,12 +11,7 @@ keywords:
   - ResetVariable
   - gas-costs
   - comparison
-tags:
-  [
-    ResetVariable,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ ResetVariable, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # ResetVariable
