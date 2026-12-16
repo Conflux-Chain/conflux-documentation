@@ -87,13 +87,13 @@ Conflux 应用就安装成功了。
 
 **5.** 在Fluent中，在右上角打开菜单并选择“帐户管理”。
 
-**6.** 点击"添加"并选择"硬件钱包"。 仔细阅读说明并点击"开始连接"。
+**6.** 点击"添加"并选择"硬件钱包"。仔细阅读说明并点击"开始连接"。
 
 **7.** 在“连接你的Ledger”页面上，点击"连接"。
 
-**8.** 一个浏览器弹出窗口将会说"Fluent Wallet想要进行连接"。 从列表中选择您的Ledger设备，然后点击“连接”。
+**8.** 一个浏览器弹出窗口将会说"Fluent Wallet想要进行连接"。从列表中选择您的Ledger设备，然后点击“连接”。
 
-**9.** 几秒后，“选择地址”页面会在Fluent Wallet显示。 选择一个或多个您想要导入到 Fluent 的账户，然后点击“导入”。
+**9.** 几秒后，“选择地址”页面会在Fluent Wallet显示。选择一个或多个您想要导入到 Fluent 的账户，然后点击“导入”。
 
 您的账户现在已经可在 Fluent 中使用，名称为 "LedgerNanoS-1"（或类似名称）。
 
@@ -125,9 +125,9 @@ Conflux 应用就安装成功了。
 
 **8.** 您的Ledger设备将显示“审核交易”。 **Carefully review the transaction amount and recipient address** by repeatedly pressing the right button on your device.
 
-**9.** 如果一切看起来正确，请在"接受并发送"界面上同时按下两个按钮以批准交易。 否则，按“拒绝”界面上的两个按钮来拒绝交易。
+**9.** 如果一切看起来正确，请在"接受并发送"界面上同时按下两个按钮以批准交易。否则，按“拒绝”界面上的两个按钮来拒绝交易。
 
-交易被批准后，它现在已被签名并发送到Conflux网络。 您可以在 Fluent 中看到交易状态。 If you click on "History", then click on the arrow icon at the top right corner of your transaction, you can see more details on [Conflux Scan](https://confluxscan.org).
+交易被批准后，它现在已被签名并发送到Conflux网络。您可以在 Fluent 中看到交易状态。 If you click on "History", then click on the arrow icon at the top right corner of your transaction, you can see more details on [Conflux Scan](https://confluxscan.org).
 
 ![Ledger](./img/send-tx-using-ledger.jpg)
 
@@ -202,8 +202,8 @@ You can import accounts from your Ledger device into your MetaMask wallet by fol
 4. Navigate to the Ethereum app on your device and press both buttons to open it.
 5. In MetaMask, navigate to "Account", "Add Wallet" and "Add a hardware wallet".
 6. 选择"Ledger"并点击"继续"。
-7. 您将看到一个浏览器弹出窗口，上面显示着 "MetaMask 希望连接到 HID 设备"。 从列表中选择您的Ledger设备，然后点击“连接”。
-8. 几秒钟后，MetaMask会显示“选择账户”页面。 请选择您想要导入到 MetaMask 的一个或多个账户，然后点击“解锁”。
+7. 您将看到一个浏览器弹出窗口，上面显示着 "MetaMask 希望连接到 HID 设备"。从列表中选择您的Ledger设备，然后点击“连接”。
+8. 几秒钟后，MetaMask会显示“选择账户”页面。请选择您想要导入到 MetaMask 的一个或多个账户，然后点击“解锁”。
 9. 你的账户现在可以在 MetaMask 中看到，显示为 "Ledger 1"。
 
 
@@ -224,8 +224,8 @@ Assuming your account on the Ledger device has some CFX tokens, the steps below 
 7. 在“金额”下，输入要转移的 CFX 数量，然后单击“下一步”。
 8. 仔细检查交易详情，然后点击“确认”。
 9. 您的Ledger设备现在将显示“审核交易”。 **Carefully review the transaction amount and recipient address** by repeatedly pressing the right button on your device.
-10. 如果所有信息都正确，请按下“接受并发送”屏幕上的两个按钮以批准交易。 否则，按“拒绝”界面上的两个按钮来拒绝交易。
-11. 交易被批准后，它现在已被签名并发送到Conflux网络。 你可以在 MetaMask 中查看交易状态。 If you click on the transaction and click "View on block explorer", you can see more details on [Conflux Scan](https://evm.confluxscan.org).
+10. 如果所有信息都正确，请按下“接受并发送”屏幕上的两个按钮以批准交易。否则，按“拒绝”界面上的两个按钮来拒绝交易。
+11. 交易被批准后，它现在已被签名并发送到Conflux网络。你可以在 MetaMask 中查看交易状态。 If you click on the transaction and click "View on block explorer", you can see more details on [Conflux Scan](https://evm.confluxscan.org).
 
 #### 接收加密资产
 
