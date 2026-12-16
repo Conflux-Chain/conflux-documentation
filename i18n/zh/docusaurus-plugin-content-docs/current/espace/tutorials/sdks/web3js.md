@@ -16,14 +16,14 @@ Web3.py 和 Web3.js 是一组库，通过 HTTP、IPC 或 WebSocket 通信协议�
 
 ## 初始化项目
 
-首先，创建一个目录，用于存储本指南中生成的所有相关文件。 使用以下命令执行此任务：
+首先，创建一个目录，用于存储本指南中生成的所有相关文件。使用以下命令执行此任务：
 
 ```shell
 mkdir web3-examples && cd web3-examples 
 
 ```
 
-为了成功实现接下来的部分，您需要安装Web3库和Solidity编译器。 执行以下命令来获取这两个包：
+为了成功实现接下来的部分，您需要安装Web3库和Solidity编译器。执行以下命令来获取这两个包：
 
 ```shell
 npm install web3 solc@0.8.0 
@@ -50,12 +50,11 @@ const web3 = new Web3('RPC-API-ENDPOINT-HERE');
 
 ## 发送交易并检查余额
 
-本节中，您将学习如何创建两个脚本，以便在两个账户之间发送交易。 第一个脚本将用于检查交易前后账户的余额。 第二个脚本将实际发送交易。
+本节中，您将学习如何创建两个脚本，以便在两个账户之间发送交易。第一个脚本将用于检查交易前后账户的余额。第二个脚本将实际发送交易。
 
 ### 检查余额
 
-要检查交易前后的账户余额，您只需要创建一个文件。
-您可以通过执行以下命令开始创建一个balances.js文件：
+要检查交易前后的账户余额，您只需要创建一个文件。您可以通过执行以下命令开始创建一个balances.js文件：
 
 ```shell
 
@@ -172,7 +171,7 @@ contract Incrementer {
 } 
 ```
 
-当合约部署时，构造函数执行并将起始值赋给存储在区块链上的numericVal变量(默认值为0)。 通过调用increaseVal函数，会将提供的_inputVal添加到现有值上。 请注意，执行此函数需要发送交易，这会更改存储的数据。 最后，resetVal函数将存储的值重新赋为零。
+当合约部署时，构造函数执行并将起始值赋给存储在区块链上的numericVal变量(默认值为0)。通过调用increaseVal函数，会将提供的_inputVal添加到现有值上。请注意，执行此函数需要发送交易，这会更改存储的数据。最后，resetVal函数将存储的值重新赋为零。
 
 ### 编译合约
 
@@ -263,9 +262,9 @@ deploy();
 
 ## 调用方法
 
-When you interact with a contract through call methods, the contract's storage remains unchanged. 这意味着不需要发送交易。 相反，调用方法只是简单地读取部署合约的各种存储变量。 To create a script for this purpose, start by creating a file named get.js. Then, import the ABI, set up the Web3 provider, and define the account_from, including the private_key, which is required to sign the transaction.
+When you interact with a contract through call methods, the contract's storage remains unchanged. 这意味着不需要发送交易。相反，调用方法只是简单地读取部署合约的各种存储变量。 To create a script for this purpose, start by creating a file named get.js. Then, import the ABI, set up the Web3 provider, and define the account_from, including the private_key, which is required to sign the transaction.
 
-Note that this is only for example purposes, and you should never store your private keys in a JS file. 之后，使用web3.eth.contract函数创建一个合约实例，并传入已部署合约的ABI和地址。 最后，使用合约实例调用number函数。
+Note that this is only for example purposes, and you should never store your private keys in a JS file. 之后，使用web3.eth.contract函数创建一个合约实例，并传入已部署合约的ABI和地址。最后，使用合约实例调用number函数。
 
 ```javascript
 const { abi } = require('./compile'); 
