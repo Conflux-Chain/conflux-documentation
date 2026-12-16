@@ -12,12 +12,7 @@ keywords:
   - delegatecall
   - MulticallRouter
   - Foundry
-tags:
-  [
-    Multicall in Router,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Multicall in Router, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Implement multicall in router-like contracts
