@@ -36,8 +36,7 @@ keywords:
 
 Conflux eSpace 是 Conflux 的一个**完全兼容 EVM** 的空间（链），它独立于 [Core](../core/Overview.md) space，且与以太坊相比，具有更低的 gasFee 和更高的 TPS。
 
-eSpace 为**开发者**和**普通用户**提供的体验与以太坊相同。 以太坊的 dApps 可以直接部署到 eSpace，无需任何修改。
-以太坊的开发工具（Remix、Hardhat、Foundry 等）、SDK（ethers.js、viem、web3.py）、钱包（Metamask、Taho）和服务（TheGraph）可以在 eSpace 中直接使用。
+eSpace 为**开发者**和**普通用户**提供的体验与以太坊相同。以太坊的 dApps 可以直接部署到 eSpace，无需任何修改。以太坊的开发工具（Remix、Hardhat、Foundry 等）、SDK（ethers.js、viem、web3.py）、钱包（Metamask、Taho）和服务（TheGraph）可以在 eSpace 中直接使用。
 
 ## 用户指南
 
