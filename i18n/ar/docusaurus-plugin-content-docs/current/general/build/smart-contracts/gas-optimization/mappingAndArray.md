@@ -11,12 +11,7 @@ keywords:
   - storage-efficiency
   - UseMapping
   - UseArray
-tags:
-  [
-    Mapping vs Dynamic Array,
-    Gas Optimization,
-    Smart Contracts
-  ]
+tags: [ Mapping vs Dynamic Array, Gas Optimization, Smart Contracts ]
 ---
 
 # Mapping vs Dynamic Array
