@@ -36,7 +36,7 @@ For a new integration, follow Reown's [upgrade guide](https://docs.reown.com/app
 
 ## 第 1 步：设置你的React项目
 
-如果你尚未创建React项目，请首先设置一个。 如果你已经有一个现有的项目，则可以跳过此步骤。
+如果你尚未创建React项目，请首先设置一个。如果你已经有一个现有的项目，则可以跳过此步骤。
 
 ```bash
 npx create-react-app web3modal-conflux-react
@@ -189,4 +189,4 @@ export default App;
 
 ```
 
-按照上面的步骤，你已经将 Web3Modal 集成到了你的React应用中。 这将使用户能够通过Web3Modal连接他们的钱包，并使用Wagmi和React查询与Conflux eSpace交互。 你现在可以继续开发你的应用程序，添加更多功能。
+按照上面的步骤，你已经将 Web3Modal 集成到了你的React应用中。这将使用户能够通过Web3Modal连接他们的钱包，并使用Wagmi和React查询与Conflux eSpace交互。你现在可以继续开发你的应用程序，添加更多功能。
