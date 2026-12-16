@@ -2,33 +2,15 @@
 title: 概览
 sidebar_position: 0
 displayed_sidebar: generalSidebar
-keywords:
-  [
-    Conflux Network,
-    node operation,
-    decentralization,
-    PoW mining,
-    PoS staking,
-    RPC node,
-    Conflux-rust,
-    client software,
-    network security,
-    transaction validation,
-    block verification,
-    node types,
-    node setup,
-    node configuration,
-    snapshot tool,
-    troubleshooting
-  ]
+keywords: [ Conflux Network, node operation, decentralization, PoW mining, PoS staking, RPC node, Conflux-rust, client software, network security, transaction validation, block verification, node types, node setup, node configuration, snapshot tool, troubleshooting ]
 tags: [ node ]
 ---
 
-Conflux是一组运行着特定软件的计算机（即节点）组成的分布式网络，该软件用于验证区块和交易数据。 该软件必须在你的计算机或服务器上运行，以将其转变为Conflux节点。
+Conflux是一组运行着特定软件的计算机（即节点）组成的分布式网络，该软件用于验证区块和交易数据。该软件必须在你的计算机或服务器上运行，以将其转变为Conflux节点。
 
-"节点"是任何一个Conflux客户端软件实例，它连接到其他同样运行Conflux软件的计算机，形成一个网络。 客户端是Conflux的一种实现，可以根据协议规则验证数据并保持网络安全。
+"节点"是任何一个Conflux客户端软件实例，它连接到其他同样运行Conflux软件的计算机，形成一个网络。客户端是Conflux的一种实现，可以根据协议规则验证数据并保持网络安全。
 
-[Conflux-rust](https://github.com/conflux-chain/conflux-rust)是由Conflux基金会开发的用Rust语言实现的高性能Conflux协议客户端。 它是Conflux网络的核心组件，负责验证区块和交易数据。
+[Conflux-rust](https://github.com/conflux-chain/conflux-rust)是由Conflux基金会开发的用Rust语言实现的高性能Conflux协议客户端。它是Conflux网络的核心组件，负责验证区块和交易数据。
 
 如果你希望**为Conflux网络的去中心化**做出贡献，参与**PoW挖矿，PoS质押**，或设置**自己的RPC节点**，你需要运行一个Conflux节点。
 
