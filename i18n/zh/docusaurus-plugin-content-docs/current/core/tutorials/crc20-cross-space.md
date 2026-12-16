@@ -22,7 +22,7 @@ keywords:
 tags: [ CRC20, Cross-Space ]
 ---
 
-本教程指导开发者将任意 CRC20 代币从 Core Space 转移到 eSpace，目标是将 Core Space 上发行的 CRC20 代币 (A) 转换为 eSpace 中的 ERC20 代币 (eA)。 目前，如果在 eSpace 中没有对应的代币，则无法直接使用官方的 [Cross Space 桥接功能](https://confluxhub.io/espace-bridge/cross-space) 。
+本教程指导开发者将任意 CRC20 代币从 Core Space 转移到 eSpace，目标是将 Core Space 上发行的 CRC20 代币 (A) 转换为 eSpace 中的 ERC20 代币 (eA)。目前，如果在 eSpace 中没有对应的代币，则无法直接使用官方的 [Cross Space 桥接功能](https://confluxhub.io/espace-bridge/cross-space) 。
 
 ![Can not cross space](./imgs/cross-space/cannot-cross-space.jpg)
 在开始 Space 之间的桥接操作前，让我们回顾几个与跨空间桥接相关的关键合约：
@@ -41,7 +41,7 @@ tags: [ CRC20, Cross-Space ]
 
 ### 第 1 步：在 eSpace 注册 coreSpace 的 ERC20 代币
 
-首先，在 coreSpace 上的 BeaconProxy 代理合约中调用 `registerMetadata` 方法(写成 Proxy 的形式)，并指定代币地址 `Address_A`。 这个函数调用了 crossSpaceCall 合约以执行跨空间操作，将 A 合约在 EVM 空间中进行注册。 代码如下所示：
+首先，在 coreSpace 上的 BeaconProxy 代理合约中调用 `registerMetadata` 方法(写成 Proxy 的形式)，并指定代币地址 `Address_A`。这个函数调用了 crossSpaceCall 合约以执行跨空间操作，将 A 合约在 EVM 空间中进行注册。代码如下所示：
 
 ![call the registerMetadata method](./imgs/cross-space/call-beacon-proxy-core.jpg)
 
@@ -67,7 +67,7 @@ tags: [ CRC20, Cross-Space ]
 
 ### 第 4 步：更新 Logo 以及代币标签
 
-转移到 eSpace 后，代币会缺少 logo 以及标签信息。 这可能需要通过公告合约(Announcement contract)进行正式的广播。
+转移到 eSpace 后，代币会缺少 logo 以及标签信息。这可能需要通过公告合约(Announcement contract)进行正式的广播。
 
 ![add logo](./imgs/cross-space/add-logo.jpg)
 
@@ -77,6 +77,6 @@ tags: [ CRC20, Cross-Space ]
 
 ![default display](./imgs/cross-space/default-display.png)
 
-ConfluxHub 的前端代码托管在 [conflux-dapps](https://github.com/Conflux-Chain/conflux-dapps) 仓库中。 您可以通过修改位于 (dapps/cross-space/src/components/TokenList/tokenListStore.ts)中 [innerTokenListUrl] 参数的来自定义您自己的代币列表版本，然后进行部署。
+ConfluxHub 的前端代码托管在 [conflux-dapps](https://github.com/Conflux-Chain/conflux-dapps) 仓库中。您可以通过修改位于 (dapps/cross-space/src/components/TokenList/tokenListStore.ts)中 [innerTokenListUrl] 参数的来自定义您自己的代币列表版本，然后进行部署。
 
 ![community default display](./imgs/cross-space/fanscoin-bridge.png)
