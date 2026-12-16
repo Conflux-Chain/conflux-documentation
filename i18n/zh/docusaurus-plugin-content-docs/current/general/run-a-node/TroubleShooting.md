@@ -3,25 +3,7 @@ title: Trouble Shooting
 sidebar_position: 14
 description: How to solve common problems
 displayed_sidebar: generalSidebar
-keywords:
-  [
-    Conflux Network,
-    troubleshooting,
-    node operation,
-    非法指令,
-    GLIBC,
-    data corruption,
-    pos_key 密码,
-    Docker issues,
-    Mac compatibility,
-    Windows issues,
-    node crash,
-    peer connection,
-    node synchronization,
-    error logs,
-    testnet synchronization,
-    mempool broadcast
-  ]
+keywords: [ Conflux Network, troubleshooting, node operation, 非法指令, GLIBC, data corruption, pos_key 密码, Docker issues, Mac compatibility, Windows issues, node crash, peer connection, node synchronization, error logs, testnet synchronization, mempool broadcast ]
 tags: [ node ]
 ---
 
@@ -29,15 +11,15 @@ tags: [ node ]
 
 ### Linux: illegal instruction？
 
-如果在使用官方提供的二进制文件启动节点时遇到 'illegal instruction' 错误，这表明您的CPU指令集与编译二进制文件时使用的指令集不匹配。 您可以尝试从发布页面下载兼容版本或自行编译。
+如果在使用官方提供的二进制文件启动节点时遇到 'illegal instruction' 错误，这表明您的CPU指令集与编译二进制文件时使用的指令集不匹配。您可以尝试从发布页面下载兼容版本或自行编译。
 
 ### Linux: GLIBC_2.27 not found？
 
-Conflux二进制文件依赖于 **glibc** 库。 如果系统未安装该库，或者安装的版本**过低**，您可能会遇到此错误。
+Conflux二进制文件依赖于 **glibc** 库。如果系统未安装该库，或者安装的版本**过低**，您可能会遇到此错误。
 
 ### kvdb_rocksdb - DB has been previously marked as corrupted, attempting repair
 
-这个错误发生是因为节点的数据文件已损坏，无法启动。 在这种情况下，您可以尝试删除数据目录，让节点重新同步数据。
+这个错误发生是因为节点的数据文件已损坏，无法启动。在这种情况下，您可以尝试删除数据目录，让节点重新同步数据。
 
 如果您想快速启动节点，可以直接下载节点数据快照，解压并启动节点。
 
@@ -51,13 +33,13 @@ Conflux二进制文件依赖于 **glibc** 库。 如果系统未安装该库，�
 
 `failed to start full client: Os { code: 6, kind: Uncategorized, message: "No such device or address" }`
 
-使用Docker启动节点时可能出现这个错误。 节点尝试从标准输入读取 pos_key 密码，如果无法读取，则返回错误。 在这种情况下，您可以在配置文件中配置密码，或将其设置为环境变量。
+使用Docker启动节点时可能出现这个错误。节点尝试从标准输入读取 pos_key 密码，如果无法读取，则返回错误。在这种情况下，您可以在配置文件中配置密码，或将其设置为环境变量。
 
 ### Mac System Symbol not found
 
 ![](./imgs/mac-os-version-too-low.png)
 
-如果出现这种情况，表明宿主系统的版本过低。 目前，只支持macOS 12或以上的系统。
+如果出现这种情况，表明宿主系统的版本过低。目前，只支持macOS 12或以上的系统。
 
 此外，在Mac上运行节点程序时，重要的是根据您电脑的架构选择正确的处理器版本。 M1和x86版本不可互换。
 
@@ -69,7 +51,7 @@ Conflux二进制文件依赖于 **glibc** 库。 如果系统未安装该库，�
 
 ### 节点在启动后不久崩溃。
 
-如果这个问题发生在Linux系统上，可能是由于启动账户权限不足。 您可以尝试以sudo模式启动。
+如果这个问题发生在Linux系统上，可能是由于启动账户权限不足。您可以尝试以sudo模式启动。
 
 ## 节点数据同步问题及其解决方法：
 
@@ -128,24 +110,24 @@ cfxcore::con - construct_pivot_state: index 30774 height 86370774 compute_epoch 
 1. 节点机器上的磁盘空间不足。
 2. 网络问题，如进出带宽不足（推荐至少5M）。
 3. Linux最大文件打开限制设置不够高（ulimit -n 10000）。
-4. 配置文件指定不正确；没有正确的配置文件设置，无法定位启动节点，导致数据同步问题。 (当通过 Docker 和 挂载目录 启动时，很容易忘记指定配置文件。)
-5. 检查节点的运行日志是否有任何错误。 （通过 start.sh 启动时，错误信息存储在 stderr.txt 中。）
+4. 配置文件指定不正确；没有正确的配置文件设置，无法定位启动节点，导致数据同步问题。(当通过 Docker 和 挂载目录 启动时，很容易忘记指定配置文件。)
+5. 检查节点的运行日志是否有任何错误。（通过 start.sh 启动时，错误信息存储在 stderr.txt 中。）
 
-如果检查了上述所有问题都不存在，但节点的 **latest epoch** 没有增加，那么节点可能正常运行但正在执行其他任务，如创建检查点。 在这种情况下，建议观察一段时间，因为这种情况可能持续数小时甚至数十小时。
+如果检查了上述所有问题都不存在，但节点的 **latest epoch** 没有增加，那么节点可能正常运行但正在执行其他任务，如创建检查点。在这种情况下，建议观察一段时间，因为这种情况可能持续数小时甚至数十小时。
 
 ### 重启节点后，纪元高度保持不变？
 
-重启节点后，可能会 era 检查点进行状态重建操作。 这个过程需要较长时间，从半小时到几小时不等。 请耐心等待。
+重启节点后，可能会 era 检查点进行状态重建操作。这个过程需要较长时间，从半小时到几小时不等。请耐心等待。
 
 ### 重启后同步为何需要较长时间？
 
-重启节点后，它会从上一个检查点同步数据并重放区块数据。 所需时间根据距离上一个检查点的距离而异。 之后，它将开始从最新区块同步。
+重启节点后，它会从上一个检查点同步数据并重放区块数据。所需时间根据距离上一个检查点的距离而异。之后，它将开始从最新区块同步。
 
 这是正常现象，通常会花费几分钟到十多分钟的时间。
 
 ### 为什么区块高度停止增长？
 
-如果区块高度停止增长，您可以检查日志或终端以确定是否有任何错误。 如果没有错误，最有可能是由于网络原因，您可以尝试重启节点。
+如果区块高度停止增长，您可以检查日志或终端以确定是否有任何错误。如果没有错误，最有可能是由于网络原因，您可以尝试重启节点。
 
 ### 如何检查错误日志？
 
@@ -215,8 +197,8 @@ This error is caused by the system API returning a system time that is set backw
 
 INFO Background Snapshot cfx_storage: - COW copy failed, check file system support. Command "cp" "-R" "--reflink=always"
 
-这些消息是提示，表明机器的文件系统不支持写时复制（COW）功能。 这不会影响节点的操作。 如果机器支持COW，可以帮助提高节点性能。
+这些消息是提示，表明机器的文件系统不支持写时复制（COW）功能。这不会影响节点的操作。如果机器支持COW，可以帮助提高节点性能。
 
 ### WARN  Socket IO Worker #2  cfxcore::tra - an unexecuted tx is garbage-collected.
 
-过多的交易在交易池中会导致池中的交易被回收。 这不会影响节点的正常运行。
+过多的交易在交易池中会导致池中的交易被回收。这不会影响节点的正常运行。
