@@ -21,7 +21,7 @@ tags: [ Denial of Service, Security, 智能合约 ]
 
 你可以在[解析：AKUTARS NFT事件(2022年4月)](https://www.halborn.com/blog/post/explained-the-akutars-nft-incident-april-2022)中找到更多详细信息。
 
-在Web2环境中，拒绝服务(DoS)攻击通常涉及使用过多的流量淹没服务器，使其无法处理合法请求。 在Web3领域，这类攻击利用漏洞来破坏智能合约操作。
+在Web2环境中，拒绝服务(DoS)攻击通常涉及使用过多的流量淹没服务器，使其无法处理合法请求。在Web3领域，这类攻击利用漏洞来破坏智能合约操作。
 
 #### 漏洞示例
 
