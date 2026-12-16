@@ -21,7 +21,7 @@ Price manipulation poses a significant risk to smart contracts that utilize dece
 
 **[Mango Markets 事件 (2022年10月)](https://rekt.news/mango-markets-rekt/)**：在这个引人注目的案例中， 攻击者操纵了与Mango Markets的链上数据相关联的预言机价格。 By inflating the value of collateral artificially, they were able to take out unauthorized loans, leading to significant financial losses estimated at $115 million.
 
-这一事件凸显了迫切需要采取强有力的保障措施，以防止对链上价格数据的操纵。 确保这类数据的准确性和可靠性，对于维护依赖它的智能合约的安全性和功能性至关重要。
+这一事件凸显了迫切需要采取强有力的保障措施，以防止对链上价格数据的操纵。确保这类数据的准确性和可靠性，对于维护依赖它的智能合约的安全性和功能性至关重要。
 
 #### 易受攻击的合约示例
 
