@@ -14,12 +14,7 @@ keywords:
   - UUPSProxy
   - TransparentLogic
   - UUPSLogic
-tags:
-  [
-    UUPS vs Transparent Proxy,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ UUPS vs Transparent Proxy, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # UUPS vs Transparent Proxy
