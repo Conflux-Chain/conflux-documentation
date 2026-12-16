@@ -12,13 +12,7 @@ keywords:
   - makerdao
   - solidity
   - prevention-strategies
-tags:
-  [
-    Flashloan,
-    Governance Attacks,
-    Security,
-    Smart Contracts
-  ]
+tags: [ Flashloan, Governance Attacks, Security, Smart Contracts ]
 ---
 
 # Flashloan Governance Attacks
