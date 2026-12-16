@@ -19,7 +19,7 @@ tags: [ Clone 和 New/Create2 关键字, GAS 优化, 智能合约 ]
 
 In factory contracts, we often need to create several child contracts, and there are three common ways to do this:
 
-- 使用 `new` 通过现有合约创建：new 关键字允许通过现有合约的代码库直接实例化子合约。 这种方法涉及到将子合约的字节码纳入工厂合约本身，需要同时部署。 This method is straightforward and intuitive but requires careful management to avoid bloating the factory contract, especially given the Ethereum network's contract size limitations.
+- 使用 `new` 通过现有合约创建：new 关键字允许通过现有合约的代码库直接实例化子合约。这种方法涉及到将子合约的字节码纳入工厂合约本身，需要同时部署。 This method is straightforward and intuitive but requires careful management to avoid bloating the factory contract, especially given the Ethereum network's contract size limitations.
 
 - 使用 `create2` 通过创建代码创建：这种方法在创建任何子合约之前，需要将创建代码加载到工厂合约中。 create2 的一个重要优点是其在生成合约地址时的可预测性，这可以在实际合约部署之前预先确定，促进更复杂的部署方案和交互。
 
