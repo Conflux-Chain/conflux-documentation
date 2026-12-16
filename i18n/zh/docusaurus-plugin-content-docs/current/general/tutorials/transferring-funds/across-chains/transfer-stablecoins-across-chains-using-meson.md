@@ -16,7 +16,7 @@ keywords:
 
 # 使用 Meson 跨链转移稳定币
 
-[Meson](https://meson.fi/zh) 是一个支持多个网络的稳定币跨链交换协议。 使用Meson，您可以将来自不同网络的USDC或USDT代币桥接到Conflux eSpace，或者从Conflux eSpace桥接到其他网络。
+[Meson](https://meson.fi/zh) 是一个支持多个网络的稳定币跨链交换协议。使用Meson，您可以将来自不同网络的USDC或USDT代币桥接到Conflux eSpace，或者从Conflux eSpace桥接到其他网络。
 - 在本指南中，我们将通过 Meson 将 BNB Chain 上的 USDC 转换为 Conflux eSpace 上的 USDT。
 
 ## 前提条件
@@ -46,7 +46,7 @@ keywords:
 
 ![meson2](./img/meson2.webp)
 
-你的 MetaMask 钱包现在已经连接到 Meson。 现在让我们开始跨链。
+你的 MetaMask 钱包现在已经连接到 Meson。现在让我们开始跨链。
 
 5. 在**FROM**下拉列表中，选择您将要转移资产的网络(例如：BNB Chain)。
 
