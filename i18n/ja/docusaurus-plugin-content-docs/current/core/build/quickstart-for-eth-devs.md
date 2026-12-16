@@ -2,17 +2,7 @@
 sidebar_position: 5
 title: QuickStart for Ethereum Developers
 displayed_sidebar: coreSidebar
-keywords:
-  [
-    Ethereum,
-    migration,
-    compatibility,
-    EVM,
-    smart contracts,
-    Conflux Core Space,
-    development,
-    quickstart
-  ]
+keywords: [ Ethereum, migration, compatibility, EVM, smart contracts, Conflux Core Space, development, quickstart ]
 tags: [ Ethereum compatibility, Core Space development ]
 ---
 
