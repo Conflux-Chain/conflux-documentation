@@ -38,7 +38,7 @@ keywords:
 - 在调用合约时，SDK会根据**`cfx_estmastGasAndCollateral`**自动设置**`storageLimit`**，根据**`cfx_getEpochNumber`**自动设置**`epochHeight`**。
 - 在转移CFX时，**`storageLimit`**自动设置为0，**`epochHeight`**设置为当前纪元号。
 
-### **我想一次发送多个交易，但没有方法设置nonce。 我该如何解决？**
+### **我想一次发送多个交易，但没有方法设置nonce。我该如何解决？**
 
 你需要自己维护nonce，每个交易加1。
 
@@ -53,7 +53,7 @@ keywords:
 
 ### **为什么节点在更改配置后需要重新同步数据？**
 
-重启节点程序不会从头开始同步数据。 相反，它会从数据库恢复数据，并从上一个检查点开始同步。 这是因为最后一个检查点的数据存储在内存中，当程序关闭时，内存中的数据会丢失，使得看起来数据正在被重新同步。
+重启节点程序不会从头开始同步数据。相反，它会从数据库恢复数据，并从上一个检查点开始同步。这是因为最后一个检查点的数据存储在内存中，当程序关闭时，内存中的数据会丢失，使得看起来数据正在被重新同步。
 
 ### **代付功能是否可以在测试链上正常测试？**
 
@@ -65,7 +65,7 @@ CFX不是合约代币。 CFX相当于以太坊的ETH。
 
 ### **Conflux支持以太坊库OpenZeppelin吗？**
 
-支持。 你可以直接引用它。 但请注意，Conflux链上的ERC1820合约地址与以太坊不同。 在Conflux上，ERC1820合约地址是：0x88887ed889e776bcbe2f0f9932ecfabcdfcd1820。
+支持。你可以直接引用它。但请注意，Conflux链上的ERC1820合约地址与以太坊不同。在Conflux上，ERC1820合约地址是：0x88887ed889e776bcbe2f0f9932ecfabcdfcd1820。
 
 ### **测试网水龙头在哪里？**
 
@@ -88,7 +88,7 @@ https://www.confluxscan.org/v1/plot?interval=514&limit=10
 
 ### **什么是枢轴链切换？**
 
-枢轴链指的是根据区块哈希连接主区块形成的链。 当某个纪元中的非主区块B的子树比先前的主区块A更重时，B成为该纪元的主区块。 这就是枢轴链切换。
+枢轴链指的是根据区块哈希连接主区块形成的链。当某个纪元中的非主区块B的子树比先前的主区块A更重时，B成为该纪元的主区块。这就是枢轴链切换。
 
 ### **如何确定枢轴链切换是否发生？**
 
@@ -144,19 +144,19 @@ cssCopy code
 
 ### 什么是存储抵押，它是如何计算的？ For example, how many drips are required for 1kb storage?
 
-存储抵押是指在合约中添加新的存储使用时需要抵押相应数量的cfx。 对于每个存储条目，最后写入此条目的账户称为此存储条目的拥有者。 The storage collateral fee will be returned to the owner after the storage is released. 每1kb的存储需要1cfx的抵押。
+存储抵押是指在合约中添加新的存储使用时需要抵押相应数量的cfx。对于每个存储条目，最后写入此条目的账户称为此存储条目的拥有者。 The storage collateral fee will be returned to the owner after the storage is released. 每1kb的存储需要1cfx的抵押。
 
 > 更多详细信息，请参考[此部分](../../core/core-space-basics/storage)。
 
-### cfx_getTransactionReceipt返回的GasFee包括哪些费用？ 它包括存储抵押费用吗？
+### cfx_getTransactionReceipt返回的GasFee包括哪些费用？它包括存储抵押费用吗？
 
 - Gasfee不包括存储费用。 Gasfee = gasUsed * gasPrice，交易执行后gasfee被消耗。
-- storageCollateralized代表实际使用的存储抵押费用。 存储抵押费用将在释放存储时返还。
+- storageCollateralized代表实际使用的存储抵押费用。存储抵押费用将在释放存储时返还。
 
 ### In a block, if a transaction has both blockHash and status as null, does it mean it has been processed in another block?
 
-- 通常是的。 这是因为该交易没有在这个区块中执行。 如果一个交易被重复打包，交易将在最早纪元的区块中执行。
-- 另一种情况是包含交易的区块已被打包但尚未执行。 每个区块在打包后5秒钟执行。
+- 通常是的。这是因为该交易没有在这个区块中执行。如果一个交易被重复打包，交易将在最早纪元的区块中执行。
+- 另一种情况是包含交易的区块已被打包但尚未执行。每个区块在打包后5秒钟执行。
 
 ### 一个纪元内是否可能没有区块？
 
@@ -172,7 +172,7 @@ contract.abi.decodeData(transaction.data)
 
 ```
 
-### 已部署的合约能否被替换， 而不是创建新合约？
+### 已部署的合约能否被替换，而不是创建新合约？
 
 合约不能被替换或升级；只能部署新的合约。
 
@@ -190,7 +190,7 @@ contract.abi.decodeData(transaction.data)
 
 ### What are the chainIds for the mainnet and testnet? 如何查询？
 
-主网是1029，测试网是1。 可以使用rpc "cfx_getStatus" 或 SDK 的getStatus方法获取。
+主网是1029，测试网是1。可以使用rpc "cfx_getStatus" 或 SDK 的getStatus方法获取。
 
 ### 如何查看我正在运行的节点的启动节点数据？
 
@@ -202,7 +202,7 @@ contract.abi.decodeData(transaction.data)
 以下情况可能导致交易不被打包：
 
 1. 余额必须满足：balance >= value + gas * gasprice + storagelimit/1024 Nonce必须连续。
-2. Nonce必须连续。 只有当低nonce的交易被打包后，更高nonce的交易才会被打包。
+2. Nonce必须连续。只有当低nonce的交易被打包后，更高nonce的交易才会被打包。
 
 ### 如何查看每笔交易扣除的实际费用？
 
@@ -214,15 +214,15 @@ contract.abi.decodeData(transaction.data)
 
 ### 如何确定某个特定矿工是否挖掘了一个区块？ Conflux区块中的第一笔交易是否也像比特币中的coinbase交易？
 
-Conflux没有coinbase交易。 可以使用block.miner确定矿工。
+Conflux没有coinbase交易。可以使用block.miner确定矿工。
 
-### **主网上显示为合约创建的交易`0x2952a64d3afa6d39310c4928860abcd6bc097342dcc1b271b52f7809fd63f228`，但返回的`contractCreated`字段为null？ 此时如何获取这个合约的地址？**
+### **主网上显示为合约创建的交易`0x2952a64d3afa6d39310c4928860abcd6bc097342dcc1b271b52f7809fd63f228`，但返回的`contractCreated`字段为null？此时如何获取这个合约的地址？**
 
-这是创世区块的交易。 这里的交易非常特殊。 未来只要是合约创建，**`contractCreated`**就会有合约地址。
+这是创世区块的交易。这里的交易非常特殊。未来只要是合约创建，**`contractCreated`**就会有合约地址。
 
 ### **全节点与归档节点有什么区别？**
 
-全节点只保存最近一个时代的所有区块头和交易。 归档节点将保存所有区块头和交易。
+全节点只保存最近一个时代的所有区块头和交易。归档节点将保存所有区块头和交易。
 
 ### **如何检查交易失败的原因？**
 
@@ -230,11 +230,11 @@ Conflux没有coinbase交易。 可以使用block.miner确定矿工。
 
 ### **交易回退的情况有哪些？**
 
-交易回退意味着合约执行失败。 合约开发者应该在可能发生异常的地方使用带有错误消息的**`require`**。 这样，交易收据的**`txExecErrorMsg`**中就会看到合约执行错误。
+交易回退意味着合约执行失败。合约开发者应该在可能发生异常的地方使用带有错误消息的**`require`**。这样，交易收据的**`txExecErrorMsg`**中就会看到合约执行错误。
 
-### **这个错误是什么意思？ `导入到延迟池失败：已插入具有相同nonce的交易。 要替换它，您需要指定的gas price > 20000000000`**
+### **这个错误是什么意思？`导入到延迟池失败：已插入具有相同nonce的交易。要替换它，您需要指定的gas price > 20000000000`**
 
-已经有一个具有相同nonce的交易。 要么等待它被打包，要么发送一个新的具有相同nonce的交易，但需要提高gasPrice。
+已经有一个具有相同nonce的交易。要么等待它被打包，要么发送一个新的具有相同nonce的交易，但需要提高gasPrice。
 
 ### **js-conflux-sdk中是否有方法解析tx中的数据？**
 
@@ -265,7 +265,7 @@ Any object that has implemented the methods error, info, and log can be used.
 
 ### **当`docker pull confluxchain/conflux-rust`提示“no such file”时，如何解决？**
 
-可能是网络问题。 你可以尝试为docker设置一个镜像：
+可能是网络问题。你可以尝试为docker设置一个镜像：
 
 ```json
 
@@ -281,11 +281,11 @@ Any object that has implemented the methods error, info, and log can be used.
 
 ### **什么是区块高度？**
 
-区块链是一个接一个的区块，不断增长。 区块高度指的是从这个区块到创世区块的距离。
+区块链是一个接一个的区块，不断增长。区块高度指的是从这个区块到创世区块的距离。
 
 ### **什么是交易签名？**
 
-交易签名是指使用私钥通过签名算法从交易中获得的签名。 验证者可以通过此签名和交易信息获得对应私钥的地址，从而证明交易确实是由该账户地址发起的。
+交易签名是指使用私钥通过签名算法从交易中获得的签名。验证者可以通过此签名和交易信息获得对应私钥的地址，从而证明交易确实是由该账户地址发起的。
 
 ### **Conflux系统中的计量单位及其转换关系是什么？**
 
