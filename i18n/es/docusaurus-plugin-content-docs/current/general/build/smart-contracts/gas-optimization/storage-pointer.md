@@ -11,12 +11,7 @@ keywords:
   - UserActivityUnoptimized
   - UserActivityOptimized
   - EVM
-tags:
-  [
-    Storage Pointers,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Storage Pointers, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Efficient Use of Storage Pointers
