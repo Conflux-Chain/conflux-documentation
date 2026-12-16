@@ -52,7 +52,7 @@ tags: [ thirdwebm Tutorial ]
 
 4. 如果您打开 `contracts` 文件夹，您将在这找到您的智能合约；这是您用 Solidity 编写的智能合约。
 
-   以下是没有指定扩展的 ERC721Base 合约的代码。 它实现了 [`ERC721Base.sol`](https://github.com/thirdweb-dev/contracts/blob/main/contracts/base/ERC721Base.sol) 合约内的所有逻辑；该合约实现了 [`ERC721A`](https://github.com/thirdweb-dev/contracts/blob/main/contracts/eip/ERC721A.sol) 标准。
+   以下是没有指定扩展的 ERC721Base 合约的代码。它实现了 [`ERC721Base.sol`](https://github.com/thirdweb-dev/contracts/blob/main/contracts/base/ERC721Base.sol) 合约内的所有逻辑；该合约实现了 [`ERC721A`](https://github.com/thirdweb-dev/contracts/blob/main/contracts/eip/ERC721A.sol) 标准。
 
    ```solidity
    // SPDX-License-Identifier: MIT
