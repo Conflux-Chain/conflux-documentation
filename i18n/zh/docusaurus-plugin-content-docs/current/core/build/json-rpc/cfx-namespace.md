@@ -43,17 +43,17 @@ tags:
 
 ## JSON-RPC规范说明
 
-在[GitHub](https://github.com/Conflux-Chain/jsonrpc-spec)上有一个cfx命名空间的[**JSON-RPC API**](https://open-rpc.org/)规范。 你可以在 [open-rpc 测试平台](https://playground.open-rpc.org/?schemaUrl=https://raw.githubusercontent.com/Conflux-Chain/jsonrpc-spec/main/src/cfx/cfx.json&uiSchema%5BappBar%5D%5Bui:splitView%5D=false&uiSchema%5BappBar%5D%5Bui:input%5D=false&uiSchema%5BappBar%5D)中查看它。 查看 [Conflux-Rust RPC 的更新日志](https://github.com/Conflux-Chain/conflux-rust/blob/master/changelogs/JSONRPC.md) 以了解更多。
+在[GitHub](https://github.com/Conflux-Chain/jsonrpc-spec)上有一个cfx命名空间的[**JSON-RPC API**](https://open-rpc.org/)规范。你可以在 [open-rpc 测试平台](https://playground.open-rpc.org/?schemaUrl=https://raw.githubusercontent.com/Conflux-Chain/jsonrpc-spec/main/src/cfx/cfx.json&uiSchema%5BappBar%5D%5Bui:splitView%5D=false&uiSchema%5BappBar%5D%5Bui:input%5D=false&uiSchema%5BappBar%5D)中查看它。查看 [Conflux-Rust RPC 的更新日志](https://github.com/Conflux-Chain/conflux-rust/blob/master/changelogs/JSONRPC.md) 以了解更多。
 
 ## 惯例
 
 ### 十六进制值编码
 
-有两种关键的数据类型通过 JSON 传递：未格式化的字节数组和数量。 二者都使用十六进制编码传递，但对格式化有不同的要求。
+有两种关键的数据类型通过 JSON 传递：未格式化的字节数组和数量。二者都使用十六进制编码传递，但对格式化有不同的要求。
 
 #### 数值
 
-当编码**数值**（整数，数字）时：使用最紧凑的表示方式编码为十六进制，并加上`“0x”`前缀。 零应表示为`"0x0"`。 例如：
+当编码**数值**（整数，数字）时：使用最紧凑的表示方式编码为十六进制，并加上`“0x”`前缀。零应表示为`"0x0"`。例如：
 
 * `0x41`（十进制的 65）
 * `0x400`（十进制的 1024）
@@ -63,7 +63,7 @@ tags:
 
 #### 未格式化的数据
 
-当编码**未格式化的数据**（字节数组、哈希值、字节码数组）时：使用两个十六进制数字表示每个字节，并在前面加上`“0x”`作为前缀。 例如：
+当编码**未格式化的数据**（字节数组、哈希值、字节码数组）时：使用两个十六进制数字表示每个字节，并在前面加上`“0x”`作为前缀。例如：
 
 * `0x41` (size 1, `"A"`)
 * `0x004200` (size 3, `"\0B\0"`)
@@ -75,11 +75,11 @@ tags:
 
 ### Base32 地址
 
-`BASE32`：Base32 **地址**应该编码为一个ASCII字符串，包含42个字符加上网络前缀、分隔符和可选字段。 请注意以下关于base32地址作为RPC参数的限制条件：
+`BASE32`：Base32 **地址**应该编码为一个ASCII字符串，包含42个字符加上网络前缀、分隔符和可选字段。请注意以下关于base32地址作为RPC参数的限制条件：
 
-* 网络前缀应该与节点的网络匹配，例如：`cfx:acc7uawf5ubtnmezvhu9dhc6sghea0403y2dgpyfjp`可以发送给主网节点，`cfxtest:acc7uawf5ubtnmezvhu9dhc6sghea0403ywjz6wtpg`可以发送给测试网节点。 值得注意的是，这两个示例地址对应于不同网络上的同一个账户。
-* 无论包含还是省去地址类型都是可以接受的，例如：`cfx:aarc9abycue0hhzgyrr53m6cxedgccrmmyybjgh4xg`和`cfx:type.user:aarc9abycue0hhzgyrr53m6cxedgccrmmyybjgh4xg`是等价的。 但是，类型不正确的地址，例如：`cfx:type.contract:aarc9abycue0hhzgyrr53m6cxedgccrmmyybjgh4xg`，会被拒绝。
-* 全大写或者全小写地址都是可以接受的，例如：`cfx:aarc9abycue0hhzgyrr53m6cxedgccrmmyybjgh4xg`和`CFX:AARC9ABYCUE0HHZGYRR53M6CXEDGCCRMMYYBJGH4XG`都是有效的。 但混合大小写地址会被拒绝。
+* 网络前缀应该与节点的网络匹配，例如：`cfx:acc7uawf5ubtnmezvhu9dhc6sghea0403y2dgpyfjp`可以发送给主网节点，`cfxtest:acc7uawf5ubtnmezvhu9dhc6sghea0403ywjz6wtpg`可以发送给测试网节点。值得注意的是，这两个示例地址对应于不同网络上的同一个账户。
+* 无论包含还是省去地址类型都是可以接受的，例如：`cfx:aarc9abycue0hhzgyrr53m6cxedgccrmmyybjgh4xg`和`cfx:type.user:aarc9abycue0hhzgyrr53m6cxedgccrmmyybjgh4xg`是等价的。但是，类型不正确的地址，例如：`cfx:type.contract:aarc9abycue0hhzgyrr53m6cxedgccrmmyybjgh4xg`，会被拒绝。
+* 全大写或者全小写地址都是可以接受的，例如：`cfx:aarc9abycue0hhzgyrr53m6cxedgccrmmyybjgh4xg`和`CFX:AARC9ABYCUE0HHZGYRR53M6CXEDGCCRMMYYBJGH4XG`都是有效的。但混合大小写地址会被拒绝。
 
 为获取更多关于 Base32 地址的信息，请参阅 [地址](../../core-space-basics/addresses.md)。
 
@@ -89,10 +89,10 @@ tags:
 
 Epoch number指定了在一个时间点时，系统的相应状态，这些状态受到共识的约束。 Epoch number参数有以下几种可能的选项：
 
-* `HEX String` - 整数纪元数。 例如，`0x3e8`是epoch 1000。
+* `HEX String` - 整数纪元数。例如，`0x3e8`是epoch 1000。
 * `String “earliest”`表示创世区块的epoch。
 * `String “latest_checkpoint”`表示存储在内存中的最早的epoch。
-* `String “latest_finalized”` - 表示最新的已经确定（通过PoS）的epoch。 （添加自conflux-rust `v2.0.0`）
+* `String “latest_finalized”` - 表示最新的已经确定（通过PoS）的epoch。（添加自conflux-rust `v2.0.0`）
 * `String “latest_confirmed”` - 表示最新的已经确认的epoch（使用确认计量器的估计值）。
 * `string "latest_state"` - 表示已经执行的最新纪元。
 * `String “latest_mined”` - 表示最新的已知epoch。
@@ -102,11 +102,11 @@ Epoch number指定了在一个时间点时，系统的相应状态，这些状�
 TODO: Add links to deferred execution documentation.
 -->
 
-请注意，由于性能优化，最新的已知epoch没有被执行，所以这些epoch没有可用的状态。 对于大多数与状态查询有关的RPC，推荐使用`"latest_state"`。 （有关Conflux中交易生命周期的更多信息，请参考[交易生命周期](../../../general/conflux-basics/transactions.md#transaction-lifecycle)）
+请注意，由于性能优化，最新的已知epoch没有被执行，所以这些epoch没有可用的状态。对于大多数与状态查询有关的RPC，推荐使用`"latest_state"`。（有关Conflux中交易生命周期的更多信息，请参考[交易生命周期](../../../general/conflux-basics/transactions.md#transaction-lifecycle)）
 
 #### 遵循 EIP-1898 的Conflux epochNumber 参数
 
-Conflux core space 支持纪元数参数在 [EIP-1898](https://eips.ethereum.org/EIPS/eip-1898) 样式中为某些RPC 服务。 开发者可以通过提供纪元编号或区块哈希来查询纪元的状态。 此外，该参数使开发者能够查询特定纪元的状态，从而确定哪个区块是枢纽区块，这在处理链重组时非常有用。
+Conflux core space 支持纪元数参数在 [EIP-1898](https://eips.ethereum.org/EIPS/eip-1898) 样式中为某些RPC 服务。开发者可以通过提供纪元编号或区块哈希来查询纪元的状态。此外，该参数使开发者能够查询特定纪元的状态，从而确定哪个区块是枢纽区块，这在处理链重组时非常有用。
 
 [EIP-1898](https://eips.ethereum.org/EIPS/eip-1898) 样式的纪元参数是一个包含3个可选字段的对象：
 
@@ -156,9 +156,9 @@ EIP-1898中的纪元号参数现在可用于以下RPC：
 
 ## CURL 请求示例
 
-下面提供了通过向Conflux节点发出 [curl](https://curl.se/) 请求来使用 JSON_RPC 应用程序接口的示例。 每个示例都包括对特定端点、其参数、返回类型的描述，以及应该如何使用它的工作示例。
+下面提供了通过向Conflux节点发出 [curl](https://curl.se/) 请求来使用 JSON_RPC 应用程序接口的示例。每个示例都包括对特定端点、其参数、返回类型的描述，以及应该如何使用它的工作示例。
 
-Curl 请求可能会返回与内容类型相关的错误消息。 这是因为 `--data` 选项将内容类型设置为 `application/x-www-form-urlencoded`。 如果你的节点确实抱怨此问题，请通过在调用开始时放置 `-H "Content-Type: application/json"` 来手动设置标头。 这些示例也未包括网址/互联网协议与端口组合，该组合必须是 curl 的最后一个参数（例如 ` 127.0.0.1:12537 `）。 包含这些附加数据的完整 curl 请求采用以下形式：
+Curl 请求可能会返回与内容类型相关的错误消息。这是因为 `--data` 选项将内容类型设置为 `application/x-www-form-urlencoded`。如果你的节点确实抱怨此问题，请通过在调用开始时放置 `-H "Content-Type: application/json"` 来手动设置标头。这些示例也未包括网址/互联网协议与端口组合，该组合必须是 curl 的最后一个参数（例如 ` 127.0.0.1:12537 `）。包含这些附加数据的完整 curl 请求采用以下形式：
 
 ```shell
 $ curl -H "Content-Type: application/json" -X POST --data '{"jsonrpc":"2.0","method":"cfx_clientVersion","params":[],"id":67}' 127.0.0.1:12537
@@ -168,7 +168,7 @@ $ curl -H "Content-Type: application/json" -X POST --data '{"jsonrpc":"2.0","met
 
 ## 状态和交易可用性
 
-Conflux的归档节点和全节点会删除历史状态树，以减少存储空间的占用。 全节点也会丢弃历史区块的交易和收据。 因此，一些RPC接口可能无法用于历史查询。
+Conflux的归档节点和全节点会删除历史状态树，以减少存储空间的占用。全节点也会丢弃历史区块的交易和收据。因此，一些RPC接口可能无法用于历史查询。
 
 下面是Conflux RPC API的列表，以及它们在归档节点和全节点上的可用性。 *“recent”*表示该RPC只支持最近的项目，*“OK”*表示它应该对任何有效的输入都能正常工作。
 
@@ -228,7 +228,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_getBalance","params":["cfx:t
 
 ### 从以太坊 JSON-RPC 迁移
 
-以太坊和 Conflux 的一些 JSON-RPC 有对应关系。 即使 JSON-RPC 的细节可能有所不同，但以下映射表在从以太坊迁移到 Conflux 时可能会有所帮助：
+以太坊和 Conflux 的一些 JSON-RPC 有对应关系。即使 JSON-RPC 的细节可能有所不同，但以下映射表在从以太坊迁移到 Conflux 时可能会有所帮助：
 
 | 以太坊                        | Conflux                                                         |
 | -------------------------- | --------------------------------------------------------------- |
@@ -249,11 +249,11 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_getBalance","params":["cfx:t
 
 ## GOSSIP, STATE, HISTORY
 
-一些核心的 JSON-RPC 方法需要从 Conflux 网络获取数据，它们可以分为三个主要类别：Gossip, State 和 History。 你可以使用这些部分中的链接跳转到每个方法，或者使用目录来浏览所有方法的列表。
+一些核心的 JSON-RPC 方法需要从 Conflux 网络获取数据，它们可以分为三个主要类别：Gossip, State 和 History。你可以使用这些部分中的链接跳转到每个方法，或者使用目录来浏览所有方法的列表。
 
 ### Gossip 方法
 
-这些方法跟踪链的头部。 这是交易在网络中传播、进入区块的方式，以及客户端发现新区块的方式。
+这些方法跟踪链的头部。这是交易在网络中传播、进入区块的方式，以及客户端发现新区块的方式。
 
 * cfx_getStatus
 * cfx_epochNumber
@@ -261,7 +261,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_getBalance","params":["cfx:t
 
 ### State 方法
 
-这些方法报告存储的所有数据的当前状态。 “状态”就像一块大的共享内存，包括账户余额、合约数据和 gas 估算。
+这些方法报告存储的所有数据的当前状态。“状态”就像一块大的共享内存，包括账户余额、合约数据和 gas 估算。
 
 * cfx_getBalance
 * cfx_getStorageAt
@@ -272,7 +272,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_getBalance","params":["cfx:t
 
 ### History 方法
 
-获取从创世区块开始的每个区块的历史记录。 这就像一个大型的只追加文件，包括所有区块头、区块体和交易收据。
+获取从创世区块开始的每个区块的历史记录。这就像一个大型的只追加文件，包括所有区块头、区块体和交易收据。
 
 * cfx_getBlockByHash
 * cfx_getBlockByEpochNumber
@@ -304,7 +304,7 @@ params: [
 * `chainId`: `QUANTITY` - 发送者指定的链 ID
 * `contractCreated`: `BASE32`，创建的合约的地址。 `null` 当它不是一个合约部署交易时为 null
 * `data`: `DATA`，随交易发送的数据。
-* `epochHeight`: `QUANTITY` - 发送者指定的 epoch。 注意这不是包含这个交易的区块的 epoch。
+* `epochHeight`: `QUANTITY` - 发送者指定的 epoch。注意这不是包含这个交易的区块的 epoch。
 * `from`: `BASE32` - 发送者的地址。
 * `gas`: `QUANTITY` - 发送者提供的 gas。
 * `gasPrice`: `QUANTITY` - 发送者以 Drip 为单位提供的 gas 价格。
@@ -323,7 +323,7 @@ params: [
 * `accessList`: `ARRAY` ，EIP-2930访问列表。
 * `yParity`: `QUANTITY` ，secp256k1签名中y值的奇偶性（0表示偶数，1表示奇数）。
 
-注意，字段 `blockHash`, `contractCreated`, `status` 和 `transactionIndex` 是由节点提供的，因为它们依赖于交易在账本中的位置。 其余的字段是包含在原始交易中或从原始交易中派生出来的。
+注意，字段 `blockHash`, `contractCreated`, `status` 和 `transactionIndex` 是由节点提供的，因为它们依赖于交易在账本中的位置。其余的字段是包含在原始交易中或从原始交易中派生出来的。
 
 请注意，字段 `type`，`maxGasFeePerGas`，`maxPriorityFeePerGas`，`yParity`和 `accessList` 包含在 `Conflux-rust v2.4.0` 的响应中。
 
@@ -374,7 +374,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_getTransactionByHash","param
 #### 参数
 
 1. `DATA`：32 字节，区块的哈希值。
-2. `Boolean` - 如果 `true`，返回完整的交易对象。 如果 `false`, 只返回交易的哈希值
+2. `Boolean` - 如果 `true`，返回完整的交易对象。如果 `false`, 只返回交易的哈希值
 
 ```json
 params: [
@@ -388,13 +388,13 @@ params: [
 `Object` - 区块对象，或 `null`（当没有找到区块时）：
 
 * `adaptive`: `Boolean` - `true` 则该区块在 GHAST 规则下的权重是自适应的。
-* `blame`: `QUANTITY` - 如果为 0，则该区块不责怪其父路径上的任何区块。 如果 `n > 0`, 则该区块责怪其父路径上的 `n` n 个前任，例如， 当 `n = 1`, 则该区块责怪其父区块，但不责怪其父区块的父区块。
+* `blame`: `QUANTITY` - 如果为 0，则该区块不责怪其父路径上的任何区块。如果 `n > 0`, 则该区块责怪其父路径上的 `n` n 个前任，例如， 当 `n = 1`, 则该区块责怪其父区块，但不责怪其父区块的父区块。
 * `deferredLogsBloomHash`: `DATA`, 32 Bytes - 在该区块所在 epoch 的延迟执行后的事件地址和事件topic的布隆滤波器的哈希（假设它是主区块）。
 * `deferredReceiptsRoot`: `DATA`, 32 Bytes - 在该区块所在 epoch 的延迟执行后的收据的 Merkle 根（假设它是枢轴区块）。
 * `deferredStateRoot`: `DATA`, 32 Bytes - 在该区块所在 epoch 的延迟执行后的状态 trie 根三元组的哈希（假设它是枢轴区块）。
 * `difficulty`: `QUANTITY` - 该区块的 PoW 难度。
 * `epochNumber`: `QUANTITY` - 包含该区块的 epoch 的编号，在节点对账本的视图中。 `null` 当 epoch 编号未确定时为 null（例如，该区块不在最佳区块的过去集合中）。
-* `gasLimit`：`QUANTITY`， 决定区块的燃气限制。 从 `Conflux-rust v2.4.0`开始，乘以[系数`0.9`](https://github.com/Conflux-Chain/CIPs/blob/master/CIPs/cip-1559.md#independent-gas-limit-calculation)以计算出Core Space区块的燃气限制。 例如，如果 `gasLimit` 字段值为 `60,000,000`，则交易Gas限制总和的实际最大值为 `54,000,000`。
+* `gasLimit`：`QUANTITY`， 决定区块的燃气限制。从 `Conflux-rust v2.4.0`开始，乘以[系数`0.9`](https://github.com/Conflux-Chain/CIPs/blob/master/CIPs/cip-1559.md#independent-gas-limit-calculation)以计算出Core Space区块的燃气限制。例如，如果 `gasLimit` 字段值为 `60,000,000`，则交易Gas限制总和的实际最大值为 `54,000,000`。
 * `gasUsed`: `QUANTITY` - 该区块使用的总 gas。 `null` 当区块是 pending 时为 null。
 * `hash`：`DATA`，32 字节 - 区块的哈希。
 * `height`: `QUANTITY` - 区块的高度。
@@ -407,12 +407,12 @@ params: [
 * `timestamp`: `QUANTITY` - 该区块创建的 unix 时间戳。
 * `transactions`: `Array` - 交易对象数组，或者 32 字节的交易哈希，取决于第二个参数。
 * `transactionsRoot`: `DATA`, 32 字节 - 该区块中交易的 Merkle 根。
-* `custom`: `Array`- 自定义信息。 注意从 v2.0 开始，`custom` 的类型已经从`数字数组`的数组变成了`十六进制字符串`的数组。
-* `blockNumber`: `QUANTITY` - 该区块在树图中的总顺序编号。 `null` 当顺序未确定时为 null。 添加自` Conflux-rust v1.1.5 `
-* `posReference`: `DATA`, 32 字节 - PoS 最新提交区块的哈希。 添加自` Conflux-rust v2.0.0 `
-* `baseFeePerGas`：`QUANTITY`，区块中的每单位燃气的基础费用。 添加自 `Conflux-rust v2.4.0` 。
+* `custom`: `Array`- 自定义信息。注意从 v2.0 开始，`custom` 的类型已经从`数字数组`的数组变成了`十六进制字符串`的数组。
+* `blockNumber`: `QUANTITY` - 该区块在树图中的总顺序编号。 `null` 当顺序未确定时为 null。添加自` Conflux-rust v1.1.5 `
+* `posReference`: `DATA`, 32 字节 - PoS 最新提交区块的哈希。添加自` Conflux-rust v2.0.0 `
+* `baseFeePerGas`：`QUANTITY`，区块中的每单位燃气的基础费用。添加自 `Conflux-rust v2.4.0` 。
 
-注意，字段 `epochNumber `和 `gasUsed `是由节点提供的，因为它们依赖于账本。 其余的字段是直接包含在区块头中或从区块头中派生出来的。
+注意，字段 `epochNumber `和 `gasUsed `是由节点提供的，因为它们依赖于账本。其余的字段是直接包含在区块头中或从区块头中派生出来的。
 
 ##### 示例
 
@@ -465,7 +465,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_getBlockByHash","params":["0
 #### 参数
 
 1. `QUANTITY|TAG` - 纪元号，或字符串`"latest_mined"`、`"latest_state"`、`"latest_confirmed"`、"`latest_checkpoint"`或`"earliest"`，请参见[纪元号参数](#the-default-epochnumber-parameter)。
-2. `Boolean` - 如果为 `true`，它会返回完整的交易对象。 如果为 `false`，只会返回交易的哈希值。
+2. `Boolean` - 如果为 `true`，它会返回完整的交易对象。如果为 `false`，只会返回交易的哈希值。
 
 ```json
 params: [
@@ -613,12 +613,12 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_maxPriorityFeePerGas","id":1
 
 1. `QUANTITY`：要查询的纪元数量。
 2. `QUANTITY|TAG`：纪元编号或字符如`"latest_state"`，`"latest_confirmed"`，`"latest_checkpoint"` 或者`"earliest"`，见 [纪元编号参数](#the-default-epochnumber-parameter)。
-3. `Array`：单调递增的浮点百分位值列表。 对于请求范围内的每个区块，按每单位燃气的有效小费升序排序交易，并确定相应百分位的有效小费，同时考虑消耗的燃气。
+3. `Array`：单调递增的浮点百分位值列表。对于请求范围内的每个区块，按每单位燃气的有效小费升序排序交易，并确定相应百分位的有效小费，同时考虑消耗的燃气。
 
 #### 返回值
 
-- `baseFeePerGas`：`Array`-每单位燃气的区块基础费用数组。 此数组将包含一个额外的元素。
-- `gasUsedRatio`：`Array`- 一个包含区块燃气使用比率的数组。 内容为交易GasLimit总和与区块GasLimit的比率。
+- `baseFeePerGas`：`Array`-每单位燃气的区块基础费用数组。此数组将包含一个额外的元素。
+- `gasUsedRatio`：`Array`- 一个包含区块燃气使用比率的数组。内容为交易GasLimit总和与区块GasLimit的比率。
 - `oldestEpoch`：`QUANTITY`-返回范围内最小的纪元编号。
 - `reward`：`Array` -请求区块百分位的每单位燃气有效优先费用的二维数组。
 
@@ -687,7 +687,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_feeHistory", "params": ["0x5
 
 #### 返回值
 
-`数组` - 区块哈希的数组，按照它们的执行（拓扑）顺序排序。 请注意，最后一个哈希值是主轴哈希。
+`数组` - 区块哈希的数组，按照它们的执行（拓扑）顺序排序。请注意，最后一个哈希值是主轴哈希。
 
 ##### 示例
 
@@ -847,7 +847,7 @@ params: [
 
 :::注意
 
-虽然没有意义，但也可以使用用户地址作为 `cfx_getAdmin` 方法的输入参数。 在这种情况下，如果输入用户地址存在于世界状态，返回值将为零地址。 否则将返回 `null`。
+虽然没有意义，但也可以使用用户地址作为 `cfx_getAdmin` 方法的输入参数。在这种情况下，如果输入用户地址存在于世界状态，返回值将为零地址。 否则将返回 `null`。
 
 :::
 
@@ -869,7 +869,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_getAdmin","params":["cfx:typ
 
 ### cfx_getCode
 
-返回指定合约的代码。 如果合约不存在，将返回`0x0`。
+返回指定合约的代码。如果合约不存在，将返回`0x0`。
 
 #### 参数
 
@@ -965,7 +965,7 @@ params: [
 * `intermediate`: `DATA`，32字节 - 中间字典树中的存储根对象，或字符串`"TOMBSTONE"`，或 `null`。
 * `snapshot`: `DATA`，32字节 - 快照中的存储根对象，或字符串 `"TOMBSTONE"`，或 `null`。
 
-如果两次调用此 RPC 的三个字段完全匹配，则保证合同的存储是相同的。 如果它们不匹配，则存储很可能已更改（或系统转移到了新的纪元）。
+如果两次调用此 RPC 的三个字段完全匹配，则保证合同的存储是相同的。如果它们不匹配，则存储很可能已更改（或系统转移到了新的纪元）。
 
 
 <!---
@@ -1010,7 +1010,7 @@ params: [
 
 #### 返回值
 
-` Object ` - 代付方信息对象。 如果合同没有代付方，则返回对象中的所有字段将是 `0`：
+` Object ` - 代付方信息对象。如果合同没有代付方，则返回对象中的所有字段将是 `0`：
 
 * `sponsorBalanceForCollateral`: `QUANTITY` - 用于存储的代付余额。
 * `sponsorBalanceForGas`: `QUANTITY` - 燃气的代付余额。
@@ -1020,7 +1020,7 @@ params: [
 * `usedStoragePoints`: `QUANTITY` - 已被使用的存储点。
 * `availableStoragePoints`: `QUANTITY` - 可供代付的存储点
 
-[Hard fork v2.3](../../../general/hardforks/v2.3.md#cip-107) 提供了存储点的介绍。 详见 [CIP-107](https://github.com/Conflux-Chain/CIPs/blob/master/CIPs/cip-107.md)
+[Hard fork v2.3](../../../general/hardforks/v2.3.md#cip-107) 提供了存储点的介绍。详见 [CIP-107](https://github.com/Conflux-Chain/CIPs/blob/master/CIPs/cip-107.md)
 
 ##### 示例
 
@@ -1118,7 +1118,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_sendRawTransaction","params"
 
 ### cfx_call
 
-虚拟地调用一个合约，返回输出数据。 该交易不会被添加到区块链中。 `cfx_call` 的错误信息类似于 `cfx_estimateGasAndCollatory` 错误解决方案可以在 [cfx_estimateGasAndCollatory behaviour#error](./rpc-behaviour/cfx_estimateGasAndCollateral-behaviour.md#errors) 中找到。
+虚拟地调用一个合约，返回输出数据。该交易不会被添加到区块链中。 `cfx_call` 的错误信息类似于 `cfx_estimateGasAndCollatory` 错误解决方案可以在 [cfx_estimateGasAndCollatory behaviour#error](./rpc-behaviour/cfx_estimateGasAndCollateral-behaviour.md#errors) 中找到。
 
 #### 参数
 
@@ -1130,10 +1130,10 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_sendRawTransaction","params"
     * `value`: `QUANTITY` - 发送者以 Drip 为单位提供的 gas 价格(可选，默认: `0`)。
     * `data`: `DATA` - (可选, 默认: `0x`) 与交易一起发送的数据。
     * `nonce`: `QUANTITY` - (可选, 默认: `0`)发送者在此次交易之前所进行的交易数量。
-    * `type`：`QUANTITY` -（可选，默认值：0x0）交易的类型，`0x0` 表示传统交易，`0x1` 表示 EIP-2930，`0x2` 表示 EIP-1559。 添加自 `Conflux-rust v2.4.0` 。
-    * `accessList`：`ARRAY` -（可选，默认值：`[]`）EIP-2930 访问列表。 添加自 `Conflux-rust v2.4.0` 。
-    * `maxFeePerGas`：`QUANTITY` -（可选，默认值：`0`)）每单位燃气的最大费用，以 Drip 为单位。 添加自 `Conflux-rust v2.4.0` 。
-    * `maxPriorityFeePerGas`：`QUANTITY` -可选，默认值：`0`）每单位燃气的最大优先费用，以 Drip 为单位。 添加自 `Conflux-rust v2.4.0` 。
+    * `type`：`QUANTITY` -（可选，默认值：0x0）交易的类型，`0x0` 表示传统交易，`0x1` 表示 EIP-2930，`0x2` 表示 EIP-1559。添加自 `Conflux-rust v2.4.0` 。
+    * `accessList`：`ARRAY` -（可选，默认值：`[]`）EIP-2930 访问列表。添加自 `Conflux-rust v2.4.0` 。
+    * `maxFeePerGas`：`QUANTITY` -（可选，默认值：`0`)）每单位燃气的最大费用，以 Drip 为单位。添加自 `Conflux-rust v2.4.0` 。
+    * `maxPriorityFeePerGas`：`QUANTITY` -可选，默认值：`0`）每单位燃气的最大优先费用，以 Drip 为单位。添加自 `Conflux-rust v2.4.0` 。
 
 2. `QUANTITY|TAG|BLOCKHASH_PARAMETER` - (optional, default: `"latest_state"`) integer epoch number, or the string `"latest_state"`, `"latest_confirmed"`, `"latest_checkpoint"` or `"earliest"`, see the [epoch number parameter](#the-default-epochnumber-parameter), or the [EIP-1898 `blockHash` parameter](#eip-1898-style-conflux-epochnumber-parameter).
 
@@ -1172,9 +1172,9 @@ curl -X POST --data '{"method":"cfx_call","id":1,"jsonrpc":"2.0","params":[{"fro
 
 ### cfx_estimateGasAndCollateral
 
-虚拟地执行一个交易，返回存储抵押和交易使用的gas的大小估计。 该交易不会被添加到区块链中。
+虚拟地执行一个交易，返回存储抵押和交易使用的gas的大小估计。该交易不会被添加到区块链中。
 
-`cfx_estimateGasAndCollatory` 接口的响应取决于输入中是否存在特定字段。 详情请参阅 [cfx_estimateGasAndCollatory](./rpc-behaviour/cfx_estimateGasAndCollateral-behaviour.md)。 错误原因和解决方案也可以在 [cfx_estimateGasAndCollatory behaviour#errors](./rpc-behaviour/cfx_estimateGasAndCollateral-behaviour.md#errors) 中找到。
+`cfx_estimateGasAndCollatory` 接口的响应取决于输入中是否存在特定字段。详情请参阅 [cfx_estimateGasAndCollatory](./rpc-behaviour/cfx_estimateGasAndCollateral-behaviour.md)。错误原因和解决方案也可以在 [cfx_estimateGasAndCollatory behaviour#errors](./rpc-behaviour/cfx_estimateGasAndCollateral-behaviour.md#errors) 中找到。
 
 #### 参数
 
@@ -1227,13 +1227,13 @@ curl -X POST --data '{"method":"cfx_estimateGasAndCollateral","id":1,"jsonrpc":"
 #### 参数
 
 1. `object` - 日志过滤对象：
-    * `fromEpoch`: `QUANTITY|TAG` - (可选，默认为: `"latest_checkpoint"`) 纪元号，或字符串 `"latest_state"`, `"latest_confirmed"`, `"latest_checkpoint"` or `"earliest"`, 详见 [纪元号参数](#the-default-epochnumber-parameter)。 搜索将从这个纪元号开始应用。
-    * `toEpoch`: `QUANTITY|TAG` - (可选，默认为: `"latest_state"`) 纪元号，或字符串 `"latest_state"`, `"latest_confirmed"`, `"latest_checkpoint"` or `"earliest"`, 详见 [纪元号参数](#the-default-epochnumber-parameter)。 搜索将持续到(包括)这个纪元数。
-    * `fromBlock`: `QUANTITY` - (可选，默认为: `null`)。 搜索将从这个的区块号开始应用。
-    * `toBlock`: `QUANTITY` - (可选， 默认为: `null`)。 搜索将被应用持续到(包括) 此指定区块。
-    * `blockHashes`: `Array` `DATA` - (可选，默认为: `null`)搜索会被应用到最多128个区块哈希的数组。 如果不是`null`，则会覆盖 from/to 纪元 字段。
-    * `address`: `Array` of `BASE32` - (可选, 默认为: `null`) 搜索合约地址。 如果为 `null`, 匹配所有。 如果指定了，日志必须由这些合约中的一个生成。
-    * `topics`: `Array` - (可选, 默认值: `null`) 每个主题32个字节。 日志可以有 `4` 个主题：事件签名和最多 `3` 个索引事件参数。 `topics` 的元素与相应的日志主题匹配。 示例： `["0xA", null, ["0xB", "0xC", 空]` 将日志与 `"0xA"` 匹配为第一个主题和 (`"0xB"` 或 `"0xC"`)为第三个主题。 如果 `null`, 匹配所有。
+    * `fromEpoch`: `QUANTITY|TAG` - (可选，默认为: `"latest_checkpoint"`) 纪元号，或字符串 `"latest_state"`, `"latest_confirmed"`, `"latest_checkpoint"` or `"earliest"`, 详见 [纪元号参数](#the-default-epochnumber-parameter)。搜索将从这个纪元号开始应用。
+    * `toEpoch`: `QUANTITY|TAG` - (可选，默认为: `"latest_state"`) 纪元号，或字符串 `"latest_state"`, `"latest_confirmed"`, `"latest_checkpoint"` or `"earliest"`, 详见 [纪元号参数](#the-default-epochnumber-parameter)。搜索将持续到(包括)这个纪元数。
+    * `fromBlock`: `QUANTITY` - (可选，默认为: `null`)。搜索将从这个的区块号开始应用。
+    * `toBlock`: `QUANTITY` - (可选， 默认为: `null`)。搜索将被应用持续到(包括) 此指定区块。
+    * `blockHashes`: `Array` `DATA` - (可选，默认为: `null`)搜索会被应用到最多128个区块哈希的数组。如果不是`null`，则会覆盖 from/to 纪元 字段。
+    * `address`: `Array` of `BASE32` - (可选, 默认为: `null`) 搜索合约地址。如果为 `null`, 匹配所有。如果指定了，日志必须由这些合约中的一个生成。
+    * `topics`: `Array` - (可选, 默认值: `null`) 每个主题32个字节。日志可以有 `4` 个主题：事件签名和最多 `3` 个索引事件参数。 `topics` 的元素与相应的日志主题匹配。示例： `["0xA", null, ["0xB", "0xC", 空]` 将日志与 `"0xA"` 匹配为第一个主题和 (`"0xB"` 或 `"0xC"`)为第三个主题。如果 `null`, 匹配所有。
 
 ```json
 params: [
@@ -1321,7 +1321,7 @@ params: [
 
 `Object` - 交易收据对象，当没有发现交易或交易尚未执行时为 `null` ：
 
-* `type`：`QUANTITY` ， 交易的类型，`0x0` 表示传统交易，`0x1` 表示 EIP-2930，`0x2`表示 EIP-1559。 添加自 `Conflux-rust v2.4.0` 。
+* `type`：`QUANTITY` ， 交易的类型，`0x0` 表示传统交易，`0x1` 表示 EIP-2930，`0x2`表示 EIP-1559。添加自 `Conflux-rust v2.4.0` 。
 * `transactionHash`: `DATA`，32 字节 - 给定交易的哈希值。
 * `index`：`QUANTITY` - 交易在块中的索引。
 * `blockHash`: `DATA`，32 字节，包含并执行了这个交易的区块的哈希。
@@ -1329,19 +1329,19 @@ params: [
 * `from`: `BASE32` - 发送者的地址。
 * `to`: `BASE32` - 接收者的地址。 `null` 当它是一个合约部署交易时为 null
 * `gasUsed`: `QUANTITY` - 用于执行交易的 gas 用量。
-* `gasFee`: `QUANTITY` - 消息发送者账户被收取的 gas 费用。 如果提供的 gas（gas limit）大于使用的 gas，则最多可以退还其中的 1/4。
+* `gasFee`: `QUANTITY` - 消息发送者账户被收取的 gas 费用。如果提供的 gas（gas limit）大于使用的 gas，则最多可以退还其中的 1/4。
 * `gasCoveredBySponsor`: `Boolean`，如果该交易的gas费被代付，则为true。
 * `storageCollateralized`: `QUANTITY`，该交易所需的存储抵押金额。
 * `storageCoveredBySponsor`: `Boolean`，如果此交易的存储抵押已被代付，则为真。
 * `storageReleased`: `Array`，包含多个存储释放的对象，每个对象包含一个地址和相应的存储抵押品数量，例如：`[{ 'address': 'CFX:TYPE.USER:AARC9ABYCUE0HHZGYRR53M6CXEDGCCRMMYYBJGH4XG', 'collaterals': '0x280' }]`。
 * `contractCreated`: `BASE32`，创建的合约的地址。 `null` 当它不是一个合约部署交易时为 null
-* `stateRoot`: `DATA`，32字节 - 在对应区块执行之后的状态根的哈希值。 如果状态根不可用，即为`0` 。
+* `stateRoot`: `DATA`，32字节 - 在对应区块执行之后的状态根的哈希值。如果状态根不可用，即为`0` 。
 * `outcomeStatus`: `QUANTITY` - 结果状态代码 `0x0` 表示成功。 `0x1` 表示失败。 `0x2` 表示已被跳过
 * `logsBloom`：`DATA`，256 字符 - 轻节点用于快速检索相关日志的布隆过滤器。
 * `logs`: `Array` - 交易生成的日志对象数组，见 [cfx_getLogs](#cfx_getlogs)。
 * `txExecErrorMsg`: `String`, 交易执行故障消息，如果交易执行成功将为空。
-* `effectiveGasPrice`：`QUANTITY`，交易的有效燃气价格。 添加自 `Conflux-rust v2.4.0` 。
-* `burntGasFee`：`QUANTITY`，交易的烧毁燃气费用。 添加自 `Conflux-rust v2.4.0` 。
+* `effectiveGasPrice`：`QUANTITY`，交易的有效燃气价格。添加自 `Conflux-rust v2.4.0` 。
+* `burntGasFee`：`QUANTITY`，交易的烧毁燃气费用。添加自 `Conflux-rust v2.4.0` 。
 
 
 ##### 示例
@@ -1509,7 +1509,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_getAccumulateInterestRate","
 
 ### cfx_checkBalanceAgainstTransaction
 
-检查用户的余额是否足够发送一个带有指定gas和存储限制的交易到指定合约。 如果用户可以支付执行和存储的预付款，或者这些费用由合约赞助，那么余额就足够了。
+检查用户的余额是否足够发送一个带有指定gas和存储限制的交易到指定合约。如果用户可以支付执行和存储的预付款，或者这些费用由合约赞助，那么余额就足够了。
 
 #### 参数
 
@@ -1558,7 +1558,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_checkBalanceAgainstTransacti
 
 ### cfx_getSkippedBlocksByEpoch
 
-返回一个纪元中未执行的区块列表。 默认情况下，Conflux每个纪元只执行最后200个区块（请注意，在正常情况下，纪元应该要小得多）。
+返回一个纪元中未执行的区块列表。默认情况下，Conflux每个纪元只执行最后200个区块（请注意，在正常情况下，纪元应该要小得多）。
 
 #### 参数
 
@@ -1972,7 +1972,7 @@ params: [
 
 `Object` - 包含账户的待处理交易信息的对象。
 
-* `firstTxStatus`: `OBJECT` - 一个只有一个字段`pending`的对象，它的值是第一个挂起交易的状态。 只有三种情况：`futureNonce`、`notEnoughCash`。 或者只是一个字符串 `ready`。
+* `firstTxStatus`: `OBJECT` - 一个只有一个字段`pending`的对象，它的值是第一个挂起交易的状态。只有三种情况：`futureNonce`、`notEnoughCash`。或者只是一个字符串 `ready`。
 * `pendingCount`: `QUANTITY` - 挂起交易的数量
 * `pendingTransactions`: `ARRAY` - 挂起交易的[交易](#cfx_gettransactionbyhash)数组
 
@@ -2012,7 +2012,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cfx_getAccountPendingTransaction
 #### 参数
 
 1. `QUANTITY` - 区块编号。
-2. `Boolean` - 如果 `true`，返回完整的交易对象。 如果为 `false`，只会返回交易的哈希值。
+2. `Boolean` - 如果 `true`，返回完整的交易对象。如果为 `false`，只会返回交易的哈希值。
 
 ```json
 params: [
@@ -2081,7 +2081,7 @@ curl --location --request POST 'http://localhost:12537' \
 
 ### cfx_getPoSRewardByEpoch
 
-通过对应的 PoW epoch编号，获取 PoS epoch的奖励信息。 只有在 PoS epoch结束时发生的 PoW epoch才会有奖励信息。 其他将返回空值（null）。
+通过对应的 PoW epoch编号，获取 PoS epoch的奖励信息。只有在 PoS epoch结束时发生的 PoW epoch才会有奖励信息。其他将返回空值（null）。
 
 #### 添加于
 
@@ -2169,8 +2169,8 @@ params: [
 
 * `powBaseReward`: `QUANTITY` - PoW 基本奖励金额
 * `interestRate`: `QUANTITY` - PoS 利率
-* `storagePointProp`: `QUANTITY` - 整数参数，确定将转换为存储点的赞助存储的比例。 该比例的计算公式为： `storagePointProp / (storagePointProp + 10**18)`.
-* `baseFeeShareProp`: `QUANTITY` - 整数参数，确定将奖励给矿工的交易基础费用的比例。 从 Conflux-rust v2.4.0 开始添加。 该比例的计算公式为： `baseFeeShareProp / (baseFeeShareProp + 10**18)`.
+* `storagePointProp`: `QUANTITY` - 整数参数，确定将转换为存储点的赞助存储的比例。该比例的计算公式为： `storagePointProp / (storagePointProp + 10**18)`.
+* `baseFeeShareProp`: `QUANTITY` - 整数参数，确定将奖励给矿工的交易基础费用的比例。从 Conflux-rust v2.4.0 开始添加。该比例的计算公式为： `baseFeeShareProp / (baseFeeShareProp + 10**18)`.
 
 ##### 示例
 
@@ -2204,20 +2204,20 @@ curl --location --request POST 'http://localhost:12537' \
 
 ### cfx_newFilter
 
-该函数创建一个用于跟踪使用情况的日志过滤器。 它返回一个日志过滤器ID，可以通过[cfx_getFilterChanges](#cfx_getfilterchanges) 命令使用，以检索从最近执行的交易中新生成的日志。 在这种情况下，该 RPC（远程过程调用）将忽略上下文中的 `from` 字段。 此函数还可以通过[cfx_getFilterLogs](#cfx_getfilterlogs) 使用，以检索与过滤器条件匹配的所有日志。 在这种情况下， `from*` 字段会被考虑。
+该函数创建一个用于跟踪使用情况的日志过滤器。它返回一个日志过滤器ID，可以通过[cfx_getFilterChanges](#cfx_getfilterchanges) 命令使用，以检索从最近执行的交易中新生成的日志。在这种情况下，该 RPC（远程过程调用）将忽略上下文中的 `from` 字段。此函数还可以通过[cfx_getFilterLogs](#cfx_getfilterlogs) 使用，以检索与过滤器条件匹配的所有日志。在这种情况下， `from*` 字段会被考虑。
 
-需要注意的是，该过滤器对象将在最后一次请求后的一段时间内处于不活动状态后过期，通常为60秒。 这个过期持续时间由节点配置。 为了避免丢失日志跟踪，建议根据需要刷新或重新创建过滤器。
+需要注意的是，该过滤器对象将在最后一次请求后的一段时间内处于不活动状态后过期，通常为60秒。这个过期持续时间由节点配置。为了避免丢失日志跟踪，建议根据需要刷新或重新创建过滤器。
 
 #### 参数
 
 1. `object` - 日志过滤对象：
-    * `fromEpoch`: `QUANTITY|TAG` - (可选，默认为`"latest_checkpoint"`)整数纪元号，或字符串 `"latest_state"`、`"latest_confirmed"`、`"latest_checkpoint"` 或 `"earliest"`，详见 [纪元号参数](#the-default-epochnumber-parameter)。 需要搜索的起始纪元 需要注意的是，[cfx_getFilterChanges] 将忽略此参数。
-    * `toEpoch`: `QUANTITY|TAG` - (可选，默认为: `"latest_state"`) 纪元号，或字符串 `"latest_state"`, `"latest_confirmed"`, `"latest_checkpoint"` or `"earliest"`, 详见 [纪元号参数](#the-default-epochnumber-parameter)。 搜索将持续到(包括)这个纪元数。
+    * `fromEpoch`: `QUANTITY|TAG` - (可选，默认为`"latest_checkpoint"`)整数纪元号，或字符串 `"latest_state"`、`"latest_confirmed"`、`"latest_checkpoint"` 或 `"earliest"`，详见 [纪元号参数](#the-default-epochnumber-parameter)。需要搜索的起始纪元需要注意的是，[cfx_getFilterChanges] 将忽略此参数。
+    * `toEpoch`: `QUANTITY|TAG` - (可选，默认为: `"latest_state"`) 纪元号，或字符串 `"latest_state"`, `"latest_confirmed"`, `"latest_checkpoint"` or `"earliest"`, 详见 [纪元号参数](#the-default-epochnumber-parameter)。搜索将持续到(包括)这个纪元数。
     * `fromBlock`: `QUANTITY` - (可选，默认为: `null`)。 The start block to search. 需要注意的是，[cfx_getFilterChanges] 将忽略此参数。
-    * `toBlock`: `QUANTITY` - (可选， 默认为: `null`)。 搜索将被应用持续到(包括) 此指定区块。
-    * `blockHashes`: `Array` `DATA` - (可选，默认为: `null`)搜索会被应用到最多128个区块哈希的数组。 如果不是`null`，则会覆盖 from/to 纪元 字段。
-    * `address`: `Array` of `BASE32` - (可选, 默认为: `null`) 搜索合约地址。 如果为 `null`, 匹配所有。 如果指定了，日志必须由这些合约中的一个生成。
-    * `topics`: `Array` - (可选, 默认值: `null`) 每个主题32个字节。 日志可以有 `4` 个主题：事件签名和最多 `3` 个索引事件参数。 `topics` 的元素与相应的日志主题匹配。 示例： `["0xA", null, ["0xB", "0xC", 空]` 将日志与 `"0xA"` 匹配为第一个主题和 (`"0xB"` 或 `"0xC"`)为第三个主题。 如果为 `null`, 匹配所有。
+    * `toBlock`: `QUANTITY` - (可选， 默认为: `null`)。搜索将被应用持续到(包括) 此指定区块。
+    * `blockHashes`: `Array` `DATA` - (可选，默认为: `null`)搜索会被应用到最多128个区块哈希的数组。如果不是`null`，则会覆盖 from/to 纪元 字段。
+    * `address`: `Array` of `BASE32` - (可选, 默认为: `null`) 搜索合约地址。如果为 `null`, 匹配所有。如果指定了，日志必须由这些合约中的一个生成。
+    * `topics`: `Array` - (可选, 默认值: `null`) 每个主题32个字节。日志可以有 `4` 个主题：事件签名和最多 `3` 个索引事件参数。 `topics` 的元素与相应的日志主题匹配。示例： `["0xA", null, ["0xB", "0xC", 空]` 将日志与 `"0xA"` 匹配为第一个主题和 (`"0xB"` 或 `"0xC"`)为第三个主题。如果为 `null`, 匹配所有。
 
 ```json
 params: [
@@ -2263,7 +2263,7 @@ curl --location --request POST 'http://localhost:12537' \
 
 Create a block filter for following up usage. 返回区块过滤器ID，可通过 [cfx_getFilterChanges](#cfx_getfilterchanges) 使用以检索最近执行的区块。
 
-需要注意的是，该过滤器对象将在最后一次请求后的一段时间内处于不活动状态后过期，通常为60秒。 这个过期持续时间由节点配置。 为了避免丢失日志跟踪，建议根据需要刷新或重新创建过滤器。
+需要注意的是，该过滤器对象将在最后一次请求后的一段时间内处于不活动状态后过期，通常为60秒。这个过期持续时间由节点配置。为了避免丢失日志跟踪，建议根据需要刷新或重新创建过滤器。
 
 #### 参数
 
@@ -2300,7 +2300,7 @@ curl --location --request POST 'http://localhost:12537' \
 
 ### cfx_newPendingTransactionFilter
 
-创建一个用于跟踪待处理交易的过滤器。 返回交易过滤器ID，可以通过 [cfx_getFilterChanges](#cfx_getfilterchanges) 使用以检索 **准备好但尚未执行** 的交易。
+创建一个用于跟踪待处理交易的过滤器。返回交易过滤器ID，可以通过 [cfx_getFilterChanges](#cfx_getfilterchanges) 使用以检索 **准备好但尚未执行** 的交易。
 
 :::注意
 
@@ -2308,7 +2308,7 @@ curl --location --request POST 'http://localhost:12537' \
 
 :::
 
-此外，需要注意的是，该过滤器对象将在最后一次请求后的一段时间内处于不活动状态后过期，通常为60秒。 这个过期持续时间由节点配置。 为了避免丢失日志跟踪，建议根据需要刷新或重新创建过滤器。
+此外，需要注意的是，该过滤器对象将在最后一次请求后的一段时间内处于不活动状态后过期，通常为60秒。这个过期持续时间由节点配置。为了避免丢失日志跟踪，建议根据需要刷新或重新创建过滤器。
 
 #### 参数
 
@@ -2345,7 +2345,7 @@ curl --location --request POST 'http://localhost:12537' \
 
 ### cfx_getFilterChanges
 
-获取自上次检索以来的过滤器变化。 返回值取决于提供的过滤器ID的类型。 过滤器ID可以从当前RPC中返回：
+获取自上次检索以来的过滤器变化。返回值取决于提供的过滤器ID的类型。过滤器ID可以从当前RPC中返回：
 
 * [cfx_newFilter](#cfx_newfilter): new logs generated from newly executed transactions matching the filter. 需要注意的是，此RPC将忽略 `from*` 字段。
 * [cfx_newBlockFilter](#cfx_newblockfilter)：新执行的区块。
@@ -2435,7 +2435,7 @@ curl --location --request POST 'http://localhost:12537' \
 
 ### cfx_uninstallFilter
 
-卸载指定的过滤器。 返回一个布尔值，指示卸载是否成功。
+卸载指定的过滤器。返回一个布尔值，指示卸载是否成功。
 
 #### 参数
 
@@ -2482,7 +2482,7 @@ curl --location --request POST 'http://localhost:12537' \
 
 :::note
 
-公共RPC端点运行在[Confura](../../core-endpoints.md#1-confura)之上，如果提供了api密钥，则支持此方法。 对于普通节点，此方法也受支持，但只能在本地环境中访问。
+公共RPC端点运行在[Confura](../../core-endpoints.md#1-confura)之上，如果提供了api密钥，则支持此方法。对于普通节点，此方法也受支持，但只能在本地环境中访问。
 
 :::
 
@@ -2606,7 +2606,7 @@ curl --location --request POST 'http://localhost:12537' \
 
 ### cfx_getFeeBurnt
 
-返回1559交易机制下烧毁的总交易燃气费用。 从 Conflux-rust v2.4.0 开始添加。
+返回1559交易机制下烧毁的总交易燃气费用。从 Conflux-rust v2.4.0 开始添加。
 
 #### 参数
 
