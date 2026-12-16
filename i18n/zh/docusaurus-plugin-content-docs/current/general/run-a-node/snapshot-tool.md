@@ -27,11 +27,11 @@ tags:
 
 ## 简介
 
-The Conflux Blockchain Data [Snapshot Tool (aka Archive-Tool)](https://github.com/conflux-fans/archive-tool) is designed to help users quickly set up a Conflux node from a snapshot. 该工具提供了下载链接，且默认情况下会下载当天的数据库快照数据。 快照工具在运行一个节点时可以节省用于下载和同步所有区块链数据所需的数周时间。 此工具是可选的，但**强烈建议使用**。 此工具支持使用curl命令的**断点续传** 。 如果在此过程中发生错误，建议用户跟随脚本提示操作。
+The Conflux Blockchain Data [Snapshot Tool (aka Archive-Tool)](https://github.com/conflux-fans/archive-tool) is designed to help users quickly set up a Conflux node from a snapshot. 该工具提供了下载链接，且默认情况下会下载当天的数据库快照数据。快照工具在运行一个节点时可以节省用于下载和同步所有区块链数据所需的数周时间。此工具是可选的，但**强烈建议使用**。此工具支持使用curl命令的**断点续传** 。如果在此过程中发生错误，建议用户跟随脚本提示操作。
 
 ## 先决条件
 
-首先，确保你的系统中安装了curl。 如果没有安装，你可以从[这里](https://curl.se/)下载并安装。
+首先，确保你的系统中安装了curl。如果没有安装，你可以从[这里](https://curl.se/)下载并安装。
 
 ## 下载快照数据
 
@@ -104,7 +104,7 @@ download.bat
 tar -xvzf conflux-fullnode-db-snapshot-2023-09-20.tgz -C ./run
 ```
 
-快照数据包括`pos_config`文件夹，Conflux客户端版本也包含`pos_config` 文件夹。 你可以选择其中任何一个。
+快照数据包括`pos_config`文件夹，Conflux客户端版本也包含`pos_config` 文件夹。你可以选择其中任何一个。
 
 然后，你可以启动你的节点。
 
@@ -130,6 +130,6 @@ tar -xvzf conflux-fullnode-db-snapshot-2023-09-20.tgz -C ./run
 
 ### 归档节点快照数据是否包含全状态数据？
 
-不包含。 如果你想设置一个全状态归档节点，你需要从头同步数据。
+不包含。如果你想设置一个全状态归档节点，你需要从头同步数据。
 
-Confura公共RPC服务是一个全状态归档节点。 你可以使用它来查询全状态数据。
+Confura公共RPC服务是一个全状态归档节点。你可以使用它来查询全状态数据。
