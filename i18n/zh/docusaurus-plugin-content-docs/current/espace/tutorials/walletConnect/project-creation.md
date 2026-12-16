@@ -24,7 +24,7 @@ tags: [ 教程, WalletConnect ]
 
 ### 第2步：注册或登录
 
-1. 如果您还没有账户，您需要注册。 点击“注册（Sign Up）”按钮并按照提供的说明进行操作。
+1. 如果您还没有账户，您需要注册。点击“注册（Sign Up）”按钮并按照提供的说明进行操作。
 2. 如果您已经有账户，点击“登录（Log In）”按钮并输入您的凭据。
 
 [![Sign In](../img/walletconnect-sign-in.png)](../img/walletconnect-sign-in.png)
@@ -53,7 +53,7 @@ tags: [ 教程, WalletConnect ]
 
 1. 设置和配置您的项目后，导航到仪表板中标记为“仪表板（Dashboard"）”的部分。
 
-2. 您的 `ProjectId`  将在这里显示。 这是您的应用程序与 WalletConnect 服务交互时需要的一个唯一标识符。
+2. 您的 `ProjectId`  将在这里显示。这是您的应用程序与 WalletConnect 服务交互时需要的一个唯一标识符。
 
 [![Project Dashboard](../img/walletconnect-dashboard.png)](../img/walletconnect-dashboard.png)
 
@@ -63,4 +63,4 @@ tags: [ 教程, WalletConnect ]
 - 如果您正在使用 Vue.js 框架在 Conflux 上开发 Dapp，请参考这个教程：[Vue.js WalletConnect Integration](/docs/espace/tutorials/walletConnect/vuejs)
 - 对于在Conflux上使用Next.js框架开发Dapp的开发者，请访问以下链接：[Next.js WalletConnect集成](/docs/espace/tutorials/walletConnect/nextjs)
 
-此指南帮助开发者设置 WalletConnect 项目并获取 `ProjectId`，这对于将 WalletConnect 集成到 dapps 中是必要的。 确保您的设置和配置与您的应用程序需求相符，以确保用户体验流畅。
+此指南帮助开发者设置 WalletConnect 项目并获取 `ProjectId`，这对于将 WalletConnect 集成到 dapps 中是必要的。确保您的设置和配置与您的应用程序需求相符，以确保用户体验流畅。
