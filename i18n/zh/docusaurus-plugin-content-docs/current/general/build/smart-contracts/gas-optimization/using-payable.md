@@ -25,7 +25,7 @@ The way you write constructors can influence the deployment cost of your contrac
 
 **代码演示**
 
-下面有两个简单的合约，`BasicConstructor` 和 `AdvancedConstructor`。 它们都很简单，唯一的区别是构造函数是否被标记为 `payable`。
+下面有两个简单的合约，`BasicConstructor` 和 `AdvancedConstructor`。它们都很简单，唯一的区别是构造函数是否被标记为 `payable`。
 
 - `BasicConstructor` 没有使用 `payable` 修饰。
 - `AdvancedConstructor` 使用 `payable` 修饰，它可以在部署时接收以太币。
@@ -43,7 +43,7 @@ contract AdvancedConstructor {
 }
 ```
 
-部署时，`AdvancedConstructor` 使用的 gas（67102）比 `BasicConstructor`（67161）少。 在这种情况下，被标记为 `payable` 的构造函数稍微减少了 gas。尽管差异很小，但也说明了使用 `payable` 修饰构造函数会在一定程度上减少部署开销。
+部署时，`AdvancedConstructor` 使用的 gas（67102）比 `BasicConstructor`（67161）少。在这种情况下，被标记为 `payable` 的构造函数稍微减少了 gas。尽管差异很小，但也说明了使用 `payable` 修饰构造函数会在一定程度上减少部署开销。
 
 gas 消耗的差异可以归因于 EVM 处理部署字节码的方式。 `payable` 修饰符可能会使构造函数的字节码有略微不同，这可能是由于在部署期间对存储访问和函数访问方式的优化。
 
