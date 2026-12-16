@@ -27,15 +27,15 @@ tags:
   - 教程
 ---
 
-Graph Node是索引子图并通过 GraphQL API 提供查询结果数据的组件。 因此，它是索引器堆栈的核心，Graph Node的正确操作对于运行成功的索引器至关重要。
+Graph Node是索引子图并通过 GraphQL API 提供查询结果数据的组件。因此，它是索引器堆栈的核心，Graph Node的正确操作对于运行成功的索引器至关重要。
 
-此文提供了Graph Node的概述，以及一些索引器可用的更高级选项。 详细的文档和说明可以在[Graph Node repository](https://github.com/graphprotocol/graph-node)中找到。
+此文提供了Graph Node的概述，以及一些索引器可用的更高级选项。详细的文档和说明可以在[Graph Node repository](https://github.com/graphprotocol/graph-node)中找到。
 
 ## Graph Node
 
 [Graph Node](https://github.com/graphprotocol/graph-node) 是在 The Graph Network 上为 Subgraphs 进行索引的参考实现，它连接区块链客户端，索引 subgraphs 并使索引的数据可供查询。
 
-Graph Node（以及整个索引器堆栈）可以在裸机或云环境中运行。 该中心化索引组件的灵活性对于The Graph Protocol的鲁棒性至关重要。 Graph Node可以通过[源代码编译构建](https://github.com/graphprotocol/graph-node)，索引器可以使用提供的[Docker镜像](https://hub.docker.com/r/graphprotocol/graph-node)之一。
+Graph Node（以及整个索引器堆栈）可以在裸机或云环境中运行。该中心化索引组件的灵活性对于The Graph Protocol的鲁棒性至关重要。 Graph Node可以通过[源代码编译构建](https://github.com/graphprotocol/graph-node)，索引器可以使用提供的[Docker镜像](https://hub.docker.com/r/graphprotocol/graph-node)之一。
 
 ### PostgreSQL 数据库
 
@@ -43,13 +43,13 @@ Graph Node 的主要存储库，其中存储了 Subgraph 数据，以及关于 S
 
 ### 网络客户端
 
-为了对一个网络进行索引，Graph Node需要通过EVM兼容的JSON-RPC API访问网络客户端。 该 RPC 可能连接到单个客户端，也可能是更复杂的设置，跨多个客户端进行负载均衡。
+为了对一个网络进行索引，Graph Node需要通过EVM兼容的JSON-RPC API访问网络客户端。该 RPC 可能连接到单个客户端，也可能是更复杂的设置，跨多个客户端进行负载均衡。
 
-一些子图只需要一个全节点就能支持索引特性，而部分子图可能需要支持额外RPC功能的节点。 具体而言，作为索引的一部分进行`eth_calls`的子图将需要支持[EIP-1898](https://eips.ethereum.org/EIPS/eip-1898)的存档节点，而具有`callHandlers`、`blockHandlers`和`call`过滤器的子图则需要支持`trace_filter`（[请参见此处的跟踪模块文档](https://openethereum.github.io/JSONRPC-trace-module)）。
+一些子图只需要一个全节点就能支持索引特性，而部分子图可能需要支持额外RPC功能的节点。具体而言，作为索引的一部分进行`eth_calls`的子图将需要支持[EIP-1898](https://eips.ethereum.org/EIPS/eip-1898)的存档节点，而具有`callHandlers`、`blockHandlers`和`call`过滤器的子图则需要支持`trace_filter`（[请参见此处的跟踪模块文档](https://openethereum.github.io/JSONRPC-trace-module)）。
 
 ### IPFS 节点
 
-Subgraph 部署元数据存储在 IPFS 网络中。 Graph Node主要在子图部署期间访问IPFS节点，以获取子图清单和所有链接文件。 网络索引程序不需要托管自己的IPFS节点。 网络的IPFS节点托管在[https://ipfs.network.thegraph.com](https://ipfs.network.thegraph.com/)。
+Subgraph 部署元数据存储在 IPFS 网络中。 Graph Node主要在子图部署期间访问IPFS节点，以获取子图清单和所有链接文件。网络索引程序不需要托管自己的IPFS节点。网络的IPFS节点托管在[https://ipfs.network.thegraph.com](https://ipfs.network.thegraph.com/)。
 
 ### 从源代码开始
 
@@ -82,7 +82,7 @@ createdb graph-node`
 
 ### 前提条件
 
-- **Ethereum node** - 默认情况下，docker compose设置将使用 mainnet: [http://host.docker.internal:8545](http://host.docker.internal:8545/) 连接到您主机上的以太坊节点。 你可以通过更新`docker-compose.yml`文件中的网络名称和URL来替换此设置。
+- **Ethereum node** - 默认情况下，docker compose设置将使用 mainnet: [http://host.docker.internal:8545](http://host.docker.internal:8545/) 连接到您主机上的以太坊节点。你可以通过更新`docker-compose.yml`文件中的网络名称和URL来替换此设置。
 
 ### 设置
 
