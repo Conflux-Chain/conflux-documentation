@@ -34,7 +34,7 @@ Subgraph的定义包含了几个文件：
 - `schema.graphql`：一个GraphQL模式，定义了你的subgraph存储的数据，以及如何通过GraphQL查询它
 - `AssemblyScript Mappings`： [AssemblyScript](https://github.com/AssemblyScript/assemblyscript) 代码，将事件数据转换为你的模式中定义的实体（例如本教程中的` mapping.ts` ）
 
-> 为了在The Graph的去中心化网络上使用你的subgraph，你需要创建一个API密钥。 建议你给你的subgraph添加至少10,000 GRT的通证。
+> 为了在The Graph的去中心化网络上使用你的subgraph，你需要创建一个API密钥。建议你给你的subgraph添加至少10,000 GRT的通证。
 
 在你详细了解清单文件的内容之前，你需要安装 [Graph CLI](https://github.com/graphprotocol/graph-cli) ，它是你构建和部署subgraph所需要的工具。
 
@@ -52,11 +52,11 @@ Graph CLI是用JavaScript编写的，你需要安装 `yarn`或 `npm`来使用它
 
 `npm install -g @graphprotocol/graph-cli`
 
-安装完成后，`graph init` 命令可以用来设置一个新的subgraph项目，可以从一个现有的合约或一个示例subgraph开始。 这个命令可以用来在Subgraph Studio上创建一个subgraph，只需传入 `graph init --product subgraph-studio`。 如果你已经将智能合约部署到你喜欢的网络上，那么从该合约引导一个新的subgraph可以是一个很好的开始方式。
+安装完成后，`graph init` 命令可以用来设置一个新的subgraph项目，可以从一个现有的合约或一个示例subgraph开始。这个命令可以用来在Subgraph Studio上创建一个subgraph，只需传入 `graph init --product subgraph-studio`。如果你已经将智能合约部署到你喜欢的网络上，那么从该合约引导一个新的subgraph可以是一个很好的开始方式。
 
 ## 从现有的合约开始
 
-以下命令创建了一个子图，用于索引现有合约的所有事件。 它尝试从 Etherscan 获取合约 ABI，如果失败则请求本地文件路径。 如果任何可选参数缺失，则会引导您通过交互式表单进行设置。
+以下命令创建了一个子图，用于索引现有合约的所有事件。它尝试从 Etherscan 获取合约 ABI，如果失败则请求本地文件路径。如果任何可选参数缺失，则会引导您通过交互式表单进行设置。
 
 ```
 graph init \
@@ -71,13 +71,13 @@ graph init \
 
 ## 从示例 Subgraph 开始
 
-第二种模式`graph init`支持从示例 subgraph 创建新项目。 使用以下命令来执行此操作：
+第二种模式`graph init`支持从示例 subgraph 创建新项目。使用以下命令来执行此操作：
 
 ```
 graph init --studio <SUBGRAPH_SLUG>
 ```
 
-该示例子图基于Dani Grant的Gravity合约，该合约管理用户头像并在创建或更新头像时发出 `NewGravatar` 或 `UpdateGravatar` 事件。 该子图通过将`Gravatar`实体写入图节点存储来处理这些事件，并根据事件确保这些实体被更新。 以下章节将介绍构成此示例子图的文件。
+该示例子图基于Dani Grant的Gravity合约，该合约管理用户头像并在创建或更新头像时发出 `NewGravatar` 或 `UpdateGravatar` 事件。该子图通过将`Gravatar`实体写入图节点存储来处理这些事件，并根据事件确保这些实体被更新。以下章节将介绍构成此示例子图的文件。
 
 ## 在现有的 Subgraph 中添加新的数据源
 
