@@ -20,9 +20,9 @@ tags: [ GAS 优化, 智能合约 ]
 
 ### 优化数据存储
 
-使用紧凑的变量打包(Use Tight Variable Packing)：将较小的数据类型组合到一个单一的存储槽中，以利用 Solidity 的存储打包的优势。 例如，在一个结构体中将 uint8、uint16 或 bool 型组合使用，使它们适应单个 32 字节的存储槽。
+使用紧凑的变量打包(Use Tight Variable Packing)：将较小的数据类型组合到一个单一的存储槽中，以利用 Solidity 的存储打包的优势。例如，在一个结构体中将 uint8、uint16 或 bool 型组合使用，使它们适应单个 32 字节的存储槽。
 
-最小化状态变量：仅在链上存储必要的数据。 对于较大的数据，考虑使用链下存储解决方案（如 IPFS），并在链上存储其哈希值以保证数据的完整性。
+最小化状态变量：仅在链上存储必要的数据。对于较大的数据，考虑使用链下存储解决方案（如 IPFS），并在链上存储其哈希值以保证数据的完整性。
 
 Use bytes32 over string: If possible, use bytes32 for fixed-size strings, as it is more gas-efficient than the dynamically-sized string type.
 
@@ -43,7 +43,7 @@ Short-Circuit Evaluation: In if statements and logical expressions, order condit
 ### Use Libraries and Delegate Calls
 
 Libraries for Reusable Code: Deploy reusable code as libraries. Libraries can be deployed once and then used by many contracts, reducing the deployment and execution gas costs.
-委托调用：使用委托调用实现模块化架构。 这样可以减少合约中的字节码数量，从而降低部署和执行成本。
+委托调用：使用委托调用实现模块化架构。这样可以减少合约中的字节码数量，从而降低部署和执行成本。
 
 ### Efficient Event Logging
 
