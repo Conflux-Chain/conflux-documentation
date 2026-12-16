@@ -20,7 +20,7 @@ tags:
 
 ## 概览
 
-Accounts in Conflux can be compared to "bank accounts", as they store CFX. 用户可以创建和管理他们的账户，存入CFX，并发送交易。 账户地址是一个标识账户的唯一的字符串，用于从Conflux VM的巨大表中检索账户信息，该表存储了账户内容和余额。
+Accounts in Conflux can be compared to "bank accounts", as they store CFX. 用户可以创建和管理他们的账户，存入CFX，并发送交易。账户地址是一个标识账户的唯一的字符串，用于从Conflux VM的巨大表中检索账户信息，该表存储了账户内容和余额。
 
 :::note
 
@@ -49,7 +49,7 @@ cfxtest:aatktb2te25ub7dmyag3p8bbdgr31vrbeajcg9pwkc
 
 ### 外部账户和公私钥对
 
-EOA由一对加密密钥组成：一个公钥和一个私钥。 私钥是一个64个十六进制字符的字符串，用于签署交易并掌管与该账户相关的资金。 公钥密码学确保交易不会被伪造，并且发送者可以证明交易请求的真实性。 这可以防止恶意行为者广播假交易。
+EOA由一对加密密钥组成：一个公钥和一个私钥。私钥是一个64个十六进制字符的字符串，用于签署交易并掌管与该账户相关的资金。公钥密码学确保交易不会被伪造，并且发送者可以证明交易请求的真实性。这可以防止恶意行为者广播假交易。
 
 这是一个作为示例的私钥：
 
@@ -74,7 +74,7 @@ cfx:aajfvxvhz6mna0md1b68mpg9puygt18tm6nynadnf6
 
 ### 智能合约账户
 
-[智能合约](./contracts.md)也有地址，用户可以通过发送交易与它们交互。 合约地址在合约部署时确定，计算规则在core space和espace之间有所不同。
+[智能合约](./contracts.md)也有地址，用户可以通过发送交易与它们交互。合约地址在合约部署时确定，计算规则在core space和espace之间有所不同。
 
 ## Comparison of Different Account Types
 
