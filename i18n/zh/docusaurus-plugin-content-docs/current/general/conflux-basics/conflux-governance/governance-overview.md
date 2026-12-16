@@ -18,7 +18,7 @@ tags:
 
 ## **治理模式 — CFX 投票**
 
-所有的协议变更和用于发展生态的资金最终都会由 DAO 治理。 所有 Conflux 生态参与者都可以通过锁定他们的通证一段时间来获得投票权。 投票权将按照如下方式授予：
+所有的协议变更和用于发展生态的资金最终都会由 DAO 治理。所有 Conflux 生态参与者都可以通过锁定他们的通证一段时间来获得投票权。投票权将按照如下方式授予：
 
 > 季度数 × 通证数 × 0.25
 
@@ -29,7 +29,7 @@ tags:
 - 锁定期限超过半年：每个 CFX 有 0.5 票
 - 锁定期限超过一年：每个 CFX 有 1 票
 
-当通证被锁定以获得投票权时，用户仍然保留了 Staking 利息的权利。 他们不能在通证被锁定后取出通证或缩短锁定期限。
+当通证被锁定以获得投票权时，用户仍然保留了 Staking 利息的权利。他们不能在通证被锁定后取出通证或缩短锁定期限。
 
 CFX投票网站：[https://www.confluxhub.io/](https://www.confluxhub.io/)
 
@@ -49,11 +49,11 @@ CFX投票网站：[https://www.confluxhub.io/](https://www.confluxhub.io/)
 
 ![https://forum.conflux.fun/uploads/default/optimized/2X/a/a130c233c13e8e3605c8bb69276429e80aaf5edc_2_690x410.png](https://forum.conflux.fun/uploads/default/optimized/2X/a/a130c233c13e8e3605c8bb69276429e80aaf5edc_2_690x410.png)
 
-5 - 点击 Lock 进行锁定操作，输入要锁定的 cfx 数量，换取投票权。 投票权将按照：季度数 × 通证数 × 0.25 的方式授予。
+5 - 点击 Lock 进行锁定操作，输入要锁定的 cfx 数量，换取投票权。投票权将按照：季度数 × 通证数 × 0.25 的方式授予。
 
 ![https://forum.conflux.fun/uploads/default/optimized/2X/a/a8bf5aaa24c5023222a7cc0931b603b77b6db46d_2_502x500.jpeg](https://forum.conflux.fun/uploads/default/optimized/2X/a/a8bf5aaa24c5023222a7cc0931b603b77b6db46d_2_502x500.jpeg)
 
-6 - 选择锁定期限。 CFX 的锁定期限有一个季度、半年和一年可供选择。 最短的期限是一个季度（91 天），最长的期限是一年。 季度数 × 通证数 × 0.25 = 投票权
+6 - 选择锁定期限。 CFX 的锁定期限有一个季度、半年和一年可供选择。最短的期限是一个季度（91 天），最长的期限是一年。季度数 × 通证数 × 0.25 = 投票权
 
 ![https://forum.conflux.fun/uploads/default/optimized/2X/a/a70227c18490590fca1a692b90850cc9cf3a8da0_2_464x500.jpeg](https://forum.conflux.fun/uploads/default/optimized/2X/a/a70227c18490590fca1a692b90850cc9cf3a8da0_2_464x500.jpeg)
 
