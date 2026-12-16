@@ -10,12 +10,7 @@ keywords:
   - EVM
   - state-variables
   - uint256
-tags:
-  [
-    Initialization,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Initialization, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Efficient Initialization
