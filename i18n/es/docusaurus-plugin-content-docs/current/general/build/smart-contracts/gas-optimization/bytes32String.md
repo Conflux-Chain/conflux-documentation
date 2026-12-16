@@ -11,12 +11,7 @@ keywords:
   - AND-operation
   - bit-shift
   - gas-efficiency
-tags:
-  [
-    Bytes32 vs String,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Bytes32 vs String, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Bytes32 vs String
