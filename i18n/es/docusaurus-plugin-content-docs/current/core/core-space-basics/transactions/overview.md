@@ -18,12 +18,7 @@ keywords:
   - cfx_sendRawTransaction
   - Wallets (billeteras)
   - SDKs
-tags:
-  [
-    Transacciones,
-    Transaction Fields,
-    Ciclo de vida de la transacción
-  ]
+tags: [ Transacciones, Transaction Fields, Ciclo de vida de la transacción ]
 
 displayed_sidebar: coreSidebar
 ---
