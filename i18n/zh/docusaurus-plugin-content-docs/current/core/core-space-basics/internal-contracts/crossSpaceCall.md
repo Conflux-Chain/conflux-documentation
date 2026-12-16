@@ -86,11 +86,11 @@ interface CrossSpaceCall {
 }
 ```
 
-注意：`CrossSpaceCall`合约部署在Core Space。 它只能从Core Space调用。
+注意：`CrossSpaceCall`合约部署在Core Space。它只能从Core Space调用。
 
 ## 进一步说明
 
-有关如何使用 `CrossSpaceCall` 合约在Core Space 和 eSpace 之间跨域 CFX 和数据的详细信息，请[查看此处](/docs/espace/build/cross-space-bridge)。 你也可以在那里找到 JS 和 Solidity 的示例。
+有关如何使用 `CrossSpaceCall` 合约在Core Space 和 eSpace 之间跨域 CFX 和数据的详细信息，请[查看此处](/docs/espace/build/cross-space-bridge)。你也可以在那里找到 JS 和 Solidity 的示例。
 
 ## 跨空间桥 Dapp
 
