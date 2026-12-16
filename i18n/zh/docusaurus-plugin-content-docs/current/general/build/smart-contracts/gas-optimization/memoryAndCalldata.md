@@ -16,9 +16,9 @@ tags: [ Memory 与 Calldata, GAS 优化, 智能合约 ]
 
 # Memory 与 Calldata
 
-1. `memory` : 通常用于修饰函数参数和函数内的临时变量。 此类变量存储在内存中，不会永久保存在区块链上。
+1. `memory` : 通常用于修饰函数参数和函数内的临时变量。此类变量存储在内存中，不会永久保存在区块链上。
 
-2. `calldata` : 与 memory 类似，存储在内存中而不会永久保存在区块链上。 主要区别是 calldata 变量是不可变的，常用于修饰函数参数。
+2. `calldata` : 与 memory 类似，存储在内存中而不会永久保存在区块链上。主要区别是 calldata 变量是不可变的，常用于修饰函数参数。
 
 了解更多：[数据存储位置和赋值行为](https://docs.soliditylang.org/en/latest/types.html#data-location)
 
