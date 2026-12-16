@@ -59,11 +59,11 @@ For detailed behavior, examples, and client-side handling recommendations, see: 
 
 ### 公共端点
 
-Confura 为主网和测试网提供了多个可用的 RPC 端点。 我们已根据选定的优先级对它们进行排序，并提供了简要描述。 如果您不确定选择哪一个，请选择列表顶部附近的 RPC 端点。
+Confura 为主网和测试网提供了多个可用的 RPC 端点。我们已根据选定的优先级对它们进行排序，并提供了简要描述。如果您不确定选择哪一个，请选择列表顶部附近的 RPC 端点。
 
 #### 主网
 
-Conflux eSpace 主网的链 ID 为 `1030(0x406)`。 相应的区块链浏览器 URL 是 https://evm.confluxscan.org。
+Conflux eSpace 主网的链 ID 为 `1030(0x406)`。相应的区块链浏览器 URL 是 https://evm.confluxscan.org。
 
 | RPC 端点                                | 类型        | 备注             |
 | ------------------------------------- | --------- | -------------- |
@@ -76,7 +76,7 @@ Conflux eSpace 主网的链 ID 为 `1030(0x406)`。 相应的区块链浏览器 
 
 #### 测试网
 
-Conflux eSpace 测试网的链 ID 为 `71(0x47)`。 相应的区块链浏览器 URL 是 https://evmtestnet.confluxscan.org。
+Conflux eSpace 测试网的链 ID 为 `71(0x47)`。相应的区块链浏览器 URL 是 https://evmtestnet.confluxscan.org。
 
 | RPC 端点                             | 类型        | 备注        |
 | ---------------------------------- | --------- | --------- |
@@ -88,7 +88,7 @@ Conflux eSpace 测试网的链 ID 为 `71(0x47)`。 相应的区块链浏览器 
 
 ### 速率限制
 
-为了保持服务的可用性，免费版本设有访问频率限制。 如果你需要更高级别的 RPC 服务，你可以通过 [Web3 Paywall](../general/build/tools/web3paywall.md) 进行购买，或者可以直接发送邮件到 [bd@confluxnetwork.org](mailto:bd@confluxnetwork.org) 向 Conflux 基金会申请。
+为了保持服务的可用性，免费版本设有访问频率限制。如果你需要更高级别的 RPC 服务，你可以通过 [Web3 Paywall](../general/build/tools/web3paywall.md) 进行购买，或者可以直接发送邮件到 [bd@confluxnetwork.org](mailto:bd@confluxnetwork.org) 向 Conflux 基金会申请。
 
 这里提供了各种费用等级及其访问速率限制的参考信息。
 
@@ -160,4 +160,4 @@ These options are useful when you want different pricing, service tiers, regiona
 
 ### 如何获取 Confura 高级 API 密钥？
 
-Confura 是由 Conflux 基金会提供的公共 RPC 服务，可以免费使用。 对于免费级别，您不需要 API 密钥。 要获取更高级别的 RPC 服务，您可以在 [Web3 Paywall ](../general/build/tools/web3paywall.md) 上进行购买，或者发送邮件到 [bd@confluxnetwork.org](mailto:bd@confluxnetwork.org) 向 Conflux 基金会申请。
+Confura 是由 Conflux 基金会提供的公共 RPC 服务，可以免费使用。对于免费级别，您不需要 API 密钥。要获取更高级别的 RPC 服务，您可以在 [Web3 Paywall ](../general/build/tools/web3paywall.md) 上进行购买，或者发送邮件到 [bd@confluxnetwork.org](mailto:bd@confluxnetwork.org) 向 Conflux 基金会申请。
