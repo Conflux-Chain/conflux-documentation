@@ -14,12 +14,7 @@ keywords:
   - king-of-ether
   - gas-limit
   - prevention
-tags:
-  [
-    Unchecked Low-Level Calls,
-    Security,
-    Contratos Inteligentes
-  ]
+tags: [ Unchecked Low-Level Calls, Security, Contratos Inteligentes ]
 ---
 
 # Unchecked Low-Level Calls
