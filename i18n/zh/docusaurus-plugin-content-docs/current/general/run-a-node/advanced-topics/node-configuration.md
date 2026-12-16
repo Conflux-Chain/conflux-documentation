@@ -6,7 +6,7 @@ tags:
   - node
 ---
 
-Conflux节点提供了丰富的配置选项，允许通过修改这些设置来调整节点行为。 本文档提供了节点配置选项及其含义的概述。
+Conflux节点提供了丰富的配置选项，允许通过修改这些设置来调整节点行为。本文档提供了节点配置选项及其含义的概述。
 
 ## How to configure nodes
 
@@ -16,7 +16,7 @@ The configuration file for Conflux nodes is `hydra.toml`(`testnet.toml` for test
 
 ### 命令行参数
 
-节点也可以使用命令行参数进行配置，**命令行参数的优先级高于配置文件**。 例如，可以使用`--jsonrpc-http-port`参数指定节点的JSON-RPC端口。
+节点也可以使用命令行参数进行配置，**命令行参数的优先级高于配置文件**。例如，可以使用`--jsonrpc-http-port`参数指定节点的JSON-RPC端口。
 
 ```shell
 ./conflux --jsonrpc-http-port 12537
@@ -28,7 +28,7 @@ The configuration file for Conflux nodes is `hydra.toml`(`testnet.toml` for test
 
 ### 节点类型
 
-节点类型，有三个可能的值：`full（完整）`、`archive（归档）`、`light（轻）`。 默认值为`full`。
+节点类型，有三个可能的值：`full（完整）`、`archive（归档）`、`light（轻）`。默认值为`full`。
 
 ```toml
 node_type="full"
@@ -36,7 +36,7 @@ node_type="full"
 
 ### 链ID
 
-链ID，用于识别Conflux网络。 核心空间（Core Space）主网的链ID为**1029**，eSpace主网的链ID为**1030**。 测试网的链ID分别为1和71。
+链ID，用于识别Conflux网络。核心空间（Core Space）主网的链ID为**1029**，eSpace主网的链ID为**1030**。测试网的链ID分别为1和71。
 
 ```toml
 chain_id=1029
@@ -98,7 +98,7 @@ max_estimation_gas_limit = 30_000_000
 
 ### 数据索引
 
-与交易（tx）和区块相关的RPC接口默认不支持查询历史数据。 如果需要查询历史数据，必须启用数据索引。
+与交易（tx）和区块相关的RPC接口默认不支持查询历史数据。如果需要查询历史数据，必须启用数据索引。
 
 ```toml
 persist_block_number_index=true
@@ -275,7 +275,7 @@ persist_tx_index=true
 max_estimation_gas_limit=30000000
 ```
 
-### 我的节点运行了一段时间后，我想启用`executive_trace`配置。 我需要重新同步数据吗？
+### 我的节点运行了一段时间后，我想启用`executive_trace`配置。我需要重新同步数据吗？
 
 Yes, you need to resynchronize the data.
 
