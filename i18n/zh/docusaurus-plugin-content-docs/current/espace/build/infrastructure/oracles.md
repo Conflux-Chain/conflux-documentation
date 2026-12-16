@@ -27,7 +27,7 @@ keywords:
 tags: [ 预言机, Pyth, Witnet ]
 ---
 
-预言机是一种数据提供服务，使得区块链上的智能合约能够访问链下数据源。 这一功能至关重要，因为基于以太坊的智能合约，默认情况下无法访问存储在区块链网络之外的信息。 想要了解更多信息，您可以查阅[以太坊的预言机文档](https://ethereum.org/en/developers/docs/oracles/)。
+预言机是一种数据提供服务，使得区块链上的智能合约能够访问链下数据源。这一功能至关重要，因为基于以太坊的智能合约，默认情况下无法访问存储在区块链网络之外的信息。想要了解更多信息，您可以查阅[以太坊的预言机文档](https://ethereum.org/en/developers/docs/oracles/)。
 
 Conflux eSpace 上已经有可用的预言机服务。
 
@@ -38,7 +38,7 @@ Conflux eSpace 上已经有可用的预言机服务。
 A Conflux-maintained, Pyth-compatible price oracle is deployed as a drop-in read-side replacement — source at [conflux-fans/oracle-contracts](https://github.com/conflux-fans/oracle-contracts), deployed at `0x5286BD91e2C79fE066926a15193C7e531bBF6750` on eSpace mainnet and `0x838c40B3904FAfBc21b670c97b0dFeE7D8D0a016` on testnet. The spot price read functions and price feed IDs are unchanged for the major assets.
 :::
 
-Pyth 是业内知名的预言机服务，提供**更智能的数据用于更智能的合约**。 通过提供来自机构级供应商的可靠、低延迟市场数据，确保您智能合约的安全性。 开发者可以利用高保真度的预言机数据源构建应用程序，这些数据源专为关键任务系统设计。
+Pyth 是业内知名的预言机服务，提供**更智能的数据用于更智能的合约**。通过提供来自机构级供应商的可靠、低延迟市场数据，确保您智能合约的安全性。开发者可以利用高保真度的预言机数据源构建应用程序，这些数据源专为关键任务系统设计。
 
 Pyth remains integrated in Conflux eSpace until the sunset date above. See its [documentation](https://docs.pyth.network/documentation/pythnet-price-feeds/evm#mainnets) for how to use it in your smart contracts.
 
@@ -55,7 +55,7 @@ Pyth remains integrated in Conflux eSpace until the sunset date above. See its [
   - 构建您自己的自定义和参数化数据源。
   - 可依赖互联网上任意公共数据源与API的组合
   - 获取完全不可预测且无偏的随机数
-  - 通过CCDR实现多链合约互连 (_跨链数据请求_)
+  - 通过CCDR实现多链合约互连(_跨链数据请求_)
 - **无缝衔接**
   - 支持从智能合约直接获取数据更新
   - 支持使用原生 _$CFX_ 代币向预言机支付查询费用
