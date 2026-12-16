@@ -11,12 +11,7 @@ keywords:
   - zero-bytes
   - function-selectors
   - ExampleContract
-tags:
-  [
-    MethodId Optimization,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ MethodId Optimization, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # MethodId Optimization
