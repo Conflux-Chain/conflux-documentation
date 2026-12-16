@@ -11,12 +11,7 @@ keywords:
   - ContractA
   - ContractB
   - MonolithicContract
-tags:
-  [
-    Monolithic Architecture,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Monolithic Architecture, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Use Monolithic Contract Architecture
