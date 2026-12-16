@@ -19,11 +19,11 @@ tags: [ 未经检查的低级调用, Security, 智能合约 ]
 
 # 未经检查的低级调用
 
-未经检查的低级调用在智能合约开发中是常见的漏洞来源。 这些调用包括`call()`，`delegatecall()`，`staticcall()`和 `send()`，当它们失败时不会回滚交易，而是返回布尔值`false`。 未检查这些返回值可能导致严重的安全问题。
+未经检查的低级调用在智能合约开发中是常见的漏洞来源。这些调用包括`call()`，`delegatecall()`，`staticcall()`和 `send()`，当它们失败时不会回滚交易，而是返回布尔值`false`。未检查这些返回值可能导致严重的安全问题。
 
-The `send()` function in Ethereum is notoriously unreliable for transferring ether due to its strict gas limit of 2300. 这意味着如果接收地址的回退函数需要的气体超过此限额，`send()` 操作将不会成功。 如果不正确地管理这个限制，可能会导致严重的漏洞。
+The `send()` function in Ethereum is notoriously unreliable for transferring ether due to its strict gas limit of 2300. 这意味着如果接收地址的回退函数需要的气体超过此限额，`send()` 操作将不会成功。如果不正确地管理这个限制，可能会导致严重的漏洞。
 
-一个著名的例子是2016年臭名昭著的"King of Ether" 游戏。 该游戏的设计是将支付最多的玩家加冕为“国王”，并将头衔和相关的以太币转移到每个新的最高支付者。 然而，由于`send()` 函数的限制，当接收者的回退函数需要超过2300燃气时，合约未能正确地转移以太币。 As a result, some participants did not receive their due payments, leading to significant financial losses. 这一事件凸显了在智能合约中谨慎处理以太币交易的重要性。
+一个著名的例子是2016年臭名昭著的"King of Ether" 游戏。该游戏的设计是将支付最多的玩家加冕为“国王”，并将头衔和相关的以太币转移到每个新的最高支付者。然而，由于`send()` 函数的限制，当接收者的回退函数需要超过2300燃气时，合约未能正确地转移以太币。 As a result, some participants did not receive their due payments, leading to significant financial losses. 这一事件凸显了在智能合约中谨慎处理以太币交易的重要性。
 
 For an in-depth analysis of what went wrong and the lessons learned, you can review the detailed [King of Ether postmortem](https://www.kingoftheether.com/postmortem.html).
 
@@ -35,7 +35,7 @@ Here is a simple bank contract that includes functions to deposit and withdraw E
 
 - **`depositFunds()`**：用户可以通过此函数向合约存入以太币。
 
-- **`withdrawFunds()`**：此函数允许用户从合约中提取他们的全部余额。 首先检查用户的余额是否大于零，然后尝试将相应数量的以太币发送到用户的地址。 **如果 `send()` 调用失败，用户的余额将变为零。**
+- **`withdrawFunds()`**：此函数允许用户从合约中提取他们的全部余额。首先检查用户的余额是否大于零，然后尝试将相应数量的以太币发送到用户的地址。**如果 `send()` 调用失败，用户的余额将变为零。**
 
 - **`checkContractBalance()`**：它只是返回合约地址的余额。
 
@@ -161,8 +161,8 @@ contract SecureCaller {
 
 为了避免这类漏洞，考虑以下措施：
 
-1. **强制返回值检查**：必须始终验证`send()` 和`call()`的返回值。 忽略这些可能导致未发现的失误，从而危害合约的完整性和用户资金。
+1. **强制返回值检查**：必须始终验证`send()` 和`call()`的返回值。忽略这些可能导致未发现的失误，从而危害合约的完整性和用户资金。
 
 2. **优先考虑更安全的交易方法**：在以太币交易中，始终优先使用`call()` 方法而不是`send()`方法 。 `call()`允许更大的燃气灵活性，并应与稳健的安全防护措施一起使用，如重入防护，以防止常见的攻击向量，比如重入攻击。
 
-3. **Implement Reputable Utility Libraries**: Use well-tested libraries such as OpenZeppelin’s [Address library](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/utils/Address.sol) (It wraps a low-level call to check the return value.) 安全地管理低级调用。 这些库提供了增强的安全功能，处理边缘情况和异常，确保即使发生错误，也能安全、可预测地进行管理。
+3. **Implement Reputable Utility Libraries**: Use well-tested libraries such as OpenZeppelin’s [Address library](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/utils/Address.sol) (It wraps a low-level call to check the return value.) 安全地管理低级调用。这些库提供了增强的安全功能，处理边缘情况和异常，确保即使发生错误，也能安全、可预测地进行管理。
