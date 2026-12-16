@@ -25,7 +25,7 @@ keywords:
 tags: [ ConfluxScan ]
 ---
 
-[ConfluxScan](https://evm.confluxscan.org/) 是 Conflux 网络的区块浏览器，就像以太坊的 Etherscan 一样。 它为开发者提供了一个 [**RESTful API**](https://evmapi.confluxscan.org/doc) 来查询 **聚合的区块链数据**。 该 API 可以免费使用，并且与 [Etherscan API](https://etherscan.io/apis) 兼容。
+[ConfluxScan](https://evm.confluxscan.org/) 是 Conflux 网络的区块浏览器，就像以太坊的 Etherscan 一样。它为开发者提供了一个 [**RESTful API**](https://evmapi.confluxscan.org/doc) 来查询 **聚合的区块链数据**。该 API 可以免费使用，并且与 [Etherscan API](https://etherscan.io/apis) 兼容。
 
 ## 使用场景
 
@@ -38,7 +38,7 @@ tags: [ ConfluxScan ]
 - 验证合约的源代码，获取合约的 ABI
 - 通过时间戳查询区块号
 
-您可以使用 ConfluxScan API 来获取您想要的数据。 完整的 API 端点列表，请参见 [API swagger 文档](https://evmapi.confluxscan.org/doc)。 You can also visit [API swagger doc spec json](https://evmapi.confluxscan.org/spec) to obtain the raw file describing the API and provide it as LLM context.
+您可以使用 ConfluxScan API 来获取您想要的数据。完整的 API 端点列表，请参见 [API swagger 文档](https://evmapi.confluxscan.org/doc)。 You can also visit [API swagger doc spec json](https://evmapi.confluxscan.org/spec) to obtain the raw file describing the API and provide it as LLM context.
 
 ## API 端点
 
