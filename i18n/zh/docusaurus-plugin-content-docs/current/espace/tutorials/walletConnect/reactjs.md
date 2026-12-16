@@ -19,6 +19,11 @@ tags: [ 教程, WalletConnect ]
 
 # 在Conflux链上将WalletConnect与您的React应用集成
 
+:::caution Web3Modal is now Reown AppKit
+
+For a new integration, follow Reown's [upgrade guide](https://docs.reown.com/appkit/upgrade/from-w3m-to-reown). Your existing WalletConnect project ID continues to work.
+:::
+
 本教程将指导你如何将WalletConnect无缝集成到您的React应用程序中，使用户能够与Conflux eSpace进行交互，从而为您的用户提供一种安全且直观的方式来，将他们的钱包连接到你在Conflux eSpace上的dApp上。
 
 [![React Demo](../img/walletconnect-react.png)](../img/walletconnect-react.png)
@@ -31,7 +36,7 @@ tags: [ 教程, WalletConnect ]
 
 ## 第 1 步：设置你的React项目
 
-如果你尚未创建React项目，请首先设置一个。 如果你已经有一个现有的项目，则可以跳过此步骤。
+如果你尚未创建React项目，请首先设置一个。如果你已经有一个现有的项目，则可以跳过此步骤。
 
 ```bash
 npx create-react-app web3modal-conflux-react
@@ -65,7 +70,7 @@ import { ReactNode } from "react";
 // 0. Setup queryClient
 const queryClient = new QueryClient();
 
-// 1. Get projectId at https://cloud.walletconnect.com
+// 1. Get projectId at https://cloud.reown.com
 const projectId = "YOUR_PROJECT_ID";
 
 // 2. Create wagmiConfig
@@ -184,4 +189,4 @@ export default App;
 
 ```
 
-按照上面的步骤，你已经将 Web3Modal 集成到了你的React应用中。 这将使用户能够通过Web3Modal连接他们的钱包，并使用Wagmi和React查询与Conflux eSpace交互。 你现在可以继续开发你的应用程序，添加更多功能。
+按照上面的步骤，你已经将 Web3Modal 集成到了你的React应用中。这将使用户能够通过Web3Modal连接他们的钱包，并使用Wagmi和React查询与Conflux eSpace交互。你现在可以继续开发你的应用程序，添加更多功能。

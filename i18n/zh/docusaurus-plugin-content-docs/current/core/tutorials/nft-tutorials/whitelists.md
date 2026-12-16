@@ -25,9 +25,9 @@ tags: [ NFT, 白名单, 教程 ]
 
 # 在CoreSpace使用Hardhat的默克尔树NFT白名单
 
-使用默克尔树白名单提供了一种经济高效的方法，将 NFT分发给预定义的地址列表。 它确保只有白名单上的地址才能铸造 NFT，从而增强了安全性和效率。 直接在智能合约中写入数千个地址的白名单将导致大量的燃气费用，此外由于最大交易燃气限制，可能无法在单个交易中更新如此庞大的白名单。 然而，在默克尔树验证过程中，叶节点和证明可以存储在链下，而只需将根值存储在链上，这种方法显著节省了燃气费用，并使得只需一次交易即可设置白名单。
+使用默克尔树白名单提供了一种经济高效的方法，将 NFT分发给预定义的地址列表。它确保只有白名单上的地址才能铸造 NFT，从而增强了安全性和效率。直接在智能合约中写入数千个地址的白名单将导致大量的燃气费用，此外由于最大交易燃气限制，可能无法在单个交易中更新如此庞大的白名单。然而，在默克尔树验证过程中，叶节点和证明可以存储在链下，而只需将根值存储在链上，这种方法显著节省了燃气费用，并使得只需一次交易即可设置白名单。
 
-本教程将指导您如何使用 Hardhat 在Conflux CoreSpace 上创建、编写和部署带有默克尔树白名单的ERC721 NFT智能合约。 同时，还将向您展示如何使用 merkletreejs 创建默克尔树白名单。 有关实际示例，请参阅 [Conflux-NFT-MerkleTree-Whitelist](https://github.com/ConfluxDAO/Conflux-NFT-MerkleTree-Whitelist) 仓库。
+本教程将指导您如何使用 Hardhat 在Conflux CoreSpace 上创建、编写和部署带有默克尔树白名单的ERC721 NFT智能合约。同时，还将向您展示如何使用 merkletreejs 创建默克尔树白名单。有关实际示例，请参阅 [Conflux-NFT-MerkleTree-Whitelist](https://github.com/ConfluxDAO/Conflux-NFT-MerkleTree-Whitelist) 仓库。
 
 如果您不熟悉 Hardhat，请参考 [Hardhat 文档](https://hardhat.org/getting-started/)。
 
@@ -51,13 +51,13 @@ npm install --save-dev hardhat
 npx hardhat
 ```
 
-在提示时，请在所有问题上按Enter键选择默认项目设置。 这将创建一个带有所有必要配置的基本Hardhat项目设置。
+在提示时，请在所有问题上按Enter键选择默认项目设置。这将创建一个带有所有必要配置的基本Hardhat项目设置。
 
 [![Create Project](../imgs/nft-tutorials/whitelist-hardhat-create-project.png)](../imgs/nft-tutorials/whitelist-hardhat-create-project.png)
 
 ## 第2步: 安装相关程序
 
-安装 OpenZeppelin 合约，以安全、经过审计地实施的 ERC721 代币。 接着，安装 Hardhat-Conflux-Plugin，它基于 js-conflux-sdk 构建，为部署和交互提供类似的接口。 最后，安装merkletreejs 和 keccak256 以从您的白名单地址创建一个默克尔树。
+安装 OpenZeppelin 合约，以安全、经过审计地实施的 ERC721 代币。接着，安装 Hardhat-Conflux-Plugin，它基于 js-conflux-sdk 构建，为部署和交互提供类似的接口。最后，安装merkletreejs 和 keccak256 以从您的白名单地址创建一个默克尔树。
 
 ```bash
 npm install @openzeppelin/contracts hardhat-conflux js-conflux-sdk keccak256 merkletreejs
@@ -176,7 +176,7 @@ library MerkleProof {
 
 在 `scripts` 目录中创建一个新脚本`generateTree.js`来部署您的合约。
 
-使用 JavaScript 脚本从您的白名单地址创建一个默克尔树。 您可以使用像`merkletreejs`和`keccak256`这样的库。
+使用 JavaScript 脚本从您的白名单地址创建一个默克尔树。您可以使用像`merkletreejs`和`keccak256`这样的库。
 
 ```javascript
 const { MerkleTree } = require("merkletreejs");
@@ -280,7 +280,7 @@ npx hardhat run scripts/deploy.js --network cfxTestnet
 
 ## 第7步：使用白名单铸造 NFT
 
-要铸造一个NFT，您可以使用一个直接与您的智能合约中的 `mint`函数交互的脚本。 此脚本将会向指定地址铸造一个NFT并附带证明。
+要铸造一个NFT，您可以使用一个直接与您的智能合约中的 `mint`函数交互的脚本。此脚本将会向指定地址铸造一个NFT并附带证明。
 
 在`scripts`文件夹中创建另一个脚本，命名为`mintNFT.js`：
 
@@ -332,4 +332,4 @@ npx hardhat run scripts/mintNFT.js --network cfxTestnet
 
 ## 结论
 
-此设置提供了一种经济高效的方式，使用默克尔树将 NFT分发到白名单地址。 每个步对于确保您的 NFT 分发的安全性和效率都是必不可少的。 请务必在测试环境中彻底测试，然后再部署到主网。
+此设置提供了一种经济高效的方式，使用默克尔树将 NFT分发到白名单地址。每个步对于确保您的 NFT 分发的安全性和效率都是必不可少的。请务必在测试环境中彻底测试，然后再部署到主网。

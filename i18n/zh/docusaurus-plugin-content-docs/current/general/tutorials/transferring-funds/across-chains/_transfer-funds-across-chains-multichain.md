@@ -17,11 +17,11 @@ keywords:
 :::note 提醒币安用户和 bCFX 持有者：在币安上，Conflux 被列为封装的 ERC-20 代币(bCFX)，而不是原生的 CFX。 Conflux eSpace和BNB Chain使用兼容EVM的地址，但这些地址位于不同的区块链上。
 :::
 
-[Multichain](https://conflux.multichain.org/#/router)是支持多个网络的跨链桥。 通过 Multichain，您可以在不同的网络之间桥接不同的代币到 Conflux eSpace 或从 Conflux eSpace 到其他网络。 在本教程中，我们将通过Multichain将BNB Chain中的bCFX转移到Conflux eSpace。
+[Multichain](https://conflux.multichain.org/#/router)是支持多个网络的跨链桥。通过 Multichain，您可以在不同的网络之间桥接不同的代币到 Conflux eSpace 或从 Conflux eSpace 到其他网络。在本教程中，我们将通过Multichain将BNB Chain中的bCFX转移到Conflux eSpace。
 
 ## 前提条件
 - 一个存有 bCFX 和 BNB 的 BNB Chain 账户。
-- 为了本教程的目的，我们将使用 Multichain 将 bCFX 从 BNB Chain 桥接到 Conflux eSpace。 然而，Multichain也支持其它链和代币。
+- 为了本教程的目的，我们将使用 Multichain 将 bCFX 从 BNB Chain 桥接到 Conflux eSpace。然而，Multichain也支持其它链和代币。
 - 请确保你的MetaMask钱包已经连接到了Conflux eSpace网络。
 
 ## 通过Multichain将bCFX桥接到Conflux eSpace

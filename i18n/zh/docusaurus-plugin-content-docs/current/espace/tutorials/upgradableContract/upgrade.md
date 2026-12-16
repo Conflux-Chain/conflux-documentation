@@ -46,7 +46,7 @@ Next, we'll proceed with the tutorial on how to implement this pattern on Conflu
 
 ## 1. 项目设置
 
-首先，确保你已经安装了 Node.js 和 npm。 然后，创建一个新目录并初始化项目：
+首先，确保你已经安装了 Node.js 和 npm。然后，创建一个新目录并初始化项目：
 
 ```
 mkdir upgradeable-contract-demo

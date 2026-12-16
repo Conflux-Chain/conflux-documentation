@@ -27,7 +27,7 @@ keywords:
 tags: [ 节点 ]
 ---
 
-eSpace 和 Core Space 共用一个节点程序，请参考 [Core Space 节点操作指南](/docs/category/run-a-node) 来运行节点。 以下是一些特定于 eSpace 的配置。
+eSpace 和 Core Space 共用一个节点程序，请参考 [Core Space 节点操作指南](/docs/category/run-a-node) 来运行节点。以下是一些特定于 eSpace 的配置。
 
 ## eSpace RPC 配置
 
@@ -53,7 +53,7 @@ sinle_mpt_space = "evm"
 
 ## eSpace 的链 ID
 
-eSpace 主网的链 ID 是 1030，测试网是 71。 通常情况下，您不需要更改这个设置。
+eSpace 主网的链 ID 是 1030，测试网是 71。通常情况下，您不需要更改这个设置。
 
 ```toml
 evm_chain_id = 1030

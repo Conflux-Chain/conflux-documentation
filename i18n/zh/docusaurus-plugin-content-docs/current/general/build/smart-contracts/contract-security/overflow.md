@@ -17,7 +17,7 @@ tags: [ 整数溢出, Security, 智能合约 ]
 
 # 整数溢出
 
-2018年4月，BeautyChain（BEC）代币上发生了一起涉及整数溢出漏洞的重大事件。 该漏洞使攻击者能够凭空生成大量的BEC代币，导致了巨额财务损失，并削弱了该代币的价值。
+2018年4月，BeautyChain（BEC）代币上发生了一起涉及整数溢出漏洞的重大事件。该漏洞使攻击者能够凭空生成大量的BEC代币，导致了巨额财务损失，并削弱了该代币的价值。
 
 有关BeautyChain事件的更详细信息，您可以访问以下资源：
 
@@ -73,4 +73,4 @@ contract Asset {
 
 1. 在Solidity `0.8.0`之前，在合约中使用[SafeMath 库](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/release-v4.0/contracts/utils/math/SafeMath.sol)，可以在整数溢出的情况下抛出错误。
 
-2. 在Solidity `0.8.0`之后, 内置了SafeMath,使得这类问题变得罕见。 然而,开发人员有时候会使用`unchecked`块来节省gas ，暂时禁用整数溢出检查。 For additional information on this technique and its implications for gas optimization, refer to the [Gas Optimization - Unchecked guide](../gas-optimization/unchecked.md). Always ensure there is no potential for integer overflow vulnerabilities when using this approach.
+2. 在Solidity `0.8.0`之后, 内置了SafeMath,使得这类问题变得罕见。然而,开发人员有时候会使用`unchecked`块来节省gas ，暂时禁用整数溢出检查。 For additional information on this technique and its implications for gas optimization, refer to the [Gas Optimization - Unchecked guide](../gas-optimization/unchecked.md). Always ensure there is no potential for integer overflow vulnerabilities when using this approach.

@@ -11,12 +11,7 @@ keywords:
   - AND-operation
   - bit-shift
   - gas-efficiency
-tags:
-  [
-    Bitmap Bitwise Operation,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Bitmap Bitwise Operation, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Bitmap & Bitwise operation

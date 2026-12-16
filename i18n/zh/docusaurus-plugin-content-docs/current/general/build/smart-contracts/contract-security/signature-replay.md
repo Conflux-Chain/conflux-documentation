@@ -31,7 +31,7 @@ For a more detailed report on this incident, you can read further on Blockworks 
 
 通常有两种常见的签名重放攻击类型：
 
-1. **标准重放攻击**: 一次性签名被反复利用，导致对NBA的“The Association”系列NFT进行了数千次未经授权的铸造。 有关此签名重放攻击的详细信息，请参阅Decrypt的报告: [NBA在以太坊NFT发售中出现问题，'The Association'遭受攻击  - Decrypt](https://decrypt.co/99567/nba-botches-ethereum-nft-drop-as-the-association-suffers-exploit).
+1. **标准重放攻击**: 一次性签名被反复利用，导致对NBA的“The Association”系列NFT进行了数千次未经授权的铸造。有关此签名重放攻击的详细信息，请参阅Decrypt的报告: [NBA在以太坊NFT发售中出现问题，'The Association'遭受攻击  - Decrypt](https://decrypt.co/99567/nba-botches-ethereum-nft-drop-as-the-association-suffers-exploit).
 
 该文章涵盖了在NFT发布过程中被利用的安全漏洞，导致了数千次未经授权的铸造。
 
@@ -39,7 +39,7 @@ For a more detailed report on this incident, you can read further on Blockworks 
 
 ## 易受签名重放攻击的合约示例
 
-下面的`SigAuth`合约是一个`ERC20`代币合约，该合约包含一个可被签名重放攻击利用的铸造函数。 它使用链下签名来允许白名单地址铸造指定数量的代币。 The contract stores a `signer` address to verify the authenticity of signatures.
+下面的`SigAuth`合约是一个`ERC20`代币合约，该合约包含一个可被签名重放攻击利用的铸造函数。它使用链下签名来允许白名单地址铸造指定数量的代币。 The contract stores a `signer` address to verify the authenticity of signatures.
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -126,6 +126,6 @@ To prevent signature replay attacks, you can use the following methods:
 您可以在 [OpenZeppelin的EIP-712 文档](https://docs.openzeppelin.com/contracts/5.x/api/utils#EIP712)中找到更详细的执行指南和工具。
 
 4.**实施CIP-23以提高跨链操作的安全性**:
-CIP-23 是以太坊 EIP-712 在**Conflux core space**的改编版本, 旨在增强跨链操作的安全性。 它引入了特定措施来防止重放攻击，确保对于EVM兼容链的签名不能被重放到Conflux core space，反之亦然。
+CIP-23 是以太坊 EIP-712 在**Conflux core space**的改编版本, 旨在增强跨链操作的安全性。它引入了特定措施来防止重放攻击，确保对于EVM兼容链的签名不能被重放到Conflux core space，反之亦然。
 
 更多信息和详细准则可在 [Conflux CIP-23](https://github.com/Conflux-Chain/CIPs/blob/master/CIPs/cip-23.md)找到。

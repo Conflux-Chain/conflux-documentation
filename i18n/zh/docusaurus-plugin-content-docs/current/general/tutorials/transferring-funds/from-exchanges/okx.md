@@ -21,18 +21,18 @@ tags:
 
 - 一个OKX账户。
 
-- 在OKX上至少交易了0.1个CFX。 您可以使用CFX/ETH和CFX/USDT交易对进行交易。 要了解如何在OKX进行现货交易，请参阅：如何进行现货交易。
+- 在OKX上至少交易了0.1个CFX。您可以使用CFX/ETH和CFX/USDT交易对进行交易。要了解如何在OKX进行现货交易，请参阅：如何进行现货交易。
 
 - 如有必要，请确保您已完成任何必要的KYC验证步骤以启用提款功能。
 
-- 一个连接到Conflux eSpace的MetaMask钱包。 要了解如何将您的MetaMask钱包连接到Conflux eSpace，请参阅：如何将MetaMask连接到Conflux eSpace。
+- 一个连接到Conflux eSpace的MetaMask钱包。要了解如何将您的MetaMask钱包连接到Conflux eSpace，请参阅：如何将MetaMask连接到Conflux eSpace。
 
 ## 如何使用Conflux Core网络将CFX从OKX转账至您的Fluent钱包
 
 
 :::tip
 
-本教程侧重于Fluent，但您也可以使用其他支持的钱包，如Ledger设备。 请查阅支持的钱包以获取更多信息。
+本教程侧重于Fluent，但您也可以使用其他支持的钱包，如Ledger设备。请查阅支持的钱包以获取更多信息。
 
 :::
 
@@ -121,7 +121,7 @@ import Image from '@theme/IdealImage';
 
 
 
-10. 恭喜！ 您已成功将CFX从OKX转账至您在Conflux Core上的Fluent账户。
+10. 恭喜！您已成功将CFX从OKX转账至您在Conflux Core上的Fluent账户。
 
 
 ```mdx-code-block
@@ -137,7 +137,7 @@ import Image from '@theme/IdealImage';
 
 :::tip
 
-本教程侧重于MetaMask，但您也可以使用其他支持的钱包，如Fluent和Ledger设备。 请查阅支持的钱包以获取更多信息。
+本教程侧重于MetaMask，但您也可以使用其他支持的钱包，如Fluent和Ledger设备。请查阅支持的钱包以获取更多信息。
 
 :::
 
@@ -221,7 +221,7 @@ import Image from '@theme/IdealImage';
 ```
 
 
-10.  恭喜！ 您已成功将CFX从OKX转账至您在Conflux eSpace上的Metamask账户。
+10.  恭喜！您已成功将CFX从OKX转账至您在Conflux eSpace上的Metamask账户。
 
 ```mdx-code-block
 

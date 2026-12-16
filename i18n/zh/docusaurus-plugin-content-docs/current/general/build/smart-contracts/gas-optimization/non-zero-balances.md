@@ -1,20 +1,6 @@
 ---
 displayed_sidebar: generalSidebar
-keywords:
-  [
-    smart contracts,
-    gas optimization,
-    Solidity,
-    ERC20,
-    non-zero balances,
-    storage variables,
-    Conflux,
-    Core Space,
-    eSpace,
-    SSTORE,
-    OpenZeppelin,
-    reentrancy guard
-  ]
+keywords: [ smart contracts, gas optimization, Solidity, ERC20, non-zero balances, storage variables, Conflux, Core Space, eSpace, SSTORE, OpenZeppelin, reentrancy guard ]
 tags: [ 非零余额, GAS 优化, 智能合约 ]
 ---
 
@@ -24,7 +10,7 @@ Initializing a storage variable from zero to a non-zero value is one of the most
 
 这就是为什么OpenZeppelin的重入保护机制使用1和2而不是0和1来标记函数的活跃和非活跃状态。 Changing a storage variable from one non-zero value to another only costs 5,000 gas.
 
-在ERC20的实际应用中，应该避免ERC20代币余额降至零。 始终在余额中保留少量代币。 这种方法可以实现类似的效果。 If an address frequently empties and reloads its account balance, it will lead to many zero-to-one writes, which are costly in terms of gas.
+在ERC20的实际应用中，应该避免ERC20代币余额降至零。始终在余额中保留少量代币。这种方法可以实现类似的效果。 If an address frequently empties and reloads its account balance, it will lead to many zero-to-one writes, which are costly in terms of gas.
 
 **Conflux Core Space 和 eSpace 的区别**
 

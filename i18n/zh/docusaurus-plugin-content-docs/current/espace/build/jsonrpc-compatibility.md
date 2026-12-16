@@ -135,9 +135,9 @@ Check [trace_blockSetAuth](https://github.com/Conflux-Chain/conflux-rust/blob/ma
 
 ## 备注
 
-* `eth_sendRawTransaction`支持传统交易（EIP-155）、类型1交易（EIP-2930）和类型2交易（EIP-1559）。 目前尚不支持类型-3的交易（EIP-4844）。
+* `eth_sendRawTransaction`支持传统交易（EIP-155）、类型1交易（EIP-2930）和类型2交易（EIP-1559）。目前尚不支持类型-3的交易（EIP-4844）。
 * 此处未列出的方法也不支持。
-* 没有所谓的 uncle（又称 ommer）区块。 `eth_getUncleByBlockHashAndIndex` 和 `eth_getUncleByBlockNumberAndIndex` 方法总是返回 `null`。 `eth_getUncleCountByBlockHash` 和 `eth_getUncleCountByBlockNumber` 方法对有效的区块 ID 返回零，对无效的区块 ID 返回 `null`。 此外，与 uncle 相关的区块元数据如 `sha3Uncles` 是空的哈希数组 sha3。
+* 没有所谓的 uncle（又称 ommer）区块。 `eth_getUncleByBlockHashAndIndex` 和 `eth_getUncleByBlockNumberAndIndex` 方法总是返回 `null`。 `eth_getUncleCountByBlockHash` 和 `eth_getUncleCountByBlockNumber` 方法对有效的区块 ID 返回零，对无效的区块 ID 返回 `null`。此外，与 uncle 相关的区块元数据如 `sha3Uncles` 是空的哈希数组 sha3。
 * 目前不支持非标准的 Geth 跟踪 API
 * 非标准 Parity 跟踪 API 正在开发中
 * A breaking change at v3.0.0: Trace RPC methods is compatible with parity and erigon, including `trace_block`, `trace_transaction`, `trace_filter`.
@@ -159,7 +159,7 @@ Block object returned by the `eth_getBlockByNumber`, `eth_getBlockByHash` RPC ha
 
 ### `pending` 标签
 
-仅 `eth_getTransactionCount` 方法支持`pending` 标签。 其他方法将 `pending` 标签视为`latest`
+仅 `eth_getTransactionCount` 方法支持`pending` 标签。其他方法将 `pending` 标签视为`latest`
 
 * eth_getTransactionCount ✅
 * eth_getBalance

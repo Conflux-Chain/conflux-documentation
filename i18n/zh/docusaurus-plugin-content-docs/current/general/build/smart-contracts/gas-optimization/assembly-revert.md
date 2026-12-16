@@ -6,7 +6,7 @@ displayed_sidebar: generalSidebar
 
 在智能合约中优化 Gas 使用时，使用汇编语言来实现 revert 语句可以节省 Gas。 While Solidity's `require` and `revert` statements are convenient, implementing the same functionality with assembly can be more gas-efficient.
 
-Solidity 在使用标准 revert 语句时，会因内存扩展和类型检查而产生额外的 Gas 消耗。 而通过使用汇编语言，我们可以绕过这些额外的开销，同时保持相同的功能。
+Solidity 在使用标准 revert 语句时，会因内存扩展和类型检查而产生额外的 Gas 消耗。而通过使用汇编语言，我们可以绕过这些额外的开销，同时保持相同的功能。
 
 ### Gas比较示例
 

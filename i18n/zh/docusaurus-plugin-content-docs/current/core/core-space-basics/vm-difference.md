@@ -20,7 +20,7 @@ keywords:
 tags: [ 虚拟机的差异 ]
 ---
 
-Core Space 的虚拟机在大多数情况下与 EVM 兼容，但存在一些差异。 本页列出了两者之间的差异。
+Core Space 的虚拟机在大多数情况下与 EVM 兼容，但存在一些差异。本页列出了两者之间的差异。
 
 ## 地址的计算
 
@@ -36,7 +36,7 @@ Certain EIPs relying on EIP-1820, for example, EIP-777, is not recommended to be
 
 :::
 
-1820 注册表是一个存储了实现某些接口的其他合约地址的合约 它用于实现 EIP-1820 标准。 1820 注册表部署在 Core Space hex40 地址 `0x88887eD889e776bCBe2f0f9932EcFaBcDfCd1820`
+1820 注册表是一个存储了实现某些接口的其他合约地址的合约它用于实现 EIP-1820 标准。 1820 注册表部署在 Core Space hex40 地址 `0x88887eD889e776bCBe2f0f9932EcFaBcDfCd1820`
 
 ## 区块 Gas 限制
 
@@ -54,7 +54,7 @@ Core Space has some [internal contracts](./internal-contracts/) that are not in 
 
 ### 存储抵押
 
-Conflux Core 引入了存储抵押物(CFS)机制，作为**使用存储空间的定价方法**。 原则上，该机制需要锁定一定数量的资金作为抵押品，以占用存储空间。 (**each storage entry occupies 64B (B is Bytes, byte)**, which is the size of the key/value pair in the world state). 这些抵押资金将保持锁定，直到相应的存储空间释放或被其他人接管。
+Conflux Core 引入了存储抵押物(CFS)机制，作为**使用存储空间的定价方法**。原则上，该机制需要锁定一定数量的资金作为抵押品，以占用存储空间。 (**each storage entry occupies 64B (B is Bytes, byte)**, which is the size of the key/value pair in the world state). 这些抵押资金将保持锁定，直到相应的存储空间释放或被其他人接管。
 
 Please refer to [Storage](./storage.md) for more details.
 

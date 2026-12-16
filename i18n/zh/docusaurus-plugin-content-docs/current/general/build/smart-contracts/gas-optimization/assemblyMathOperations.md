@@ -4,7 +4,7 @@ displayed_sidebar: generalSidebar
 
 # 使用汇编语言进行数学运算
 
-在以太坊智能合约中优化 gas 使用时，常见的数学操作可以通过使用汇编语言变得更加高效。 尽管 Solidity 提供了高级数学运算，但使用汇编语言实现可以显著节省 gas。
+在以太坊智能合约中优化 gas 使用时，常见的数学操作可以通过使用汇编语言变得更加高效。尽管 Solidity 提供了高级数学运算，但使用汇编语言实现可以显著节省 gas。
 
 ### 标准与汇编语言数学运算对比
 
@@ -113,7 +113,7 @@ function average(uint256 x, uint256 y) public pure returns (uint256 z) {
 - [Solady 库](https://github.com/Vectorized/solady)
 - [PRBMath 库](https://github.com/PaulRBerg/prb-math)
 
-**警告**: 汇编代码绕过了 Solidity 的安全特性。 在部署前，务必进行彻底的测试和审计。
+**警告**: 汇编代码绕过了 Solidity 的安全特性。在部署前，务必进行彻底的测试和审计。
 
 #### 关于 gas 优化的建议：
 

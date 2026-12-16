@@ -29,7 +29,7 @@ tags:
 
 ### 广播到网络
 
-完成上述步骤后，你将获得一个十六进制编码的原始交易 （rawTx）。 你可以使用 [`cfx_sendRawTransaction`](../../build/json-rpc/cfx-namespace.md#cfx_sendrawtransaction) 方法将其发送到网络。 成功调用此方法后，将返回一个交易哈希，可用来查询交易状态。
+完成上述步骤后，你将获得一个十六进制编码的原始交易 （rawTx）。你可以使用 [`cfx_sendRawTransaction`](../../build/json-rpc/cfx-namespace.md#cfx_sendrawtransaction) 方法将其发送到网络。成功调用此方法后，将返回一个交易哈希，可用来查询交易状态。
 
 ### 参考
 

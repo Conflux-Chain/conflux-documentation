@@ -4,9 +4,9 @@ displayed_sidebar: generalSidebar
 
 # 通过减少非零字节来降低燃气费用
 
-When optimizing gas usage in smart contracts, it's crucial to consider every aspect of data representation. 有一种常被忽视的优化技术是在可能的情况下避免在 calldata 中使用有符号整数。 这种方法可以在处理小的负数时节省燃气费用。
+When optimizing gas usage in smart contracts, it's crucial to consider every aspect of data representation. 有一种常被忽视的优化技术是在可能的情况下避免在 calldata 中使用有符号整数。这种方法可以在处理小的负数时节省燃气费用。
 
-以太坊对零字节的calldata收取`4`个燃气费用，而对非零字节收取`16`个燃气费用。 这种定价模式适用于函数调用。 因此，在某些场景下，使用无符号整数而非有符号整数可以节省燃气费用。
+以太坊对零字节的calldata收取`4`个燃气费用，而对非零字节收取`16`个燃气费用。这种定价模式适用于函数调用。因此，在某些场景下，使用无符号整数而非有符号整数可以节省燃气费用。
 
 **要点:**
 
@@ -19,7 +19,7 @@ When optimizing gas usage in smart contracts, it's crucial to consider every asp
 
 ### Understanding Two's Complement
 
-二进制补码是一种用于在二进制中表示带符号整数的数学运算。 在该系统中，负数是通过反转正数的所有位并加1来表示的。
+二进制补码是一种用于在二进制中表示带符号整数的数学运算。在该系统中，负数是通过反转正数的所有位并加1来表示的。
 
 **二进制补码示例:**
 
@@ -75,5 +75,5 @@ contract OptimizedContract {
 2. 如果必须使用负数，考虑使用偏移量方法，通过无符号整数表示值的范围，并在合约逻辑中应用偏移量。
 3. 请注意权衡利弊：虽然这个优化可以节省燃气，但它可能会使合约的使用变得不那么直观，并且需要额外的文档说明。
 
-**安全提示**: 在实现此优化时，确保你的合约逻辑能够正确处理所有预期值的范围。 不当使用无符号整数或偏移量表示法，如果不认真管理，可能导致下溢或溢出问题。
+**安全提示**: 在实现此优化时，确保你的合约逻辑能够正确处理所有预期值的范围。不当使用无符号整数或偏移量表示法，如果不认真管理，可能导致下溢或溢出问题。
 

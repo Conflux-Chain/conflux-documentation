@@ -161,4 +161,4 @@ By adopting ERC20Permit, you can create a smoother and more cost-effective token
 
 **燃气优化建议**
 
-🌟 在需要频繁进行授权和转账的场景中，建议使用 ERC20Permit。 这将显著减少交易数量和用户的总体燃气消耗。
+🌟 在需要频繁进行授权和转账的场景中，建议使用 ERC20Permit。这将显著减少交易数量和用户的总体燃气消耗。

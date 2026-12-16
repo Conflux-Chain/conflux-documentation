@@ -23,7 +23,7 @@ Issues can arise if it simultaneously updates a state variable to monitor its ba
 
 **混合以太币核算**
 
-未实现 `receive` 或 `fallback` 函数的合约无法通过常规转账 (使用`send`或者`transfer`)接收以太币。 但是，可以通过另一个合约的 `selfdestruct` 函数强制向这些合约发送以太币。 这种情况导致 `address(this).balance` (实际余额)大于记录的状态变量 `myBalance`。
+未实现 `receive` 或 `fallback` 函数的合约无法通过常规转账 (使用`send`或者`transfer`)接收以太币。但是，可以通过另一个合约的 `selfdestruct` 函数强制向这些合约发送以太币。这种情况导致 `address(this).balance` (实际余额)大于记录的状态变量 `myBalance`。
 
 ```solidity
  contract MixedAccounting {

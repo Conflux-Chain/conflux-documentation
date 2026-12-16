@@ -104,7 +104,7 @@ To prevent signature replay attacks, you can use the following methods:
    ```
 
 3. **Using EIP-712 for Structured Data**:
-   Implement EIP-712 to create a more secure and structured data signing experience, which helps prevent signature replays across different contexts and contracts.
+Implement EIP-712 to create a more secure and structured data signing experience, which helps prevent signature replays across different contexts and contracts.
 
    ```solidity
    // Utilizing EIP-712 to create a typed structured data signature

@@ -24,20 +24,20 @@ tags:
 
 ## 简介
 
-欢迎来到Conflux文档的术语表部分。 本节旨在为您提供Conflux及更广泛的区块链行业内关键术语和概念的清晰、简洁定义。
+欢迎来到Conflux文档的术语表部分。本节旨在为您提供Conflux及更广泛的区块链行业内关键术语和概念的清晰、简洁定义。
 
-术语按字母顺序排列，便于查找。 每个术语都包括一个直接的定义，并在适用的情况下，链接到我们文档中的更详细解释或外部资源。
+术语按字母顺序排列，便于查找。每个术语都包括一个直接的定义，并在适用的情况下，链接到我们文档中的更详细解释或外部资源。
 
 ## 定义
 
 ### **51%攻击**
-51%攻击指的是对区块链网络的潜在攻击，其中单个实体或组织能够控制网络大部分的挖矿哈希率。 这种控制允许他们通过改变交易的顺序、阻止新交易获得确认，甚至允许双重支付来破坏网络。 之所以称为“51%攻击”，是因为通常需要至少控制51%的网络哈希率才能成功。
+51%攻击指的是对区块链网络的潜在攻击，其中单个实体或组织能够控制网络大部分的挖矿哈希率。这种控制允许他们通过改变交易的顺序、阻止新交易获得确认，甚至允许双重支付来破坏网络。之所以称为“51%攻击”，是因为通常需要至少控制51%的网络哈希率才能成功。
 
 ### **账户**
-Conflux的全局状态是用一个账户模型来描述的，基本的存储组件称为账户。 每一个能够与Conflux世界交互的参与者，无论是人还是实体，都有其必要的信息以[地址](#address)和相应状态的键/值对的形式存储在一个账户α中。 详细信息请参考[general-accounts](./accounts.md)。
+Conflux的全局状态是用一个账户模型来描述的，基本的存储组件称为账户。每一个能够与Conflux世界交互的参与者，无论是人还是实体，都有其必要的信息以[地址](#address)和相应状态的键/值对的形式存储在一个账户α中。详细信息请参考[general-accounts](./accounts.md)。
 
 ### **地址**
-在 Conflux 网络中，地址是[账户](#account)的标识符。 它是一串独特的字符，代表着区块链上的账户。 不同 Conflux [空间](./spaces.md)中的地址格式可能会有所不同。 espace 地址和 Core Space 有着不同的格式。
+在 Conflux 网络中，地址是[账户](#account)的标识符。它是一串独特的字符，代表着区块链上的账户。不同 Conflux [空间](./spaces.md)中的地址格式可能会有所不同。 espace 地址和 Core Space 有着不同的格式。
 
 例如：
 
@@ -53,10 +53,10 @@ cfxtest:aatktb2te25ub7dmyag3p8bbdgr31vrbeajcg9pwkc
 Refer to [general-address](./accounts.md#address), [core-address](../../core/core-space-basics/addresses.md), [espace-address](../../espace/build/accounts.md#mapped-addresses-in-cross-space-operations) for more information.
 
 ### **区块**
-在区块链技术中，区块是交易的集合。 它就像账本或记录簿的一页。 每个区块都与前后的区块相连，形成一连串的区块，因此得名“区块链”。 在Conflux中，区块形成树状结构，允许同时产生多个区块。
+在区块链技术中，区块是交易的集合。它就像账本或记录簿的一页。每个区块都与前后的区块相连，形成一连串的区块，因此得名“区块链”。在Conflux中，区块形成树状结构，允许同时产生多个区块。
 
 ### **区块链**
-区块链是一种去中心化和分布式的数字账本，可以跨多台计算机记录交易，使任何涉及的记录都无法在不更改所有后续区块的情况下被追溯性地更改。 这种技术是比特币和以太坊等加密货币的基础，也是Conflux网络的基础技术。
+区块链是一种去中心化和分布式的数字账本，可以跨多台计算机记录交易，使任何涉及的记录都无法在不更改所有后续区块的情况下被追溯性地更改。这种技术是比特币和以太坊等加密货币的基础，也是Conflux网络的基础技术。
 
 ### **Blockchain Explorer**
 
@@ -65,9 +65,9 @@ A blockchain explorer is a tool or website that allows individuals to search and
 The official blockchain explorer for Conflux is [ConfluxScan](#confluxscan).
 
 ### **CFX**
-CFX是Conflux网络的原生货币。 它用于激励维护Conflux网络，并向用户收取资源消耗费用。 CFX作为共识机制的奖励、每笔交易的交易费以及DAO投票的工具，在系统稳定性方面发挥着非常重要的作用。
+CFX是Conflux网络的原生货币。它用于激励维护Conflux网络，并向用户收取资源消耗费用。 CFX作为共识机制的奖励、每笔交易的交易费以及DAO投票的工具，在系统稳定性方面发挥着非常重要的作用。
 
-最小的子单位称为Drip，Conflux处理的所有Drip的值都是整数。 一个Conflux定义为10^18 Drip。 Conflux常用的子单位如下：
+最小的子单位称为Drip，Conflux处理的所有Drip的值都是整数。一个Conflux定义为10^18 Drip。 Conflux常用的子单位如下：
 
 | Multiplier (in Drip) |      名称      |
 | -------------------- |:------------:|
@@ -84,38 +84,38 @@ CFX是Conflux网络的原生货币。 它用于激励维护Conflux网络，并�
 - [经济模型](./economics.md)
 
 ### **ChainId & NetworkId**
-`chainId`是一个数字，表示一笔交易打算在哪里执行。 它用于防止交易重放攻击。 Conflux 的 chainId 是一个常数，目前为：
+`chainId`是一个数字，表示一笔交易打算在哪里执行。它用于防止交易重放攻击。 Conflux 的 chainId 是一个常数，目前为：
 
 - Conflux Core 主网: `1029`
 - Conflux Core 测试网: `1`
 - Conflux eSpace 主网: `1030`
 - Conflux eSpace 测试网: `71`
 
-`networkId`用于在网络层区分不同的区块链。 目前Conflux主网/测试网的`networkId`与`chainId`相同。 你可以从`cfx_getStatus` RPC方法中获取这两个值。
+`networkId`用于在网络层区分不同的区块链。目前Conflux主网/测试网的`networkId`与`chainId`相同。你可以从`cfx_getStatus` RPC方法中获取这两个值。
 
 ### **Conflux生态系统**
-Conflux生态系统指的是在Conflux网络上构建或集成的各种项目、应用、平台和服务。 这包括去中心化应用（DApps）、去中心化金融（DeFi）平台、钱包服务等。 Conflux生态系统是一个充满活力且不断增长的开发者、用户和组织社区，他们为Conflux网络做出贡献。
+Conflux生态系统指的是在Conflux网络上构建或集成的各种项目、应用、平台和服务。这包括去中心化应用（DApps）、去中心化金融（DeFi）平台、钱包服务等。 Conflux生态系统是一个充满活力且不断增长的开发者、用户和组织社区，他们为Conflux网络做出贡献。
 
 ### **ConfluxScan**
-ConfluxScan is the official blockchain explorer for the Conflux network. 它为用户提供一个友好、详细驱动的界面，用于查看、确认和检查Conflux网络上的交易和合约。 通过Conflux Scan，用户可以追踪其交易的状态、查看账户余额、探索智能合约等等。
+ConfluxScan is the official blockchain explorer for the Conflux network. 它为用户提供一个友好、详细驱动的界面，用于查看、确认和检查Conflux网络上的交易和合约。通过Conflux Scan，用户可以追踪其交易的状态、查看账户余额、探索智能合约等等。
 
 Links:
 
 - 主网
   - Core Space: https://confluxscan.org or https://confluxscan.net
-  - eSpace: https://evm.confluxscan.org or https://evm.confluxscan.net
+  - eSpace: https://evm.confluxscan.org or https://evm.confluxscan.org
 - 测试网
   - Core Space: https://testnet.confluxscan.org or https://testnet.confluxscan.net
   - eSpace: https://evmtestnet.confluxscan.org or https://evmtestnet.confluxscan.net
 
 ### **共识算法**
-共识算法是计算机科学中用于在分布式进程或系统中就单个数据值达成一致的过程。 在区块链中，它用于就交易的（总体）顺序达成一致。 Conflux使用基于树图（Tree-Graph）结构的独特共识算法，该算法允许在大规模去中心化网络中实现高吞吐量和低延迟。
+共识算法是计算机科学中用于在分布式进程或系统中就单个数据值达成一致的过程。在区块链中，它用于就交易的（总体）顺序达成一致。 Conflux使用基于树图（Tree-Graph）结构的独特共识算法，该算法允许在大规模去中心化网络中实现高吞吐量和低延迟。
 
 ### **DAG（有向无环图）**
-在Conflux里，DAG用于表示Conflux网络的区块结构。 与遵循线性链的传统区块链系统不同，Conflux形成了区块的DAG结构，允许同时产生多个区块。 这种结构是Conflux实现高吞吐量和低延迟的关键。
+在Conflux里，DAG用于表示Conflux网络的区块结构。与遵循线性链的传统区块链系统不同，Conflux形成了区块的DAG结构，允许同时产生多个区块。这种结构是Conflux实现高吞吐量和低延迟的关键。
 
 ### **去中心化应用（DApp）**
-去中心化应用（DApp）是一种运行在分布式计算系统（如区块链）上的计算机应用。 与在中心化服务器上运行的传统应用不同，DApps利用区块链的点对点网络的力量提供透明度、不可更改性和抗审查性。 DApp的典型框架包括2层：前端或用户界面，以及作为后端逻辑在区块链上运行的智能合约。 前端使用标准语言（如HTML、CSS和JavaScript）开发，通过智能合约与区块链交互。 These smart contracts, written in languages like Solidity, define the rules and logic of the DApp, and are stored and executed on the blockchain, ensuring consistent and trustless operation.
+去中心化应用（DApp）是一种运行在分布式计算系统（如区块链）上的计算机应用。与在中心化服务器上运行的传统应用不同，DApps利用区块链的点对点网络的力量提供透明度、不可更改性和抗审查性。 DApp的典型框架包括2层：前端或用户界面，以及作为后端逻辑在区块链上运行的智能合约。前端使用标准语言（如HTML、CSS和JavaScript）开发，通过智能合约与区块链交互。 These smart contracts, written in languages like Solidity, define the rules and logic of the DApp, and are stored and executed on the blockchain, ensuring consistent and trustless operation.
 
 ### **Decentralized Finance (DeFi)**
 Decentralized finance (DeFi) uses blockchain smart contracts to eliminate third parties and centralized institutions like banks from financial transactions. This allows for a range of financial services, such as lending, borrowing, and trading, to be conducted transparently and efficiently without intermediaries.
@@ -135,10 +135,10 @@ Encryption is the cryptographic process of transforming information (plaintext) 
 In Conflux, an epoch is a fundamental unit used to update the world state, setting it apart from blockchain like Bitcoin or Ethereum, where updates are done by block. An epoch in Conflux is a specific partitioning of blocks that determines their total order. This partitioning is based on the pivot chain in a Tree-Graph structure, and the pivot block will be the last block in each epoch. Once the pivot chain is determined and not reverted, the partition of epochs becomes immutable, meaning the order of transactions and execution results cannot be changed.
 
 ### **ERC20**
-ERC20是以太坊区块链上代币的标准。 它规定了代币合约必须实现的一组函数和事件。 这是以太坊网络上的标准，但Conflux网络上的代币也可以遵循这个标准，特别是通过[Zero Gravity protocol](../tutorials/transferring-funds/across-chains/zero-gravity.md)从以太坊网络转移过来的代币。
+ERC20是以太坊区块链上代币的标准。它规定了代币合约必须实现的一组函数和事件。这是以太坊网络上的标准，但Conflux网络上的代币也可以遵循这个标准，特别是通过[Zero Gravity protocol](../tutorials/transferring-funds/across-chains/zero-gravity.md)从以太坊网络转移过来的代币。
 
 ### **ERC721**
-ERC721是以太坊区块链上非同质化代币（NFT）的标准。 与彼此相同的ERC20代币不同，每个ERC721代币都是独一无二的。 这使它们适合代表独特物品或资产的所有权。 像ERC20一样，ERC721代币也可以存在于Conflux网络上，尤其当它们是从以太坊网络转移过来的。
+ERC721是以太坊区块链上非同质化代币（NFT）的标准。与彼此相同的ERC20代币不同，每个ERC721代币都是独一无二的。这使它们适合代表独特物品或资产的所有权。像ERC20一样，ERC721代币也可以存在于Conflux网络上，尤其当它们是从以太坊网络转移过来的。
 
 ### **ERC1155**
 ERC1155 is an Ethereum token standard that supports multiple token types, including fungible and non-fungible tokens, within a single contract. By enabling batch transfers, it efficiently reduces transaction costs. ERC1155 tokens can also exist on the Conflux network, enhancing flexibility and interoperability for digital assets in gaming, art, and beyond.
@@ -157,9 +157,9 @@ A service that provides free tokens or cryptocurrency to users. Faucets are ofte
 - [Conflux eSpace Testnet Faucet](https://efaucet.confluxnetwork.org/)
 
 ### **分叉**
-在区块链系统中，分叉表示一条链的分裂或偏离，起源于一个具有共享历史的共同点，并创建两条不同的路径。 分叉可以通过软件更新有意实施，旨在引入重大变更（硬分叉）或引入向后兼容的更改（软分叉）。 然而，分叉也可以因为同时创建区块或由于网络延迟和区块传播延迟而自然发生。
+在区块链系统中，分叉表示一条链的分裂或偏离，起源于一个具有共享历史的共同点，并创建两条不同的路径。分叉可以通过软件更新有意实施，旨在引入重大变更（硬分叉）或引入向后兼容的更改（软分叉）。然而，分叉也可以因为同时创建区块或由于网络延迟和区块传播延迟而自然发生。
 
-此外，旨在破坏网络、执行欺诈性交易或双花攻击的恶意活动也可以强制系统分叉。 这些无意的分叉通常是短暂的，因为随后的区块添加通常会解决临时分支。 无论分叉发生的原因如何，分叉是区块链技术动态和去中心化本质的固有部分，需要强大的共识机制来管理和缓解潜在问题。
+此外，旨在破坏网络、执行欺诈性交易或双花攻击的恶意活动也可以强制系统分叉。这些无意的分叉通常是短暂的，因为随后的区块添加通常会解决临时分支。无论分叉发生的原因如何，分叉是区块链技术动态和去中心化本质的固有部分，需要强大的共识机制来管理和缓解潜在问题。
 
 > 请参考[硬分叉](../hardforks/hardforks.md)以了解关于 Conflux 硬分叉历史的更多信息
 
@@ -179,7 +179,7 @@ Gas is also required for transaction execution in either Conflux Core Space or e
 Refer to [Gas](./gas.md) for more information.
 
 ### **GHAST**
-GHAST（贪婪最重适应子树 Greedy Heaviest Adaptive SubTree ）是Conflux协议用于从树图结构中选择链的规则。 它旨在确保网络中的安全性和活性属性。 GHAST是Conflux独特共识机制的关键部分。
+GHAST（贪婪最重适应子树 Greedy Heaviest Adaptive SubTree ）是Conflux协议用于从树图结构中选择链的规则。它旨在确保网络中的安全性和活性属性。 GHAST是Conflux独特共识机制的关键部分。
 
 更多信息请参考[GHAST](../conflux-basics/consensus-mechanisms/proof-of-work/ghast.md)。
 
@@ -211,7 +211,7 @@ Keccak-256 is a one-way function, meaning it's computationally infeasible to rev
 
 
 ### **默克尔树**
-在密码学和计算机科学中，默克尔树是一种树状结构，其中每个叶子节点都被赋予了一个数据块哈希值的标签，而每个非叶子节点的标签则是由其所有子节点的标签的值经过哈希计算得来的。 默克尔树在区块链中用于高效验证大型数据结构的内容。
+在密码学和计算机科学中，默克尔树是一种树状结构，其中每个叶子节点都被赋予了一个数据块哈希值的标签，而每个非叶子节点的标签则是由其所有子节点的标签的值经过哈希计算得来的。默克尔树在区块链中用于高效验证大型数据结构的内容。
 
 Refer to [Merkle Tree](docs/general/build/smart-contracts/merkle-tree.md) for more information.
 
@@ -276,7 +276,7 @@ Refer to [Spaces](./spaces.md) for more information.
 
 ### **赞助机制**
 
-In Conflux **Core Space**, the transaction fee for contract execution can be paid by users but also by contract sponsors. 这种代付机制允许Conflux上的DApp用户不必担心燃气费用，从而改善用户体验。 代付方可以通过向合约存入CFX来设置代付。
+In Conflux **Core Space**, the transaction fee for contract execution can be paid by users but also by contract sponsors. 这种代付机制允许Conflux上的DApp用户不必担心燃气费用，从而改善用户体验。代付方可以通过向合约存入CFX来设置代付。
 
 更多信息请参考[代付机制](../../core/core-space-basics/sponsor-mechanism.md)。
 
@@ -292,7 +292,7 @@ Collateral for storage (CFS for short, or storage collateral) mechanism is intro
 For more information, refer to [Storage Collateral](../../core/core-space-basics/storage.md).
 
 ### **交易**
-Conflux交易是由一个拥有Conflux账户的外部参与者组成的单个指令，该指令使用发送者账户的私钥进行密码学签名，以防止交易伪造。 一笔交易可以涉及简单的CFX（Conflux的本地货币）转账、代币（如ERC20或ERC721）转账、新智能合约的部署或现有智能合约上的函数执行。 交易是在区块链上存储或更新数据的唯一方式。
+Conflux交易是由一个拥有Conflux账户的外部参与者组成的单个指令，该指令使用发送者账户的私钥进行密码学签名，以防止交易伪造。一笔交易可以涉及简单的CFX（Conflux的本地货币）转账、代币（如ERC20或ERC721）转账、新智能合约的部署或现有智能合约上的函数执行。交易是在区块链上存储或更新数据的唯一方式。
 
 详细信息请参考 [交易](./transactions.md)。
 

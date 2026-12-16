@@ -12,12 +12,7 @@ keywords:
   - DataStorage
   - DataWriter
   - DeploymentManager
-tags:
-  [
-    Predicting Contract Addresses,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Predicting Contract Addresses, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Predicting Contract Addresses Using Account Nonce

@@ -11,12 +11,7 @@ keywords:
   - ArrayGasOpt
   - push-operation
   - storage-efficiency
-tags:
-  [
-    Fixed-Size/Dynamic Arrays,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Fixed-Size/Dynamic Arrays, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Fixed-Size/Dynamic Arrays

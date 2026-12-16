@@ -9,9 +9,9 @@ keywords:
 tags: [ CrossSpaceCall, 内置合约 ]
 ---
 
-Conflux eSpace 和 Core Space 是两个独立的 space，您不能直接将 CFX 从 base32 地址发送到十六进制地址。 您只能使用 [Confluxhub Space Bridge](https://confluxhub.io/espace-bridge/cross-space) 在 eSpace 和 Core Space 之间转移 CFX。
+Conflux eSpace 和 Core Space 是两个独立的 space，您不能直接将 CFX 从 base32 地址发送到十六进制地址。您只能使用 [Confluxhub Space Bridge](https://confluxhub.io/espace-bridge/cross-space) 在 eSpace 和 Core Space 之间转移 CFX。
 
-在底层，Core Space 中有一个名为 CrossSpaceCall 的内置合约，用于在 eSpace 和 Core Space 之间转移 CFX。 通过CrossSpaceCall，在Core Space内直接与eSpace合约进行互动成为可能。 这个合约是由 [CIP-90](https://github.com/Conflux-Chain/CIPs/blob/master/CIPs/cip-90.md) 引入的。
+在底层，Core Space 中有一个名为 CrossSpaceCall 的内置合约，用于在 eSpace 和 Core Space 之间转移 CFX。通过CrossSpaceCall，在Core Space内直接与eSpace合约进行互动成为可能。这个合约是由 [CIP-90](https://github.com/Conflux-Chain/CIPs/blob/master/CIPs/cip-90.md) 引入的。
 
 ## CrossSpaceCall 接口
 
@@ -25,55 +25,56 @@ Conflux eSpace 和 Core Space 是两个独立的 space，您不能直接将 CFX 
 ```js
 interface CrossSpaceCall {
     /**
-     * @dev 在 eSpace 中部署一个合约
-     * @param init bytes - 合约初始化字节码
-     * @return bytes20 - 部署合约的十六进制地址
+     * @dev Deploy a contract in eSpace
+     * @param init bytes -  The contract init bytecode
+     * @return bytes20 - The hex address of the deployed contract
      */
     function createEVM(bytes calldata init) external payable returns (bytes20);
-    /* 跨空间 CFX 转移的方法 */
+    /* methods for cross-space CFX transfers */
 
     /**
-     * @dev 将 CFX 从 Core space 转移到 eSpace 指定地址。转移金额由交易值指定。
-     * @param to bytes20 - 接收方在 eSpace 的十六进制地址
-     * @return output bytes - 交易输出
+     * @dev Transfer CFX from Core space to eSpace specify address. Transfer amount is specified by transaction value.
+     * @param to bytes20 - The hex address of the receiver address in eSpace
+     * @return output bytes
      */
     function transferEVM(bytes20 to) external payable returns (bytes memory output);
     
     /**
-     * @dev 从 eSpace 映射账户余额中提取 CFX
-     * @param value uint256 - 需要提取的 CFX 数量
+     * @dev Withdraw CFX from eSpace mapped account's balance
+     * @param value uint256 - The amount of CFX to be withdrawn
      */ 
     function withdrawFromMapped(uint256 value) external;
 
     /**
-     * @dev 查询 eSpace 映射账户的 CFX 余额
-     * @param addr address - 需要查询的 core 地址
-     * @return uint256 - 余额
+     * @dev Query eSpace mapped account's CFX balance
+     * @param addr address - The core address to query
+     * @return uint256 - Balance
      */
     function mappedBalance(address addr) external view returns (uint256);
 
-    /**
-     * @dev 查询 eSpace 映射账户的 nonce
-     * @param addr address - 需要查询的 core 地址
-     * @return uint256 - Nonce 值
-     */ 
-    function mappedNonce(address addr) external view returns (uint256);
-    
-    /* 其他跨空间操作的方法 */
 
     /**
-     * @dev 从 Core space 调用 eSpace 合约方法
-     * @param to bytes20 - eSpace 中合约的十六进制地址
-     * @param data bytes - 合约方法调用数据
-     * @return output bytes - 方法调用结果
+     * @dev Query eSpace mapped account's nonce
+     * @param addr address - The core address to query
+     * @return uint256 - Balance
+     * */ 
+    function mappedNonce(address addr) external view returns (uint256);
+    
+    /* methods for other cross-space operations */
+
+    /**
+     * @dev Call eSpace contract method from Core space
+     * @param to bytes20 - The hex address of the contract in eSpace
+     * @param data bytes - The contract method call data
+     * @return output bytes - Method call result
      */ 
     function callEVM(bytes20 to, bytes calldata data) external payable returns (bytes memory output);
 
     /**
-     * @dev 从 Core space 静态调用 eSpace 合约方法
-     * @param to bytes20 - eSpace 中合约的十六进制地址
-     * @param data bytes - 合约方法调用数据
-     * @return output bytes - 方法调用结果
+     * @dev Static call eSpace contract method from Core space
+     * @param to bytes20 - The hex address of the contract in eSpace
+     * @param data bytes - The contract method call data
+     * @return output bytes - Method call result
      */ 
     function staticCallEVM(bytes20 to, bytes calldata data) external view returns (bytes memory output);
 }
@@ -87,7 +88,7 @@ interface CrossSpaceCall {
 
 ### 从 Core Space 到 eSpace
 
-**从 Core 到 eSpace**：要将 CFX 从 Conflux Core 转移到 Conflux eSpace，需要调用该合约的 `transferEVM(bytes20 to)` 方法。 此转移的目的地址由方法参数 `to` 指定。 跨空间转移将在一个单一的原子步骤中执行。
+**从 Core 到 eSpace**：要将 CFX 从 Conflux Core 转移到 Conflux eSpace，需要调用该合约的 `transferEVM(bytes20 to)` 方法。此转移的目的地址由方法参数 `to` 指定。跨空间转移将在一个单一的原子步骤中执行。
 
 ```js
 function transferEVM(bytes20 to) external payable returns (bytes memory output);
@@ -126,7 +127,7 @@ main()
 
 #### 跨空间操作中的映射地址
 
-要将 CFX 从 eSpace 转移到 Core Space，需要一个映射地址。 Core Space 中的每个地址在 eSpace 中都有一个 **映射地址** （hex40）。 只有 Core space 地址可以从其映射地址提取 CFX。
+要将 CFX 从 eSpace 转移到 Core Space，需要一个映射地址。 Core Space 中的每个地址在 eSpace 中都有一个 **映射地址** （hex40）。只有 Core space 地址可以从其映射地址提取 CFX。
 
 有关映射地址的详细信息，请参阅[映射地址](./accounts.md#mapped-addresses-in-cross-space-operations)。
 
@@ -134,8 +135,8 @@ main()
 
 要将 CFX 从 Conflux eSpace 转移到 Conflux Core，需要两个步骤。
 
-1. 将 CFX 转移到属于 Core 目标地址的 eSpace 映射地址。 这个操作需要一个 eSpace 交易。
-2. 调用 `CrossSpaceCall` 内部合约的 `withdrawFromMapped(uint256 value)` 方法。 这个调用将把 CFX 从映射账户转回到相应的目标地址。 另一个方法 `mappedBalance` 可用于查询一个 core 地址的映射地址余额。
+1. 将 CFX 转移到属于 Core 目标地址的 eSpace 映射地址。这个操作需要一个 eSpace 交易。
+2. 调用 `CrossSpaceCall` 内部合约的 `withdrawFromMapped(uint256 value)` 方法。这个调用将把 CFX 从映射账户转回到相应的目标地址。另一个方法 `mappedBalance` 可用于查询一个 core 地址的映射地址余额。
 
 ```js
 function withdrawFromMapped(uint256 value) external;
@@ -188,7 +189,7 @@ main();
 
 ## 从 Core Space 调用 eSpace 合约
 
-通过 CrossSpaceCall 合约，可以从 Core Space 读取或写入 eSpace 合约的状态。 我们将给出一个简单的示例，展示如何从 Core Space 调用 eSpace 合约。
+通过 CrossSpaceCall 合约，可以从 Core Space 读取或写入 eSpace 合约的状态。我们将给出一个简单的示例，展示如何从 Core Space 调用 eSpace 合约。
 
 以下是在 eSpace 中部署的合约，地址为 `0x8c2a2b6b4c3b6e7e7d3b5e8b4b6b6b6b6b6b6b6b`：
 

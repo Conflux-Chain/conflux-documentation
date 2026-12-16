@@ -13,11 +13,11 @@ tags:
 ## 概览
 **Node version: `conflux-rust v2.1.0`**.
 
-轻节点是Conflux网络中的特殊节点，该节点仅存储区块头，并按照需要从其他节点检索数据。 这就意味着默认的轻节点既不会存储交易也不会存储状态树。 与完整节点和存档节点相比，轻节点大大减少了磁盘和带宽使用，特别是在高TPS下。 作为权衡，轻节点上的RPC查询具有更高的延迟。
+轻节点是Conflux网络中的特殊节点，该节点仅存储区块头，并按照需要从其他节点检索数据。这就意味着默认的轻节点既不会存储交易也不会存储状态树。与完整节点和存档节点相比，轻节点大大减少了磁盘和带宽使用，特别是在高TPS下。作为权衡，轻节点上的RPC查询具有更高的延迟。
 
-轻节点在它们的头图 **GHAST**上执行共识，它们还使用Merkle证明和其他类似的机制对按需检索的每个项目进行验证。 按需检索的项目包括账户、布隆过滤器、交易和交易收据。 虽然轻节点需要依赖它们的对等节点来满足 RPC 查询，但它们以一种无需信任的方式进行这个过程。
+轻节点在它们的头图 **GHAST**上执行共识，它们还使用Merkle证明和其他类似的机制对按需检索的每个项目进行验证。按需检索的项目包括账户、布隆过滤器、交易和交易收据。虽然轻节点需要依赖它们的对等节点来满足 RPC 查询，但它们以一种无需信任的方式进行这个过程。
 
-> 目前的轻节点实现仍然被认为是实验性的，因此预期存在错误。 如果您遇到任何问题，请通过在[conflux-rust](https://github.com/Conflux-Chain/conflux-rust/issues)仓库上开启一个问题来告诉我们。
+> 目前的轻节点实现仍然被认为是实验性的，因此预期存在错误。如果您遇到任何问题，请通过在[conflux-rust](https://github.com/Conflux-Chain/conflux-rust/issues)仓库上开启一个问题来告诉我们。
 
 ## 运行轻节点
 
@@ -29,7 +29,7 @@ node_type = "light"
 
 > 或者，可以使用`--light`在命令行中启用轻节点：
 
-首先从[conflux-rust](https://github.com/Conflux-Chain/conflux-rust/)仓库下载最新版本，或按照本指南从源代码构建。 然后，您可以使用这些命令运行节点：
+首先从[conflux-rust](https://github.com/Conflux-Chain/conflux-rust/)仓库下载最新版本，或按照本指南从源代码构建。然后，您可以使用这些命令运行节点：
 
 ```bash
 > cd run
@@ -44,10 +44,10 @@ Catch-up mode: false
 
 ## 与轻节点交互
 
-与全节点和归档节点一样，您可以通过`HTTP`、`TCP`或`WebSocket`连接与轻节点交互。 默认情况下，本地HTTP查询通过`端口12539`调用。 有关详细信息，请参阅JSON-RPC文档。
+与全节点和归档节点一样，您可以通过`HTTP`、`TCP`或`WebSocket`连接与轻节点交互。默认情况下，本地HTTP查询通过`端口12539`调用。有关详细信息，请参阅JSON-RPC文档。
 
 ### RPC查询
-轻节点支持大多数Conflux RPC API，对于其他的API支持也[在开发中](https://github.com/Conflux-Chain/conflux-rust/issues/1461)。 由于轻节点需要查询它们的同伴节点来完成RPC请求，总体延迟略有增加。 （对于`cfx_getLogs`，延迟会显著增加。）
+轻节点支持大多数Conflux RPC API，对于其他的API支持也[在开发中](https://github.com/Conflux-Chain/conflux-rust/issues/1461)。由于轻节点需要查询它们的同伴节点来完成RPC请求，总体延迟略有增加。（对于`cfx_getLogs`，延迟会显著增加。）
 
 ```bash
 > curl -X POST --data '{ "jsonrpc": "2.0", "method": "cfx_clientVersion", "id": 1 }' -H "Content-Type: application/json" localhost:12539
@@ -61,7 +61,7 @@ Catch-up mode: false
 ```
 
 ### JavaScript
-轻节点支持JavaScript SDK（[js-conflux-sdk](https://www.npmjs.com/package/js-conflux-sdk)）的大部分功能。 您可以使用以下命令安装SDK：
+轻节点支持JavaScript SDK（[js-conflux-sdk](https://www.npmjs.com/package/js-conflux-sdk)）的大部分功能。您可以使用以下命令安装SDK：
 
 ```bash
 npm install --save js-conflux-sdk
@@ -154,7 +154,7 @@ conflux.InternalContract('AdminControl').setAdmin('cfx:type.contract:acc7uawf5ub
 }).executed();
 ```
 
-您将得到一个类似的错误。 这是因为对于合约交易，`js-conflux-sdk`会自动尝试使用`cfx_estimateGasAndCollateral` RPC估算燃料限制和存储限制，而这在轻节点上尚未支持。 您可以通过手动设置这些参数来解决这个问题：
+您将得到一个类似的错误。这是因为对于合约交易，`js-conflux-sdk`会自动尝试使用`cfx_estimateGasAndCollateral` RPC估算燃料限制和存储限制，而这在轻节点上尚未支持。您可以通过手动设置这些参数来解决这个问题：
 
 ```js
 conflux.InternalContract('AdminControl').setAdmin('cfx:type.contract:acc7uawf5ubtnmezvhu9dhc6sghea0403y2dgpyfjp', 'cfx:type.user:aarc9abycue0hhzgyrr53m6cxedgccrmmyybjgh4xg').sendTransaction({
@@ -181,13 +181,13 @@ const cfx = new Conflux({
 RPCError: Operation timeout: "Timeout while retrieving transaction with hash 0x497755f45baef13a35347933c48c0b8940f2cc3347477b5ed9f165581b082699"
 ```
 
-这是因为轻节点必须从它们的同伴节点检索交易和其他项目。 如果没有同伴节点在4秒内响应，您将得到一个超时错误。 在大多数情况下，若重试查询，通常都会成功。
+这是因为轻节点必须从它们的同伴节点检索交易和其他项目。如果没有同伴节点在4秒内响应，您将得到一个超时错误。在大多数情况下，若重试查询，通常都会成功。
 
-如果您调用`conflux.getTransactionByHash`并传递一个不存在的交易哈希值，您也会得到一个超时错误。 这是因为轻节点无法验证交易的“不存在”，因此返回`null`可能会产生误导。 此行为将来可能会更改。
+如果您调用`conflux.getTransactionByHash`并传递一个不存在的交易哈希值，您也会得到一个超时错误。这是因为轻节点无法验证交易的“不存在”，因此返回`null`可能会产生误导。此行为将来可能会更改。
 
 ### 我在搜索事件日志，为什么这么慢？
 
-在轻节点上进行日志过滤是一个非常昂贵的操作。 对于您指定范围内的每个纪元，节点需要执行1到3次查询。 我们建议您使用更小的纪元范围进行多次查询。
+在轻节点上进行日志过滤是一个非常昂贵的操作。对于您指定范围内的每个纪元，节点需要执行1到3次查询。我们建议您使用更小的纪元范围进行多次查询。
 
 与其用下面这种交互方式
 

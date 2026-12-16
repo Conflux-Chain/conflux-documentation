@@ -24,9 +24,9 @@ tags:
 
 - 一个币安交易所账户
 
-- At least 0.1 CFX traded on Binance. 您可以使用CFX/ETH和CFX/USDT交易对进行交易。 要了解如何在币安进行现货交易，请参阅：如何进行现货交易。
+- At least 0.1 CFX traded on Binance. 您可以使用CFX/ETH和CFX/USDT交易对进行交易。要了解如何在币安进行现货交易，请参阅：如何进行现货交易。
 
-- 一个连接到Conflux eSpace的MetaMask钱包。 要了解如何将您的MetaMask钱包连接到Conflux eSpace，请参阅：如何将MetaMask连接到Conflux eSpace。
+- 一个连接到Conflux eSpace的MetaMask钱包。要了解如何将您的MetaMask钱包连接到Conflux eSpace，请参阅：如何将MetaMask连接到Conflux eSpace。
 
 
 
@@ -35,7 +35,7 @@ tags:
 
 :::tip
 
-本教程侧重于Fluent，但您也可以使用其他支持的钱包，如Ledger设备。 请查阅支持的钱包以获取更多信息。
+本教程侧重于Fluent，但您也可以使用其他支持的钱包，如Ledger设备。请查阅支持的钱包以获取更多信息。
 
 :::
 
@@ -125,12 +125,12 @@ import Image from '@theme/IdealImage';
 
 
 
-10. 等待交易被处理。 可能需要几分钟让 CFX 显示在您的 Conflux Core 上的 Fluent 账户中。
+10. 等待交易被处理。可能需要几分钟让 CFX 显示在您的 Conflux Core 上的 Fluent 账户中。
 
 
 
 
-11. 恭喜！ 您已成功地将 CFX 从币安转移到您在 Conflux Core Space 上的 Fluent 账户中。
+11. 恭喜！您已成功地将 CFX 从币安转移到您在 Conflux Core Space 上的 Fluent 账户中。
 
 
 ```mdx-code-block
@@ -146,7 +146,7 @@ import Image from '@theme/IdealImage';
 
 :::tip
 
-本教程侧重于MetaMask，但您也可以使用其他支持的钱包，如Fluent和Ledger设备。 请查阅支持的钱包以获取更多信息。
+本教程侧重于MetaMask，但您也可以使用其他支持的钱包，如Fluent和Ledger设备。请查阅支持的钱包以获取更多信息。
 
 :::
 
@@ -237,12 +237,12 @@ import Image from '@theme/IdealImage';
 
 
 
-10. 等待交易被处理。 可能需要几分钟让 CFX 显示在您的 Conflux Core 上的 Fluent 账户中。
+10. 等待交易被处理。可能需要几分钟让 CFX 显示在您的 Conflux Core 上的 Fluent 账户中。
 
 
 
 
-11. 恭喜！ 您已成功将 CFX 从币安转移到您在 Conflux eSpace 上的 MetaMask 账户中。
+11. 恭喜！您已成功将 CFX 从币安转移到您在 Conflux eSpace 上的 MetaMask 账户中。
 
 
 ```mdx-code-block

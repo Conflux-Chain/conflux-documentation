@@ -27,7 +27,7 @@ keywords:
 tags: [ ethers.js, 教程 ]
 ---
 
-ethers.js 是一个用于构建以太坊应用程序的 JavaScript 库。 由于 Conflux eSpace 兼容以太坊，我们可以直接在 Conflux eSpace 中使用这个库。 目前，ethers 有两个主要版本：v6 和 v5。 本教程重点展示如何在 Conflux eSpace 中使用 v6 版本。
+ethers.js 是一个用于构建以太坊应用程序的 JavaScript 库。由于 Conflux eSpace 兼容以太坊，我们可以直接在 Conflux eSpace 中使用这个库。目前，ethers 有两个主要版本：v6 和 v5。本教程重点展示如何在 Conflux eSpace 中使用 v6 版本。
 
 本教程涵盖了如何在 Conflux eSpace 中使用 ethers发送交易、与合约交互以及查询链上数据。
 
@@ -43,9 +43,9 @@ import { ethers } from "ethers";
 
 ethers 提供了几个抽象函数和类供开发者使用：
 
-- `providers`:提供用于连接以太坊网络的抽象函数。 例如， [`JsonRpcProvider`](https://docs.ethers.org/v6/api/providers/jsonrpc/#JsonRpcProvider)用于通过HTTP从链上获取数据，[`WebSocketProvider`](https://docs.ethers.org/v6/api/providers/#WebSocketProvider)用于通过 WebSocket从链上获取数据，以及更常见的浏览器插件[`BrowserProvider`](https://docs.ethers.org/v6/api/providers/#BrowserProvider)。
+- `providers`:提供用于连接以太坊网络的抽象函数。例如， [`JsonRpcProvider`](https://docs.ethers.org/v6/api/providers/jsonrpc/#JsonRpcProvider)用于通过HTTP从链上获取数据，[`WebSocketProvider`](https://docs.ethers.org/v6/api/providers/#WebSocketProvider)用于通过 WebSocket从链上获取数据，以及更常见的浏览器插件[`BrowserProvider`](https://docs.ethers.org/v6/api/providers/#BrowserProvider)。
 
-- `signers`: 提供管理账户的抽象函数。 例如，[`Wallet`](https://docs.ethers.org/v6/api/wallet/#Wallet)通过管理单个私钥来方便交易和消息签名，而[`HdWallet`](https://docs.ethers.org/v6/api/wallet/#hd-wallets) 则通过助记词生成多个私钥，用于交易和消息签名。
+- `signers`: 提供管理账户的抽象函数。例如，[`Wallet`](https://docs.ethers.org/v6/api/wallet/#Wallet)通过管理单个私钥来方便交易和消息签名，而[`HdWallet`](https://docs.ethers.org/v6/api/wallet/#hd-wallets) 则通过助记词生成多个私钥，用于交易和消息签名。
 
 - `contracts`: 提供与合约交互的抽象函数，如[`Contract`](https://docs.ethers.org/v6/api/contract/#Contract)。
 
@@ -66,7 +66,7 @@ const provider = new WebSocketProvider("wss://evm.confluxrpc.com/ws");
 const blockNumber = await provider.getBlockNumber();
 ```
 
-在通过 JsonRpcProvider 或 WebSocketProvider 连接到 Conflux eSpace 后，我们可以轻松地从链上获取所需的数据和状态。 在这里，您可以找到 Conflux eSpace 官方提供的所有 RPC，但开发者通常更喜欢直接连接到用户的插件钱包。 以下示例将演示如何直接连接到用户的钱包。
+在通过 JsonRpcProvider 或 WebSocketProvider 连接到 Conflux eSpace 后，我们可以轻松地从链上获取所需的数据和状态。在这里，您可以找到 Conflux eSpace 官方提供的所有 RPC，但开发者通常更喜欢直接连接到用户的插件钱包。以下示例将演示如何直接连接到用户的钱包。
 
 ```js
 import { BrowserProvider } from "ethers";
@@ -86,7 +86,7 @@ if (window.ethereum) {
 
 ### 数值
 
-在以太坊中，所有单位都表示为整数。 然而，长数字可能难以阅读和书写。 因此，ethers提供了多种用于处理这些数字的实用功能。 由于Conflux eSpace与以太坊兼容，因此使用这些实用功能也很方便。
+在以太坊中，所有单位都表示为整数。然而，长数字可能难以阅读和书写。因此，ethers提供了多种用于处理这些数字的实用功能。由于Conflux eSpace与以太坊兼容，因此使用这些实用功能也很方便。
 
 ```js
 // Convert user-provided strings in cfx to wei for a value
@@ -106,7 +106,7 @@ const feePerGasDisplay = formatUnits(feePerGas, "gwei");
 
 ### 交易
 
-一般而言，我们使用钱包发送交易。 不过，我们也可以直接用私钥来签名和发送交易。 接下来，我们将分别演示如何使用钱包和私钥签名和发送交易的例子。
+一般而言，我们使用钱包发送交易。不过，我们也可以直接用私钥来签名和发送交易。接下来，我们将分别演示如何使用钱包和私钥签名和发送交易的例子。
 
 ```js
 import { BrowserProvider } from "ethers";
@@ -163,11 +163,11 @@ const receipt = await wallet.provider.waitForTransaction(tx.hash);
 
 ### 智能合约
 
-在 ethers 中，合约被抽象为类，通过解析提供的 ABI 来确定合约的属性和方法。 接下来，我们将演示一个调用合约函数的示例。
+在 ethers 中，合约被抽象为类，通过解析提供的 ABI 来确定合约的属性和方法。接下来，我们将演示一个调用合约函数的示例。
 
 #### ABI
 
-在 Ether.js 中，您可以使用通过编译 Solidity 合约生成的 JSON 格式 ABI，它还支持人类可读的 ABI（Solidity 签名）。 在实践中，不需要列出所有 ABI；只需指定你想要的方法就可以了。
+在 Ether.js 中，您可以使用通过编译 Solidity 合约生成的 JSON 格式 ABI，它还支持人类可读的 ABI（Solidity 签名）。在实践中，不需要列出所有 ABI；只需指定你想要的方法就可以了。
 
 以下是两个 ABI 的示例。
 
@@ -232,7 +232,7 @@ const balance = await contract.balanceOf("0x...");
 
 #### 更改合同状态的方法
 
-有些方法会导致合同状态的改变。 通常，这些方法需要将交易提交给区块链，例如`transfer`, `approve`, `transferFrom`等。
+有些方法会导致合同状态的改变。通常，这些方法需要将交易提交给区块链，例如`transfer`, `approve`, `transferFrom`等。
 
 ```js
 import { Wallet, Contract, JsonRpcProvider, BrowserProvider } from "ethers";
@@ -265,7 +265,7 @@ await tx.wait();
 
 #### 签名消息
 
-许多去中心化应用（DAPP）要求用户签名消息以验证其身份。 参见下面的示例。
+许多去中心化应用（DAPP）要求用户签名消息以验证其身份。参见下面的示例。
 
 ```js
 // you can use the private wallet

@@ -27,13 +27,13 @@ tags:
 displayed_sidebar: coreSidebar
 ---
 
-Conflux 拥有主流编程语言的SDK，包括`JavaScript`, `Golang`, `Java` 和 `Python`。 这只是SDK的简要介绍，详细的使用信息请查阅各自的文档。
+Conflux 拥有主流编程语言的SDK，包括`JavaScript`, `Golang`, `Java` 和 `Python`。这只是SDK的简要介绍，详细的使用信息请查阅各自的文档。
 
 ## 官方SDK
 
 ### [js-conflux-sdk](https://confluxnetwork.gitbook.io/js-conflux-sdk/)
 
-如果您熟悉 JavaScript 或 Node.js，或者想要构建一个与您的合约交互的网站，那么 `js-conflux-sdk` 是适合您的工具。 它具有许多有用的功能。
+如果您熟悉 JavaScript 或 Node.js，或者想要构建一个与您的合约交互的网站，那么 `js-conflux-sdk` 是适合您的工具。它具有许多有用的功能。
 
 ```js
 const { Conflux } = require("js-conflux-sdk");
@@ -55,7 +55,7 @@ main().catch(console.log);
 
 ### [go-conflux-sdk](https://github.com/conflux-chain/go-conflux-sdk)
 
-Go 语言是一种很棒的编程语言：它运行速度快，易于使用，且非常稳定。 在区块链领域，许多项目正在使用 Go 进行开发。 如果您想要开发一个需要与 Conflux 网络通信的后端服务，那么 `go-conflux-sdk` 是适合您的工具。
+Go 语言是一种很棒的编程语言：它运行速度快，易于使用，且非常稳定。在区块链领域，许多项目正在使用 Go 进行开发。如果您想要开发一个需要与 Conflux 网络通信的后端服务，那么 `go-conflux-sdk` 是适合您的工具。
 
 ```go
 package main
@@ -87,7 +87,7 @@ func main() {
 
 ### [java-conflux-sdk](https://github.com/conflux-chain/java-conflux-sdk)
 
-Java 是一个经久不衰的编程语言。 `java-conflux-sdk` 可以用于与 Conflux 节点进行通信。 它是从 [web3j](https://docs.web3j.io/) 库进化而来的。 web3j 的一些工具函数同样也适用于 Conflux network。
+Java 是一个经久不衰的编程语言。 `java-conflux-sdk` 可以用于与 Conflux 节点进行通信。它是从 [web3j](https://docs.web3j.io/) 库进化而来的。 web3j 的一些工具函数同样也适用于 Conflux network。
 
 ```java
 package conflux.sdk.examples;
@@ -107,7 +107,7 @@ public class App {
 
 ### [python-conflux-sdk](https://github.com/conflux-chain/python-conflux-sdk)
 
-`python-conflux-sdk` (也称为`conflux_web3`)是Conflux Core Space的官方Python SDK。 它基于[web3.py v6](https://github.com/ethereum/web3.py) 构建, 其大部分API与`web3.py`一致，为希望将其Python代码从Ethereum迁移的开发人员提供了便利。 例如：
+`python-conflux-sdk` (也称为`conflux_web3`)是Conflux Core Space的官方Python SDK。它基于[web3.py v6](https://github.com/ethereum/web3.py) 构建, 其大部分API与`web3.py`一致，为希望将其Python代码从Ethereum迁移的开发人员提供了便利。例如：
 
 ```python
 # 修改自 https://web3py.readthedocs.io/en/stable/middleware.html#signing
@@ -136,11 +136,11 @@ w3.cfx.send_transaction(transaction)
 
 ### [Conflux-contracts](https://github.com/conflux-fans/conflux-contracts)
 
-这是一个Solidity包，包含了 Conflux DAPP 开发中常用的有用合约。 这个包类似于 OpenZeppelin。 Currently most used is `Conflux InternalContracts`.
+这是一个Solidity包，包含了 Conflux DAPP 开发中常用的有用合约。这个包类似于 OpenZeppelin。 Currently most used is `Conflux InternalContracts`.
 
 ### [OpenZeppelin](https://docs.openzeppelin.com/contracts/4.x/)
 
-这是一个著名的安全智能合约开发库。 该库构建在社区审查的代码基础上，基础坚实可靠。
+这是一个著名的安全智能合约开发库。该库构建在社区审查的代码基础上，基础坚实可靠。
 
 - 实现了 ERC20 和 ERC721 等标准
 - 具有灵活的基于角色的权限控制方案。
@@ -150,7 +150,7 @@ w3.cfx.send_transaction(transaction)
 
 ### [Cive](https://cive.zyx.ee/)
 
-Cive 是一个用于 Conflux Core Space 的 **Typescript** 接口， 基于 [`viem`](https://viem.sh/) 实现。 它继承了Viem的优点，如 `轻量化`、 `模块化`， `高性能`以及 `类型安全`，适用于开发应用以及各类工具。
+Cive 是一个用于 Conflux Core Space 的 **Typescript** 接口，基于 [`viem`](https://viem.sh/) 实现。它继承了Viem的优点，如 `轻量化`、 `模块化`， `高性能`以及 `类型安全`，适用于开发应用以及各类工具。
 
 ### [thirdweb SDK](https://portal.thirdweb.com/sdk)
 
@@ -158,7 +158,7 @@ SDK覆盖了Web3开发堆栈的各个方面，包括连接用户钱包、与区�
 
 ### [cpp-conflux-sdk](https://csyangbinbin.github.io/cpp-conflux-sdk/)
 
-Conflux C++ API 允许任何 C++ 客户端基于 JSON-RPC 2.0 协议与本地或远程的 Conflux 节点进行交互。 使用 Conflux C++ API，用户可以轻松管理账户、发送交易、部署智能合约和查询区块链信息。
+Conflux C++ API 允许任何 C++ 客户端基于 JSON-RPC 2.0 协议与本地或远程的 Conflux 节点进行交互。使用 Conflux C++ API，用户可以轻松管理账户、发送交易、部署智能合约和查询区块链信息。
 
 ![CPP-SDK](../image/CPP-SDK-shot.png)
 

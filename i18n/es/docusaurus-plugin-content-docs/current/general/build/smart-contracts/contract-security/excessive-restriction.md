@@ -11,12 +11,7 @@ keywords:
   - audits
   - escape-hatches
   - flexible-control
-tags:
-  [
-    Excessive Restrictions,
-    Security,
-    Contratos Inteligentes
-  ]
+tags: [ Excessive Restrictions, Security, Contratos Inteligentes ]
 ---
 
 # Excessive Function Restrictions

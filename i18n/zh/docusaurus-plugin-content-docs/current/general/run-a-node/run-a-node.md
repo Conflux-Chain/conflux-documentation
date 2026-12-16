@@ -25,9 +25,9 @@ tags:
   - node
 ---
 
-Conflux Network是一个具有可扩展性的区块链平台，旨在实现高吞吐量和安全性。 运行Conflux节点可以让你参与到网络中，验证交易，并与Conflux区块链进行交互。
+Conflux Network是一个具有可扩展性的区块链平台，旨在实现高吞吐量和安全性。运行Conflux节点可以让你参与到网络中，验证交易，并与Conflux区块链进行交互。
 
-通过运行Conflux节点来参与Conflux网络可以提高Conflux网络的去中心化程度。 这是一个设置和运行 Conflux 节点的逐步指南：
+通过运行Conflux节点来参与Conflux网络可以提高Conflux网络的去中心化程度。这是一个设置和运行 Conflux 节点的逐步指南：
 
 ## 硬件要求
 
@@ -48,7 +48,7 @@ Conflux Network是一个具有可扩展性的区块链平台，旨在实现高�
 
 #### 方法1: 下载Conflux客户段软件的发行版
 
-你可以直接从[conflux-rust仓库的发行版页面](https://github.com/Conflux-Chain/conflux-rust/releases) 下载二进制的Conflux客户段软件发行版，然后直接运行。 具体信息可以访问[该页面](./advanced-topics/downloading-conflux-client.md)。
+你可以直接从[conflux-rust仓库的发行版页面](https://github.com/Conflux-Chain/conflux-rust/releases) 下载二进制的Conflux客户段软件发行版，然后直接运行。具体信息可以访问[该页面](./advanced-topics/downloading-conflux-client.md)。
 
 #### 方法2: 编译Conflux客户端软件
 
@@ -87,7 +87,7 @@ cargo build --release
 
 ### 步骤 2：使用快照工具（可选）
 
-Conflux快照工具（又称为归档工具）可以帮助用户从快照快速建立Conflux节点。 该工具提供了下载链接，且默认情况下仅下载当天的数据库快照数据 快照工具在运行一个节点时可以节省用于下载和同步所有区块链数据所需的数周时间。 强烈推荐使用该工具，虽然该工具是可选的。
+Conflux快照工具（又称为归档工具）可以帮助用户从快照快速建立Conflux节点。该工具提供了下载链接，且默认情况下仅下载当天的数据库快照数据快照工具在运行一个节点时可以节省用于下载和同步所有区块链数据所需的数周时间。强烈推荐使用该工具，虽然该工具是可选的。
 
 有关该工具的更多信息，请访问[该部分](./snapshot-tool)或[GitHub仓库](https://github.com/conflux-fans/archive-tool) 。
 
@@ -105,11 +105,11 @@ wget <https://conflux-blockchain-data.oss-cn-beijing.aliyuncs.com/fullnode-db/M/
 bash download.sh 
 ```
 
-压缩的快照数据大小为几百GB。 下载完成后，将其内容解压到节点的 **run** 文件夹中。
+压缩的快照数据大小为几百GB。下载完成后，将其内容解压到节点的 **run** 文件夹中。
 
 ### 步骤3：配置节点
 
-您可能想要通过编辑配置文件来配置您的 Conflux 节点。 你可以在Conflux仓库中找到一个示例配置文件，一般命名为**hydra.toml**（或者类似名字），实际命名取决于网络版本。
+您可能想要通过编辑配置文件来配置您的 Conflux 节点。你可以在Conflux仓库中找到一个示例配置文件，一般命名为**hydra.toml**（或者类似名字），实际命名取决于网络版本。
 
 你可以根据需要进行编辑：
 
@@ -125,7 +125,7 @@ nano ./run/hydra.toml
 
 您可以通过运行以下命令启动Conflux节点：
 
-建议将最大打开文件数设置为10000。 Linux中默认值为1024，运行Conflux节点需要更多。 您可以在Linux终端使用如下命令设置该参数。
+建议将最大打开文件数设置为10000。 Linux中默认值为1024，运行Conflux节点需要更多。您可以在Linux终端使用如下命令设置该参数。
 
 ```shell
 ulimit -n 10000 

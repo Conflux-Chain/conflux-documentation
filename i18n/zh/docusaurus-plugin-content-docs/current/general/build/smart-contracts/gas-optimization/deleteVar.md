@@ -16,7 +16,7 @@ tags: [ ResetVariable, GAS 优化, 智能合约 ]
 
 # ResetVariable
 
-在Solidity中，使用`delete`关键字来移除状态变量将其重置为其类型的默认值。 默认值根据数据类型而异：
+在Solidity中，使用`delete`关键字来移除状态变量将其重置为其类型的默认值。默认值根据数据类型而异：
 
 - **布尔类型（boolean）**：默认值为 `false`。
 - **字符串（string）**：默认值为一个空字符串`""`。

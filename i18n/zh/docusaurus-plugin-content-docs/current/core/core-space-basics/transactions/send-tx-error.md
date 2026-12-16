@@ -21,13 +21,13 @@ keywords:
 tags: [ 交易, Transaction Errors ]
 ---
 
-当使用 SDK 或 Fluent 钱包发送交易时，可能会遇到一些错误。 本文概述了一些常见错误及其解决方案。
+当使用 SDK 或 Fluent 钱包发送交易时，可能会遇到一些错误。本文概述了一些常见错误及其解决方案。
 
 ## RPC端点错误
 
 ### 估算时出错
 
-在构建交易时，需要使用`estimateGas`方法估算gas费用。 如果与合约进行交互，`estimateGas`方法可能因以下各种原因而失败，比如：
+在构建交易时，需要使用`estimateGas`方法估算gas费用。如果与合约进行交互，`estimateGas`方法可能因以下各种原因而失败，比如：
 
 - 不正确的合约方法调用参数，调用不存在的方法
 - 调用者没有权限
@@ -44,7 +44,7 @@ tags: [ 交易, Transaction Errors ]
 }  
 ```
 
-有时，错误消息中包含明显错误信息，可以很容易确定错误原因。 但在某些情况下，错误消息可能只显示`Vm reverted`。 在这种情况下，你可能需要通过多次代码验证和尝试，或者使用跟踪数据来协助查找错误。
+有时，错误消息中包含明显错误信息，可以很容易确定错误原因。但在某些情况下，错误消息可能只显示`Vm reverted`。在这种情况下，你可能需要通过多次代码验证和尝试，或者使用跟踪数据来协助查找错误。
 
 ### `cfx_sendRawTransaction`失败
 
@@ -60,7 +60,7 @@ tags: [ 交易, Transaction Errors ]
 
 #### 随机数错误（Nonce Error）
 
-如果随机数（nonce）设置得过大，过小或重复使用，都会导致交易发送失败。 具体的失败情况可以在[随机数管理](./nonce.md)中看到。
+如果随机数（nonce）设置得过大，过小或重复使用，都会导致交易发送失败。具体的失败情况可以在[随机数管理](./nonce.md)中看到。
 
 #### gasPrice错误
 
@@ -70,7 +70,7 @@ tags: [ 交易, Transaction Errors ]
 "\"transaction gas price 1 less than the minimum value 20000000000\""
 ```
 
-目前，Core Space中`gasPrice`最低为1 Gdrip，相当于0.0000001 CFX。 在eSpace中，最低为20 Gdrip，相当于0.00000002 CFX。
+目前，Core Space中`gasPrice`最低为1 Gdrip，相当于0.0000001 CFX。在eSpace中，最低为20 Gdrip，相当于0.00000002 CFX。
 
 #### gas错误
 
@@ -82,7 +82,7 @@ tags: [ 交易, Transaction Errors ]
 
 在这种情况下，你可以通过增加gas来解决这个问题。
 
-`Gas`值也不能设置过高；允许的最大值是1,500万。 超出此值将导致如下错误：
+`Gas`值也不能设置过高；允许的最大值是1,500万。超出此值将导致如下错误：
 
 ```json
 "\"transaction gas 20000000 exceeds the maximum value 15000000, the half of pivot block gas limit\""
@@ -102,11 +102,11 @@ tags: [ 交易, Transaction Errors ]
 "txpool is full"
 ```
 
-在这种情况下，你可以通过增加gasPrice来解决这个问题。 你可以在ConfluxScan页面右上角检查当前网络的gasPrice。
+在这种情况下，你可以通过增加gasPrice来解决这个问题。你可以在ConfluxScan页面右上角检查当前网络的gasPrice。
 
 ## Fluent钱包错误
 
-当用户使用Fluent钱包发送交易时，本质上也是通过调用[`cfx_sendRawTransaction`](/docs/core/build/json-rpc/cfx-namespace/#cfx_sendrawtransaction) 方法来发送交易。 因此，他们可能会遇到上述的错误，例如：
+当用户使用Fluent钱包发送交易时，本质上也是通过调用[`cfx_sendRawTransaction`](/docs/core/build/json-rpc/cfx-namespace/#cfx_sendrawtransaction) 方法来发送交易。因此，他们可能会遇到上述的错误，例如：
 
 ![Fluent 钱包错误](./img/same-nonce-already-inserted.jpg)
 
@@ -122,7 +122,7 @@ tags: [ 交易, Transaction Errors ]
 
 ## 总结
 
-如果遇到网络问题，请等待网络恢复或在重新提交交易之前切换到不同的RPC节点。 如果遇到交易池已满的情况，请在发送交易时增加gasPrice。 对于其他错误，很可能是某些交易字段的设置存在问题。 请按照之前介绍的方法正确设置字段并重新发送交易。
+如果遇到网络问题，请等待网络恢复或在重新提交交易之前切换到不同的RPC节点。如果遇到交易池已满的情况，请在发送交易时增加gasPrice。对于其他错误，很可能是某些交易字段的设置存在问题。请按照之前介绍的方法正确设置字段并重新发送交易。
 
 ## 参考
 

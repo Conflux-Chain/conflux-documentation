@@ -11,12 +11,7 @@ keywords:
   - initialization
   - SLOAD
   - gas-efficiency
-tags:
-  [
-    Constant vs Immutable,
-    Gas Optimization,
-    Smart Contracts
-  ]
+tags: [ Constant vs Immutable, Gas Optimization, Smart Contracts ]
 ---
 
 # Constant vs Immutable

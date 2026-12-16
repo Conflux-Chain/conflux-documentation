@@ -27,9 +27,9 @@ tags:
   - Gas Sponsorship
 ---
 
-Conflux Core [赞助](../core-space-basics/sponsor-mechanism.md)提供了一个方便的功能给刚接触区块链的用户。 本教程将指导您如何使用 [ConfluxScan 读写工具](https://www.confluxscan.org/address/cfx:aaejuaaaaaaaaaaaaaaaaaaaaaaaaaaaaegg2r16ar?tab=contract-viewer)来赞助一个合约。
+Conflux Core [赞助](../core-space-basics/sponsor-mechanism.md)提供了一个方便的功能给刚接触区块链的用户。本教程将指导您如何使用 [ConfluxScan 读写工具](https://www.confluxscan.org/address/cfx:aaejuaaaaaaaaaaaaaaaaaaaaaaaaaaaaegg2r16ar?tab=contract-viewer)来赞助一个合约。
 
-合约读写工具允许用户与智能合约进行交互。 任何在 ConfluxScan 上验证过的合约都可以使用这个工具来读取或写入数据。
+合约读写工具允许用户与智能合约进行交互。任何在 ConfluxScan 上验证过的合约都可以使用这个工具来读取或写入数据。
 
 - [主网上控制赞助白名单的读写工具](https://www.confluxscan.org/address/cfx:aaejuaaaaaaaaaaaaaaaaaaaaaaaaaaaaegg2r16ar?tab=contract-viewer)
 - [控制测试网上赞助白名单的读写工具](https://testnet.confluxscan.org/address/cfxtest:aaejuaaaaaaaaaaaaaaaaaaaaaaaaaaaaeprn7v0eh?tab=contract-viewer)
@@ -44,7 +44,7 @@ Conflux Core [赞助](../core-space-basics/sponsor-mechanism.md)提供了一个�
 
 ## 查询赞助信息
 
-在**读取合约**标签页中列出了所有的合约查看方法 打开其中任意一个合约，输入参数（如果有的话），然后点击**查询**按钮以获取结果。
+在**读取合约**标签页中列出了所有的合约查看方法打开其中任意一个合约，输入参数（如果有的话），然后点击**查询**按钮以获取结果。
 
 例如，使用 `getSponsorForGas`：
 
@@ -54,7 +54,7 @@ Conflux Core [赞助](../core-space-basics/sponsor-mechanism.md)提供了一个�
 
 ## 赞助存储
 
-在**写入合约**标签页中列出了所有的合约写入方法。 在使用之前需要先连接您的钱包。
+在**写入合约**标签页中列出了所有的合约写入方法。在使用之前需要先连接您的钱包。
 
 ![](./imgs/sponsor/set-collateral-sponsor.png)
 
@@ -62,7 +62,7 @@ Conflux Core [赞助](../core-space-basics/sponsor-mechanism.md)提供了一个�
 
 例如，输入 50 意味着向合约转移 50 CFX。
 
-然后点击**写入**按钮 随后将出现一个弹窗；点击**确认**以批准交易。
+然后点击**写入**按钮随后将出现一个弹窗；点击**确认**以批准交易。
 
 ![](./imgs/sponsor/set-collateral-sponsor-popup.png)
 
@@ -100,17 +100,17 @@ Conflux Core [赞助](../core-space-basics/sponsor-mechanism.md)提供了一个�
 
 ## 在 ConfluxScan 上检查有关赞助的交易
 
-设置了赞助后，您可以在不支付 gas 费的情况下与合约互交互 交易将在 ConfluxScan 的详情页面上被标记为赞助。
+设置了赞助后，您可以在不支付 gas 费的情况下与合约互交互交易将在 ConfluxScan 的详情页面上被标记为赞助。
 
 ![](./imgs/sponsor/tx-is-sponsored.jpg)
 
 ## 其他的赞助方法
 
-开发者可以使用 SDK 来调用 `SponsorWhitelistControl` 方法来赞助合约。 相关示例请点击[此处](../core-space-basics/internal-contracts/sponsor-whitelist-control.md#how-to-sponsor-a-contract)进行查看。
+开发者可以使用 SDK 来调用 `SponsorWhitelistControl` 方法来赞助合约。相关示例请点击[此处](../core-space-basics/internal-contracts/sponsor-whitelist-control.md#how-to-sponsor-a-contract)进行查看。
 
 ## 常见问题解答
 
-### 我赞助了一个合约，为什么交易仍然失败了？ 我赞助了一个合约，为什么交易仍然失败了？
+### 我赞助了一个合约，为什么交易仍然失败了？我赞助了一个合约，为什么交易仍然失败了？
 
 可能导致交易失败的几个原因：
 

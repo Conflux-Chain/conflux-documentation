@@ -56,7 +56,7 @@ As of hardfork v3.0.0 (CIP-645), Conflux eSpace implements multiple Ethereum Imp
 
 ## 区块时间
 
-`NUMBER` opcode将返回树图`epoch number`。 因此，在 eSpace 合约中使用的 `block.number` 不会以稳定和可预测的速率增长，因此它可能不适合用于测量时间。
+`NUMBER` opcode将返回树图`epoch number`。因此，在 eSpace 合约中使用的 `block.number` 不会以稳定和可预测的速率增长，因此它可能不适合用于测量时间。
 
 区块的生成速率是每个区块 1.25 秒（主网），与 Core Space Epoch 时间相同。
 
@@ -132,12 +132,12 @@ When transaction balance cannot afford maximum cost (`max gas price × gas limit
 
 ## 幽灵交易
 
-*跨空间交易*是在 Conflux 核心空间中的交易，它在执行过程中的某个时刻调用了 `CrossSpaceCall` 内置合约的状态更改方法（即非 `view`方法） 这样的交易可以更改 core 和 eSpace 两个空间中的 CFX 余额和合约存储。
+*跨空间交易*是在 Conflux 核心空间中的交易，它在执行过程中的某个时刻调用了 `CrossSpaceCall` 内置合约的状态更改方法（即非 `view`方法）这样的交易可以更改 core 和 eSpace 两个空间中的 CFX 余额和合约存储。
 
-由于 EVM 客户端不知道 Conflux 空间交易（两个空间使用不同的交易格式），我们为每次调用 `CrossSpaceCall` 内置合约构造一个或多个*幽灵*交易（又称*虚拟*交易）。 这些幽灵交易来自相应的 core space 交易，它们并不存在于账本中。 幽灵交易具有以下特殊属性：
+由于 EVM 客户端不知道 Conflux 空间交易（两个空间使用不同的交易格式），我们为每次调用 `CrossSpaceCall` 内置合约构造一个或多个*幽灵*交易（又称*虚拟*交易）。这些幽灵交易来自相应的 core space 交易，它们并不存在于账本中。幽灵交易具有以下特殊属性：
 
-- 其中，`gas` 和 `gasPrice` 值均为 `0`。 跨空间交易的 gas 费用将在Core Space中收取。 因此，相应的 phantom 交易不会消耗任何 gas。
-- 无效的签名（`r`、`s`、`v`、`standardV`）。 Conflux 协议无法代表跨空间交易的发送者签名交易。 因此，phantom 交易使用一个伪造的签名，而这个签名无法通过 ECDSA 验证。
+- 其中，`gas` 和 `gasPrice` 值均为 `0`。跨空间交易的 gas 费用将在Core Space中收取。因此，相应的 phantom 交易不会消耗任何 gas。
+- 无效的签名（`r`、`s`、`v`、`standardV`）。 Conflux 协议无法代表跨空间交易的发送者签名交易。因此，phantom 交易使用一个伪造的签名，而这个签名无法通过 ECDSA 验证。
 
 ### 示例
 

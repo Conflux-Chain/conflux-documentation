@@ -8,7 +8,7 @@ keywords:
 tags: [ js-conflux-sdk ]
 ---
 
-[开发者快速入门](../core-developer-quickstart.md) 演示了如何安装和使用 js-conflux-sdk 来发送交易。 这份指南深入探讨了 js-conflux-sdk 的细节。
+[开发者快速入门](../core-developer-quickstart.md) 演示了如何安装和使用 js-conflux-sdk 来发送交易。这份指南深入探讨了 js-conflux-sdk 的细节。
 
 - 账户生成
 - 查询区块链数据
@@ -79,7 +79,7 @@ async function main() {
 // cfxClient.cfx.getTransactionReceipt
 ```
 
-浏览 [ Conflux cfx 命名空间 API](https://github.com/Conflux-Chain/js-conflux-sdk/blob/v2/docs/api/Conflux.md) ，以获取完整的方法列表。 有关 JSON-RPC 的更多信息，请浏览 [Conflux Core JSON-RPC API](../build/json-rpc/).
+浏览 [ Conflux cfx 命名空间 API](https://github.com/Conflux-Chain/js-conflux-sdk/blob/v2/docs/api/Conflux.md) ，以获取完整的方法列表。有关 JSON-RPC 的更多信息，请浏览 [Conflux Core JSON-RPC API](../build/json-rpc/).
 
 ## 部署智能合约
 

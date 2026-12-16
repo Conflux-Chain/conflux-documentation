@@ -17,7 +17,7 @@ keywords:
 tags: [ 教程, 合约验证 ]
 ---
 
-部署智能合约之后，在区块链浏览器上验证代码是非常重要的。 这可以通过使用开发者工具或 Web UI 以自动化的方式完成。
+部署智能合约之后，在区块链浏览器上验证代码是非常重要的。这可以通过使用开发者工具或 Web UI 以自动化的方式完成。
 
 ## 使用开发者工具
 
@@ -30,7 +30,7 @@ tags: [ 教程, 合约验证 ]
 
 ### Hardhat
 
-修改 `hardhat.config.ts` 以指向 Conflux eSpace 的 RPC 和区块浏览器 API。 需要一个虚拟的 `apiKey` 值，但它的值可以是任何内容。
+修改 `hardhat.config.ts` 以指向 Conflux eSpace 的 RPC 和区块浏览器 API。需要一个虚拟的 `apiKey` 值，但它的值可以是任何内容。
 
 例如，如果您使用的是 eSpace 测试网，您的配置将如下所示：
 
@@ -82,11 +82,11 @@ npx hardhat verify --network espaceTestnet <contract address> <space separated c
 npx hardhat verify --network espaceTestnet 0xD9880690bd717189cC3Fbe7B9020F27fae7Ac76F 123 456
 ```
 
-Note: If the above does not work, try verifying with the following instead: apiURL: 'https://evmapi-testnet.confluxscan.net/api/', and browserURL: 'https://evmtestnet.confluxscan.net/'.
+Note: If the above does not work, try verifying with the following instead: apiURL: 'https://evmapi-testnet.confluxscan.org/api/', and browserURL: 'https://evmtestnet.confluxscan.org/'.
 
 ### Foundry
 
-在使用 Foundry 时，`verify-contract` 命令有助于自动化验证合约。 如果您的合约中包含构造函数参数，您可以使用 `--constructor-args` 选项以 ABI 编码形式指定它们。 例如，如果您的构造函数接受两个 `uint256` 变量：
+在使用 Foundry 时，`verify-contract` 命令有助于自动化验证合约。如果您的合约中包含构造函数参数，您可以使用 `--constructor-args` 选项以 ABI 编码形式指定它们。例如，如果您的构造函数接受两个 `uint256` 变量：
 
 ```bash
  --constructor-args $(cast abi-encode "constructor(uint256,uint256)" 0 7)
@@ -96,6 +96,7 @@ Note: If the above does not work, try verifying with the following instead: apiU
 
 ```bash
 forge verify-contract <contract address> <contract name> \
+  --verifier custom \
   --verifier-url https://evmapi-testnet.confluxscan.org/api/ \
   --etherscan-api-key <anything is ok> \
   --constructor-args <your constructor arguments>
@@ -109,13 +110,13 @@ forge verify-contract <contract address> <contract name> \
 
 ## 在 Web UI 上进行手动验证
 
-在 eSpace 上部署的任何合约都可以在 [ConfluxScan](https://evm.confluxscan.net/) 区块浏览器的合约详情页面上进行验证。 如果合约未被验证，合约详情页面将显示一个可以进入验证页面的入口。
+Any contract deployed on eSpace can be verified on the [ConfluxScan](https://evm.confluxscan.org/) block explorer's contract detail page. 如果合约未被验证，合约详情页面将显示一个可以进入验证页面的入口。
 
 ![](./img/contract-verify-submit.png)
 
-开发者可以使用 flatten 工具（hardhat、foundry）将合约及其依赖合并为一个文件。 然后将合并后的代码复制到编辑器中。 填写合约名称、编译器版本以及许可证。 最后，点击提交按钮验证合约。
+开发者可以使用 flatten 工具（hardhat、foundry）将合约及其依赖合并为一个文件。然后将合并后的代码复制到编辑器中。填写合约名称、编译器版本以及许可证。最后，点击提交按钮验证合约。
 
-如果合约验证失败，可能是**编译器版本**、**优化设置**或 **EVM 版本**设置的不正确。 请检查合约部署配置中的编译器版本和优化设置。
+如果合约验证失败，可能是**编译器版本**、**优化设置**或 **EVM 版本**设置的不正确。请检查合约部署配置中的编译器版本和优化设置。
 
 ### 其他资源
 

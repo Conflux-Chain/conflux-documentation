@@ -11,12 +11,7 @@ keywords:
   - runtime-gas-costs
   - UsingModifiers
   - UsingInternalFunctions
-tags:
-  [
-    Modifiers vs Internal Functions,
-    Gas Optimization,
-    Smart Contracts
-  ]
+tags: [ Modifiers vs Internal Functions, Gas Optimization, Smart Contracts ]
 ---
 
 # Modifiers vs Internal Functions

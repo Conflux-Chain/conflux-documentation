@@ -37,7 +37,7 @@ Conflux的PoS池配置有两个主要组成部分：接口应用程序和全节�
 
 ## conflux-fans/pos-pool
 
-[conflux-fans/pos-pool](https://github.com/conflux-fans/pos-pool)是一个提供PoS池接口和PoS池合约的开源项目。 我们可以使用它来建立一个PoS池dApp。
+[conflux-fans/pos-pool](https://github.com/conflux-fans/pos-pool)是一个提供PoS池接口和PoS池合约的开源项目。我们可以使用它来建立一个PoS池dApp。
 
 ### 前提条件
 
@@ -60,4 +60,4 @@ Finally, we need to setup the PoS Pool interface following the [instructions](ht
 
 ## 总结
 
-**Conflux-fans/pos-pool**是PoS池的一个参考实现。 使用它需自担风险。 如果遇到任何问题，您可以查阅其[文档](https://github.com/conflux-fans/pos-pool/tree/main/contract/docs)、[常见问题解答](https://github.com/conflux-fans/pos-pool/tree/main#faqs)和[问题](https://github.com/conflux-fans/pos-pool/issues)。
+**Conflux-fans/pos-pool**是PoS池的一个参考实现。使用它需自担风险。如果遇到任何问题，您可以查阅其[文档](https://github.com/conflux-fans/pos-pool/tree/main/contract/docs)、[常见问题解答](https://github.com/conflux-fans/pos-pool/tree/main#faqs)和[问题](https://github.com/conflux-fans/pos-pool/issues)。

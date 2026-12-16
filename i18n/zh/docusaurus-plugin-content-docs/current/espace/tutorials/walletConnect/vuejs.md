@@ -14,8 +14,12 @@ tags: [ 教程, WalletConnect ]
 
 # 在Conflux eSpace的Vue.js项目中集成WalletConnect
 
-本教程指导您在Vue.js项目中，如何使用Web3Modal集成WalletConnect，特别是针对Conflux eSpace网络。
-如需实践，请查看 GitHub 仓库[Web3modal-Conflux-Vue](https://github.com/ConfluxDAO/web3modal-conflux-vue)。
+:::caution Web3Modal is now Reown AppKit
+
+For a new integration, follow Reown's [upgrade guide](https://docs.reown.com/appkit/upgrade/from-w3m-to-reown). Your existing WalletConnect project ID continues to work.
+:::
+
+本教程指导您在Vue.js项目中，如何使用Web3Modal集成WalletConnect，特别是针对Conflux eSpace网络。如需实践，请查看 GitHub 仓库[Web3modal-Conflux-Vue](https://github.com/ConfluxDAO/web3modal-conflux-vue)。
 
 [![Vue Demo](../img/walletconnect-vue.png)](../img/walletconnect-vue.png)
 
@@ -26,7 +30,7 @@ tags: [ 教程, WalletConnect ]
 
 ## 第 1 步：设置您的 Vue.js 项目
 
-首先，使用 Vite 创建一个新的 Vue.js 项目。如果您已经有现成的项目，可以跳过此步骤。 打开终端并运行以下命令：
+首先，使用 Vite 创建一个新的 Vue.js 项目。如果您已经有现成的项目，可以跳过此步骤。打开终端并运行以下命令：
 
 ```bash
 npm create vite@latest web3modal-conflux-vue -- --template vue

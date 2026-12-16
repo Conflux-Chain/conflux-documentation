@@ -7,8 +7,7 @@ This guide will help user connect their metamask  wallet to Conflux {props.space
 ## 简介
 
 [MetaMask](https://metamask.io/) is a convenient UI for interacting with Ethereum-compatible blockchains (such as Conflux {props.space}).
-基于本指南的目的，我们将假定您已熟悉 MetaMask 并已安装它。
-如果你需要寻求 Metamask 官方的帮助，请查询 [Metamask 文档](https://metamask.io/faqs.html) 和 [以太坊文档](https://ethereum.org/en/)。
+基于本指南的目的，我们将假定您已熟悉 MetaMask 并已安装它。如果你需要寻求 Metamask 官方的帮助，请查询 [Metamask 文档](https://metamask.io/faqs.html) 和 [以太坊文档](https://ethereum.org/en/)。
 
 In this tutorial we will walk through connecting MetaMask to the Conflux {props.space} Testnet.
 
@@ -73,5 +72,4 @@ These faucets will currently send you 0.02 CFX for Core Space or ESpace. This am
 
 ### Testnet Faucet
 
-To interact with our testnet, you first need to receive testnet CFX on {props.space} Testnet. 您可以从我们的 <Faucet /> 获取测试网CFX。
-粘贴您的钱包地址到输入框中，输入验证码并点击 `Claim` （认领）按钮以接收测试网CFX。
+To interact with our testnet, you first need to receive testnet CFX on {props.space} Testnet. 您可以从我们的 <Faucet /> 获取测试网CFX。粘贴您的钱包地址到输入框中，输入验证码并点击 `Claim` （认领）按钮以接收测试网CFX。

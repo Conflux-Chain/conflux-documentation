@@ -31,8 +31,8 @@ $ ./conflux account new --help
     -V, --version    打印版本信息
 
 选项:
-    --keys-iterations <NUM>    指定从密码派成密钥时要使用的迭代次数（次数越多越安全） [默认值: 10240]
-    --password <FILE>          提供包含解锁账户密码的文件 前导和尾随的空格都会被删除。
+    --keys-iterations <NUM>    指定从密码派成密钥时要使用的迭代次数（次数越多越安全）[默认值: 10240]
+    --password <FILE>          提供包含解锁账户密码的文件前导和尾随的空格都会被删除。
 ```
 #### 示例
 `./conflux account new`
@@ -75,13 +75,13 @@ $ ./conflux account import --help
 `./conflux account import --import-path ./keystores`
 
 ## 公共应用程序编程接口
-公共应用程序编程接口（简称公共API）允许你使用JSON-RPC 协议中的 HTTP 连接与本地或远程Conflux节点进行交互。 所有公共API都在`rpc`子命令下, 并通过默认的`url`选项访问本地机器上的JSON-RPC接口。
+公共应用程序编程接口（简称公共API）允许你使用JSON-RPC 协议中的 HTTP 连接与本地或远程Conflux节点进行交互。所有公共API都在`rpc`子命令下, 并通过默认的`url`选项访问本地机器上的JSON-RPC接口。
 
 ```text
 选项:
    --url <url>    URL of RPC server [默认: http://localhost:12539]
 ```
-要访问远程Conflux 节点的JSON-RPC的API, 请指定正确的`--url`选项 (例如 http://10.1.5.6:12537 )。 出于安全考虑，默认情况下JSON-RPC仅可本地访问。 你可以在***default.toml***文件中配置`jsonrpc_http_port` 来手动启用远程访问。
+要访问远程Conflux 节点的JSON-RPC的API, 请指定正确的`--url`选项 (例如 http://10.1.5.6:12537 )。出于安全考虑，默认情况下JSON-RPC仅可本地访问。你可以在***default.toml***文件中配置`jsonrpc_http_port` 来手动启用远程访问。
 
 ```toml
 # jsonrpc_tcp_port=12536
@@ -146,7 +146,7 @@ $ ./conflux rpc --help
 `./conflux rpc receipt --hash 0x718532fe76dbd8c4208c6c5a79588db35c0bf97e7d8a0faa5988ba66ad88b74c`
 
 ### 发送已签名的交易
-发送一个以十六进制格式编码的已签名交易。 通常，此API用JavaScript API发送已编码的交易。 若要使用CLI发送交易，建议使用私有API[发送交易](#send-transaction)。
+发送一个以十六进制格式编码的已签名交易。通常，此API用JavaScript API发送已编码的交易。若要使用CLI发送交易，建议使用私有API[发送交易](#send-transaction)。
 
 `./conflux rpc send --raw-bytes 0x...`
 
@@ -155,7 +155,7 @@ $ ./conflux rpc --help
 - 获取最近的平均gas价格 : `./conflux rpc price`
 
 ## 私有应用程序编程接口
-私有应用程序编程接口(简称私有API)允许你**仅仅**使用JSON-RPC协议中的HTTP连接与本地Conflux节点进行交互。 用户使用私有APIs来管理本地Conflux节点，要求在 ***default.toml*** 配置文件中配置`jsonrpc_local_http_port` 。
+私有应用程序编程接口(简称私有API)允许你**仅仅**使用JSON-RPC协议中的HTTP连接与本地Conflux节点进行交互。用户使用私有APIs来管理本地Conflux节点，要求在 ***default.toml*** 配置文件中配置`jsonrpc_local_http_port` 。
 
 此外，私有API还帮助开发人员调试、测试和监视Conflux节点的运行时的状态和行为。
 
@@ -233,10 +233,10 @@ $ ./conflux rpc local send --help
 ```
 
 #### 示例
-从 Alice 转移 5 Drip (1 CFX = 10^18 Drip) 给Bob。 请注意，Alice 的地址必须存在于本地机器上，否则请首先为 Alice [创建](#new)一个账户。
+从 Alice 转移 5 Drip (1 CFX = 10^18 Drip) 给Bob。请注意，Alice 的地址必须存在于本地机器上，否则请首先为 Alice [创建](#new)一个账户。
 
 `./conflux rpc local send --from <alice_address> --to <bob_address> --value 0x5 --password 123456`
 
-Alice使用300万gas创建了一个合约。 你可以使用***合约编译工具solc*** 编译合约来获取字节码。
+Alice使用300万gas创建了一个合约。你可以使用***合约编译工具solc*** 编译合约来获取字节码。
 
 `./conflux rpc local send --from <alice_address> --value 0x0 --gas 0x2DC6C0 --data <HEX_contract_bytecodes> --password 123456`

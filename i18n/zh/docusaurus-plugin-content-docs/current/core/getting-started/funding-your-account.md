@@ -21,7 +21,7 @@ tags:
   - 水龙头
 ---
 
-您是 Conflux 区块链的新用户吗？ 或者您是一名计划在Conflux上开发Dapp的开发者吗？ 那么你可能需要一些CFX与Conflux网络进行交互。 我们提供了测试网 CFX 水龙头 的 dApp，用户可以通过它领取测试网 CFX，并在 Conflux 的测试网环境中进行体验。
+您是 Conflux 区块链的新用户吗？或者您是一名计划在Conflux上开发Dapp的开发者吗？那么你可能需要一些CFX与Conflux网络进行交互。我们提供了测试网 CFX 水龙头 的 dApp，用户可以通过它领取测试网 CFX，并在 Conflux 的测试网环境中进行体验。
 
 ## 视频教程
 
@@ -38,7 +38,7 @@ import TabItem from '@theme/TabItem';
 
 ## 主网水龙头
 
-您可以使用 [Conflux 水龙头](https://conflux-faucets.com/) 在主网上获取 `0.02 CFX`。 这笔资金足够在 Conflux Core Space 上进行 3-10 笔交易。
+您可以使用 [Conflux 水龙头](https://conflux-faucets.com/) 在主网上获取 `0.02 CFX`。这笔资金足够在 Conflux Core Space 上进行 3-10 笔交易。
 
 ## 测试网水龙头 dApp
 
@@ -50,7 +50,7 @@ import TabItem from '@theme/TabItem';
 
 ### 使用步骤
 
-默认的 Fluent 网络是 `Conflux Hydra`(主网)。 首先需要将Fluent网络切换到 `Conflux testnet`。
+默认的 Fluent 网络是 `Conflux Hydra`(主网)。首先需要将Fluent网络切换到 `Conflux testnet`。
 
 ![切换网络](./img/SwitchNetwork)
 
@@ -60,11 +60,11 @@ import TabItem from '@theme/TabItem';
 
 ![Fluent 连接水龙头](./img/FaucetConnectFluent)
 
-当钱包连接成功后，您的CFX地址将出现在“连接”按钮中，此时按钮的颜色将变为绿色。 您可以在代币列表中选择`CFX`，并单击`CLAIM`按钮，然后会出现一个签名交易窗口，您可以单击确认按钮。
+当钱包连接成功后，您的CFX地址将出现在“连接”按钮中，此时按钮的颜色将变为绿色。您可以在代币列表中选择`CFX`，并单击`CLAIM`按钮，然后会出现一个签名交易窗口，您可以单击确认按钮。
 
 ![签名交易](./img/SignTransaction)
 
-如果成功，界面将返回CFX交易的哈希。 切换回 Fluent，你可以看到余额将增加 1,000 CFX。 您可以使用交易哈希在[ConfluxScan](https://testnet.confluxscan.org/)上查看交易的详细信息。
+如果成功，界面将返回CFX交易的哈希。切换回 Fluent，你可以看到余额将增加 1,000 CFX。您可以使用交易哈希在[ConfluxScan](https://testnet.confluxscan.org/)上查看交易的详细信息。
 
 ![CFX 测试地址](./img/AddressWithTestCFX)
 

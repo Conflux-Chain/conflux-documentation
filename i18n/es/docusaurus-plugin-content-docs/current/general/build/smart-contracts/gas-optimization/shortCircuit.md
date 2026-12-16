@@ -10,12 +10,7 @@ keywords:
   - LogicOptimization
   - function-ordering
   - gas-efficiency
-tags:
-  [
-    Short-Circuiting,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Short-Circuiting, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Short-Circuiting

@@ -12,12 +12,7 @@ keywords:
   - assembly
   - DeFi
   - gas-efficiency
-tags:
-  [
-    Alternatives to OpenZeppelin,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Alternatives to OpenZeppelin, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Alternatives to OpenZeppelin

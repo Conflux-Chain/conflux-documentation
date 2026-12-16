@@ -23,7 +23,6 @@ keywords:
   - Contract Interaction
   - Token Balance
   - 视频教程
-  - Cookbook
   - EVM
   - 区块链
 tags:
@@ -32,10 +31,10 @@ tags:
 
 ## 简介
 
-Remix IDE是一个专为在以太坊网络和其他与EVM兼容的区块链（如Conflux eSpace）构建、部署和调试智能合约而设计的强大在线开发环境 本教程将指导您通过使用Remix IDE在Conflux eSpace上部署一个ERC20代币智能合约的过程。 如果您想部署其他类型的智能合约，您可以使用 [Cookbook](../cookbook.md) 访问一个包含大量预先编写的Solidity代码的综合库，以便您找到并利用您所需的特定智能合约功能。
+Remix IDE是一个专为在以太坊网络和其他与EVM兼容的区块链（如Conflux eSpace）构建、部署和调试智能合约而设计的强大在线开发环境本教程将指导您通过使用Remix IDE在Conflux eSpace上部署一个ERC20代币智能合约的过程。
 
 ## 使用Remix IDE在Conflux eSpace上部署ERC-20代币
-在一个新标签页中打开 Remix IDE，网址是[remix.ethereum.org](https://remix.ethereum.org)。 它可能需要一分钟才能加载，但一旦加载完成，请在左侧的工作区面板中创建一个名为 `ERC20Token.sol` 的新文件：
+在一个新标签页中打开 Remix IDE，网址是[remix.ethereum.org](https://remix.ethereum.org)。它可能需要一分钟才能加载，但一旦加载完成，请在左侧的工作区面板中创建一个名为 `ERC20Token.sol` 的新文件：
 
 ![Remix-new-file](../img/remix_new_file-1.png)
 
@@ -62,24 +61,24 @@ contract MyToken is ERC20 {
 
 ![Remix-solidity-compile](../img/remix_solidity_compile-1f459820c9caef73c47d3af1c87e71a6-1f459820c9caef73c47d3af1c87e71a6.png)
 
-一旦合约编译完成，点击最左侧面板上的`Deploy & run transactions`按钮(Solidity编译器下面的图标)。 在左侧面板的`ENVIRONMENT`下拉菜单中，选择 `Injected Web3`。
+一旦合约编译完成，点击最左侧面板上的`Deploy & run transactions`按钮(Solidity编译器下面的图标)。在左侧面板的`ENVIRONMENT`下拉菜单中，选择 `Injected Web3`。
 
 ![Remix-inject-web3](../img/remix_injected_web3-dbb0d671a1703239451d7d4e133f68ba-dbb0d671a1703239451d7d4e133f68ba.png)
 
-你将会看到一个 MetaMask 弹窗，请求你允许 Remix IDE 访问它。 点击 `Next` 然后 `Connect` 以授予访问权限。
+你将会看到一个 MetaMask 弹窗，请求你允许 Remix IDE 访问它。点击 `Next` 然后 `Connect` 以授予访问权限。
 
 ![Remix-connect-metamask](../img/remix_connect_with_metamask-9d8214740f372d3b41e489cbe23c5884-9d8214740f372d3b41e489cbe23c5884.png)
 
-在Remix界面中，点击左侧面板的`DEPLOY`部分旁边的箭头。 填写代币详情，可根据自己的喜好填写(在示例中为`GoldenToken`和`GLD`)，然后点击`transact`。
+在Remix界面中，点击左侧面板的`DEPLOY`部分旁边的箭头。填写代币详情，可根据自己的喜好填写(在示例中为`GoldenToken`和`GLD`)，然后点击`transact`。
 
 ![Remix-deploy-contract](../img/remix_deploy_contract-6423d60330003a7ffc0dc28ee5cd8178-6423d60330003a7ffc0dc28ee5cd8178.png)
 
-另一个 MetaMask 弹出窗口将会要求您确认交易。 点击 `确认`。
+另一个 MetaMask 弹出窗口将会要求您确认交易。点击 `确认`。
 
 ![Remix-deploy-contract-metamask-confirm](../img/remix_deploy_contract_metamask_confirm-6b4f8c2a751ec4a4b6ad9df96584c623-6b4f8c2a751ec4a4b6ad9df96584c623.png)
 
 
-几分钟后，交易将由网络确认。 你将在底部面板看到一个成功的消息，以及左边面板下的`Deployed Contracts`列表下看到该合约。 点击复制按钮复制新部署合约的地址。
+几分钟后，交易将由网络确认。你将在底部面板看到一个成功的消息，以及左边面板下的`Deployed Contracts`列表下看到该合约。点击复制按钮复制新部署合约的地址。
 
 ![Remix-deploy-contract-confirmed](../img/remix_deploy_contract_confirmed-59390e985747c30736f46356a88b4ff1-59390e985747c30736f46356a88b4ff1.png)
 
@@ -93,12 +92,12 @@ contract MyToken is ERC20 {
 ![MetaMask-add-token-button](../img/metam-import-token-b2a756a7a4ed3ac17f1a75fca77bf738.png)
 
 
-将从上一步中从Remix中复制的代币地址粘贴到此处。 剩余的代币详细信息会自动填充，因为 MetaMask 在链上找到了该合约。 点击 `Next`:
+将从上一步中从Remix中复制的代币地址粘贴到此处。剩余的代币详细信息会自动填充，因为 MetaMask 在链上找到了该合约。点击 `Next`:
 
 ![MetaMask-add-token](../img/mm-import-token-short-1-71f005c4fdb996d2a4b5651ceb6bc7bd.png)
 
 
-在下一个界面上，您将看到余额(100个代币)，这是在我们的合约构造函数中创建的。 点击`Add Tokens`：
+在下一个界面上，您将看到余额(100个代币)，这是在我们的合约构造函数中创建的。点击`Add Tokens`：
 
 ![MetaMask-add-token-confirm](../img/mm-import-token-short-2.png)
 
@@ -113,7 +112,7 @@ contract MyToken is ERC20 {
 ![MetaMask-my-token](../img/start-send-gld-b56abfa83bb02864b94c3a5adcbcc0d0.jpeg)
 
 
-选择一个接收者(如果你在 MetaMask 中有多个账户，可以选择另一个账户)，然后选择要发送的代币数量。 点击 `Next`:
+选择一个接收者(如果你在 MetaMask 中有多个账户，可以选择另一个账户)，然后选择要发送的代币数量。点击 `Next`:
 
 ![MetaMask-send-my-token](../img/send-gld-1-da8b6feee94ca0dfe89afc5118267c89.jpeg)
 
@@ -126,7 +125,7 @@ contract MyToken is ERC20 {
 
 ![MetaMask-send-my-token-confirm](../img/send-gld-confirm-7789e263d3d53e45e2e4bebbf1d057cb.jpeg)
 
-几分钟后，交易将由网络确认。 您可以在 MetaMask 界面中看到您的账户所持有的更新后的余额。
+几分钟后，交易将由网络确认。您可以在 MetaMask 界面中看到您的账户所持有的更新后的余额。
 
 ![MetaMask-my-token-sent-account1](../img/token-transfer-balance-changed-24a5b4588118295da68d10d9a3cea0cf.jpeg)
 

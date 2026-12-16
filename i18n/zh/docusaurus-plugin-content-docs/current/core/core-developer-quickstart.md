@@ -24,31 +24,37 @@ keywords:
 tags: [ js-conflux-sdk ]
 ---
 
-为了在 Conflux Core Space 上发送交易，您需要使用其特有的 SDK。 本教程将向您展示如何使用 js-conflux-sdk 发送交易。
+为了在 Conflux Core Space 上发送交易，您需要使用其特有的 SDK。本教程将向您展示如何使用 js-conflux-sdk 发送交易。
 
 :::tip
 
-以太坊的 SDK（如 ethers.js、web3.js、web3.py、web3j）与 Conflux Core Space 并不兼容。 您需要使用 Conflux Core Space 的 SDK。
+以太坊的 SDK（如 ethers.js、web3.js、web3.py、web3j）与 Conflux Core Space 并不兼容。您需要使用 Conflux Core Space 的 SDK。
+
+:::
+
+:::tip
+
+Looking for reusable prompts and agent workflows for Conflux development? Start with [Conflux Skills](../general/build/conflux-skills.md).
 
 :::
 
 ## 简介
 
-[**js-conflux-sdk**](https://github.com/conflux-chain/js-conflux-sdk) 是一个基于 JavaScript 开发并用于 Conflux Core Space 的 SDK。 它是大量库的集合，允许您使用 HTTP、WebSocket 与本地或远程的 Conflux 节点进行交互。 您可以用它来发送交易、部署并与智能合约交互等等。
+[**js-conflux-sdk**](https://github.com/conflux-chain/js-conflux-sdk) 是一个基于 JavaScript 开发并用于 Conflux Core Space 的 SDK。它是大量库的集合，允许您使用 HTTP、WebSocket 与本地或远程的 Conflux 节点进行交互。您可以用它来发送交易、部署并与智能合约交互等等。
 
-它相当于 Conflux Core Space 中的以太坊 web3.js。 只是 API 不同。
+它相当于 Conflux Core Space 中的以太坊 web3.js。只是 API 不同。
 
 ## 前提条件
 
 1. 安装并使用该 SDK 需要 Node.js 环境。
-2. 您需要连接到任意 Conflux 节点。 您可以使用公共测试网 RPC 端点 `https://test.confluxrpc.com`。
-3. 用于签署交易的账户私钥。 该账户需有一些测试网 CFX 用于支付交易和其产生的费用。 您可以从 [Conflux Core Faucet](https://faucet.confluxnetwork.org/) 获取一些测试网 CFX。
+2. 您需要连接到任意 Conflux 节点。您可以使用公共测试网 RPC 端点 `https://test.confluxrpc.com`。
+3. 用于签署交易的账户私钥。该账户需有一些测试网 CFX 用于支付交易和其产生的费用。您可以从 [Conflux Core Faucet](https://faucet.confluxnetwork.org/) 获取一些测试网 CFX。
 
-注意：私钥可以从 Fluent Wallet 设置页面导出。 请不要在测试网上使用与主网相同的私钥。
+注意：私钥可以从 Fluent Wallet 设置页面导出。请不要在测试网上使用与主网相同的私钥。
 
 ## 安装
 
-您需要在 [Node.js](https://nodejs.org/en) 环境下使用它。 您可以通过 npm 安装：
+您需要在 [Node.js](https://nodejs.org/en) 环境下使用它。您可以通过 npm 安装：
 
 ```shell
 npm install js-conflux-sdk 
@@ -58,7 +64,7 @@ npm install js-conflux-sdk
 
 ### 导入并创建 Conflux 实例
 
-从 `js-conflux-sdk` 导入 `Conflux` 类并设置 Conflux 服务提供者。 对于 Conflux Core 测试网，您可以直接使用公共 RPC 端点 `https://test.confluxrpc.com`。 这里的“提供者”指的是允许您的应用程序与 Conflux 区块链通信的服务或节点。 它也可以改为任何其他Conflux节点，甚至是你自己的。
+从 `js-conflux-sdk` 导入 `Conflux` 类并设置 Conflux 服务提供者。对于 Conflux Core 测试网，您可以直接使用公共 RPC 端点 `https://test.confluxrpc.com`。这里的“提供者”指的是允许您的应用程序与 Conflux 区块链通信的服务或节点。它也可以改为任何其他Conflux节点，甚至是你自己的。
 
 ```javascript
 const { Conflux } = require('js-conflux-sdk');
@@ -83,9 +89,9 @@ console.log("账户地址: ", account.address);
 
 ### Conflux Address
 
-Conflux Core Space 的地址与以太坊不同。 它是由 [CIP-37](https://github.com/Conflux-Chain/CIPs/blob/master/CIPs/cip-37.md) 引入的 base32 编码字符串。
+Conflux Core Space 的地址与以太坊不同。它是由 [CIP-37](https://github.com/Conflux-Chain/CIPs/blob/master/CIPs/cip-37.md) 引入的 base32 编码字符串。
 
-不同网络的地址前缀不同。 例如，Conflux Core 测试网的地址前缀为 cfxtest，而主网为 cfx。
+不同网络的地址前缀不同。例如，Conflux Core 测试网的地址前缀为 cfxtest，而主网为 cfx。
 
 例如：
 
@@ -110,11 +116,11 @@ async function main() {
 main().catch(e => console.error(e));
 ```
 
-在 `cfx` 命名空间下还有很多其他 API 可用于查询区块链数据。 您可以在 [SDK API 参考](https://github.com/Conflux-Chain/js-conflux-sdk/blob/v2/docs/api/Conflux.md#conflux) 和 Conflux [Core RPC API](./build/json-rpc/) 参考中找到它们。
+在 `cfx` 命名空间下还有很多其他 API 可用于查询区块链数据。您可以在 [SDK API 参考](https://github.com/Conflux-Chain/js-conflux-sdk/blob/v2/docs/api/Conflux.md#conflux) 和 Conflux [Core RPC API](./build/json-rpc/) 参考中找到它们。
 
 ### 发送交易
 
-添加私钥后，您可以使用 `cfxClient.cfx.sendTransaction` 来发送交易。 步骤如下：
+添加私钥后，您可以使用 `cfxClient.cfx.sendTransaction` 来发送交易。步骤如下：
 
 1. 组合交易参数。
 
@@ -129,7 +135,7 @@ let txParams = {
 
 > 每个字段的详细说明可以在[这里](./core-space-basics/transactions/overview.md)找到。
 
-1. 通过 `cfxClient.cfx.sendTransaction ` 发送组成的交易，并获取返回的交易哈希。 随后您可以使用 `tx.mined()` 或 `tx.executed()` 查看交易详情，这些 API 将在交易被挖掘或执行时返回交易数据或交易收据。 注意，这两个 API 是对 `cfxClient.cfx.getTransactionByHash` 和 `cfxClient.cfx.getTransactionReceipt` 的简单封装。 You can also search the sent transaction at [Conflux Scan](https://confluxscan.org/) using transaction hash.
+1. 通过 `cfxClient.cfx.sendTransaction ` 发送组成的交易，并获取返回的交易哈希。随后您可以使用 `tx.mined()` 或 `tx.executed()` 查看交易详情，这些 API 将在交易被挖掘或执行时返回交易数据或交易收据。注意，这两个 API 是对 `cfxClient.cfx.getTransactionByHash` 和 `cfxClient.cfx.getTransactionReceipt` 的简单封装。 You can also search the sent transaction at [Conflux Scan](https://confluxscan.org/) using transaction hash.
 
 ```javascript
 async function main() {

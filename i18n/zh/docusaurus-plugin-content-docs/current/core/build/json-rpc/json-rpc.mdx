@@ -28,7 +28,7 @@ tags:
 
 为此，每个[Conflux客户端](https://github.com/conflux-chain/conflux-rust)都执行了一个[JSON-RPC 规范](https://github.com/Conflux-Chain/jsonrpc-spec)，因此无论特定节点和客户端执行，应用程序都可以依赖一组统一的方法。
 
-[JSON-RPC](https://www.jsonrpc.org/specification) 是一个无状态、轻量级的远程程序调用(RPC)协议。 它定义了几个数据结构以及它们处理的规则。 It is transport agnostic in that the concepts can be used within the same process, over sockets, over HTTP, or in many various message passing environments. 它使用 JSON (RFC 4627) 作为数据格式。
+[JSON-RPC](https://www.jsonrpc.org/specification) 是一个无状态、轻量级的远程程序调用(RPC)协议。它定义了几个数据结构以及它们处理的规则。 It is transport agnostic in that the concepts can be used within the same process, over sockets, over HTTP, or in many various message passing environments. 它使用 JSON (RFC 4627) 作为数据格式。
 
 ## CONVENIENCE LIBRARIES
 
@@ -38,7 +38,7 @@ tags:
 
 Currently, Conflux has a [Rust implementation](https://github.com/Conflux-Chain/conflux-rust) that supports JSON-RPC 2.0 over an HTTP, TPC, or WebSocket connection.
 
-如果你是一个节点搭设者，你可以通过 TOML 配置文件，或者直接传递命令行参数，来启用和配置各种 RPC 接口。 主要的配置项如下表所示。 Note that if you want to enable HTTPS or access control, you will need to set up a proxy for your node.
+如果你是一个节点搭设者，你可以通过 TOML 配置文件，或者直接传递命令行参数，来启用和配置各种 RPC 接口。主要的配置项如下表所示。 Note that if you want to enable HTTPS or access control, you will need to set up a proxy for your node.
 
 | 配置参数                      | 命令行参数                 |     默认端口：      |        默认启用          |
 | ------------------------- | --------------------- | :------------: | :------------------: |

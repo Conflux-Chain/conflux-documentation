@@ -24,7 +24,7 @@ tags:
 displayed_sidebar: coreSidebar
 ---
 
-`conflux-rust`从版本2.0.0开始引入了权益证明（PoS）最终性，以加速区块的最终性并防止51%攻击。 PoS finality将引入一个独立的PoS链用于PoS共识和确认PoW块的最终性。 对应地，PoS也有自己的RPC方法，用于从PoS链中获取数据。
+`conflux-rust`从版本2.0.0开始引入了权益证明（PoS）最终性，以加速区块的最终性并防止51%攻击。 PoS finality将引入一个独立的PoS链用于PoS共识和确认PoW块的最终性。对应地，PoS也有自己的RPC方法，用于从PoS链中获取数据。
 
 目前，只有conflux-rust的存档节点可以向公众提供PoS RPC服务。 `public_rpc_apis` needs to be configured to open RPC.
 
@@ -44,7 +44,7 @@ public_rpc_apis = "all"
 
 ### epoch
 
-纪元（Epoch）是 PoS 中也使用的概念。 However, different from the epoch in PoW, an epoch in PoS represents the term of a committee, starting from term `1`. 每个纪元的平均时长为`半小时`。 每个 epoch 结束后，委员会的一部分成员会被替换。 The rewards for participating in PoS consensus are also given on an epoch basis.
+纪元（Epoch）是 PoS 中也使用的概念。 However, different from the epoch in PoW, an epoch in PoS represents the term of a committee, starting from term `1`. 每个纪元的平均时长为`半小时`。每个 epoch 结束后，委员会的一部分成员会被替换。 The rewards for participating in PoS consensus are also given on an epoch basis.
 
 ### round
 
@@ -72,10 +72,10 @@ pivotDecision is the PoS chain's final decision on a block in the PoW chain. Onc
 
 ### 账户状态
 
-当账户注册参与PoS共识或增加质押投票后，这些投票将首先进入 `inQueue` 状态，并在`13天`后`锁定`。 当用户执行解锁命令时，要解锁的票数将首先进入 `outQueue` 状态。 Then it takes `1 day` to become `unlocked`.
+当账户注册参与PoS共识或增加质押投票后，这些投票将首先进入 `inQueue` 状态，并在`13天`后`锁定`。当用户执行解锁命令时，要解锁的票数将首先进入 `outQueue` 状态。 Then it takes `1 day` to become `unlocked`.
 
 
-* `availableVotes`: `QUANTITY` - 当前账户可用的票数。 等于 `sum inQueue` + `locked` 的总和
+* `availableVotes`: `QUANTITY` - 当前账户可用的票数。等于 `sum inQueue` + `locked` 的总和
 * `forfeited`: `QUANTITY` - the number of votes that are locked and cannot be retrieved if the account is identified as malicious.
 * `forceRetired`: [`QUANTITY`] - 票数被取消的区块号
 * `inQueue`: `Array` of [VotesInQueue](#votesinqueue) - the number of votes that are currently waiting to be locked
@@ -112,7 +112,7 @@ The information regarding a user's in-queue votes.
 `Object` - PoS 状态对象。
 
 * `epoch`: `QUANTITY` - PoS 链的当前纪元编号。
-* `latestCommitted`: `QUANTITY` - 最新提交区块的编号。 提交的区块不会被回滚
+* `latestCommitted`: `QUANTITY` - 最新提交区块的编号。提交的区块不会被回滚
 * `latestVoted`: [`QUANTITY`] - The number of the latest successfully voted block, or `null` (if there are no blocks completed voting).
 * `pivotDecision`: [`Decision`](#decision) - The PoS chain's finalized decision about the latest PoW pivot block.
 
@@ -506,7 +506,7 @@ params: [
 * `payload`: [`OBJECT`] - 交易信息。 The content of the payload differs with different transaction types.
 * `status`: [`ENUM`] - 交易的状态。 Possible values are `Executed`, `Failed`, `Discard`
 * `timestamp`: [`QUANTITY`] - 交易的时间戳
-* `type`: `ENUM` 交易的类型。 可能的值有 `BlockMetadata（区块元数据）`、`Election（选举）`、`Retire（退出）`、`Register（注册）`、`UpdateVotingPower（更新投票权）`、`PivotDecision（主轴决策）`、`Dispute（争议）`、`Other（其他）`
+* `type`: `ENUM` 交易的类型。可能的值有 `BlockMetadata（区块元数据）`、`Election（选举）`、`Retire（退出）`、`Register（注册）`、`UpdateVotingPower（更新投票权）`、`PivotDecision（主轴决策）`、`Dispute（争议）`、`Other（其他）`
 
 There are six types of payload（the payload of BlockMetadata transactions is null）:
 

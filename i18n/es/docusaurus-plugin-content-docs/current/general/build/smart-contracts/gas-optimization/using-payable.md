@@ -12,12 +12,7 @@ keywords:
   - AdvancedConstructor
   - Admin
   - AdminPayable
-tags:
-  [
-    Using Payable,
-    Gas Optimization,
-    Contratos Inteligentes
-  ]
+tags: [ Using Payable, Gas Optimization, Contratos Inteligentes ]
 ---
 
 # Using Payable

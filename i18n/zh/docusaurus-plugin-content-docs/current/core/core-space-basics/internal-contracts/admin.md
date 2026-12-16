@@ -17,25 +17,25 @@ displayed_sidebar: coreSidebar
 
 ## 概览
 
-`AdminControl` 合约是一个用于合约开发调试的工具。  当在一个交易中创建一个合约时，当前交易的发送方将自动成为合约的管理员。
+`AdminControl` 合约是一个用于合约开发调试的工具。当在一个交易中创建一个合约时，当前交易的发送方将自动成为合约的管理员。
 
-`admin`地址可以通过调用接口`setAdmin(address contractAddr, address newAdmin)`将管理员权限转移给其他**普通地址**或**零地址**。 **合约永远不能被设置为admin地址**.
+`admin`地址可以通过调用接口`setAdmin(address contractAddr, address newAdmin)`将管理员权限转移给其他**普通地址**或**零地址**。**合约永远不能被设置为admin地址**.
 
-管理员在合约中有多种管理员权限。 它可以调用接口 `destroy(address contractAddr)` 来销毁合约，就像合约调用 `suicide()` 函数一样。 SponsorWhitelist 内部合约提供了一些只能被管理员地址调用的功能。 这些函数可以更新赞助人机制中的白名单。 他们稍后会被介绍。
+管理员在合约中有多种管理员权限。它可以调用接口 `destroy(address contractAddr)` 来销毁合约，就像合约调用 `suicide()` 函数一样。 SponsorWhitelist 内部合约提供了一些只能被管理员地址调用的功能。这些函数可以更新赞助人机制中的白名单。他们稍后会被介绍。
 
 **注意：所有需要管理员权限的接口，在内置合约执行期间，无论执行成功与否，都不会触发错误或异常。**例如，如果一个非管理员地址试图将管理员地址设置为自己的地址，该交易将成功，但不会发生任何变化。
 
 **Note: Conflux v3.0 introduced [CIP-151](/docs/general/hardforks/v3.0#cip-151), the contract destruction feature has been disabled, and the `destroy` method has also been deactivated. If the destroy method is called again, it will return the error `internal contract error`.
 
-ConfluxScan 可能会将具有非零管理员地址的合约标记为调试模式。 **所以请记住，如果您认为合约已经准备好进入生产环境，您应该将管理员地址设置为零。**
+ConfluxScan 可能会将具有非零管理员地址的合约标记为调试模式。**所以请记住，如果您认为合约已经准备好进入生产环境，您应该将管理员地址设置为零。**
 
 
 `AdminControl` 合约还提供了一个查询接口 `getAdmin(address contractAddr)`，任何人都可以调用。
 
 **边界情况：**
-1. 管理员在合约创建时就被设置了。 因此，如果发送方 `A` 创建合约 `B` 并在合约构造期间将管理员设置为 `C`，则合约部署时管理员将为 `C`。
+1. 管理员在合约创建时就被设置了。因此，如果发送方 `A` 创建合约 `B` 并在合约构造期间将管理员设置为 `C`，则合约部署时管理员将为 `C`。
 2. 然而，如果发送者 `A` 调用合约 `B`，然后合约 `B` 创建合约 `C` 并在合约构造期间将管理员设置为 `D`，那么该设置将失败，因为 `C` 的管理员是 `A`，而创建 `C` 的发送者是 `B`。
-3. 但是，Conflux 引入了一种特殊策略。 在情况2中，如果 `D` 是零地址，则设置管理员会成功。 **这意味着合约可以在创建时声明“不需要管理员”**
+3. 但是，Conflux 引入了一种特殊策略。在情况2中，如果 `D` 是零地址，则设置管理员会成功。**这意味着合约可以在创建时声明“不需要管理员”**
 
 ## 接口
 
@@ -69,7 +69,7 @@ contract AdminControl {
 
 ## JS 示例
 
-假设你已经部署了一个地址为 `contractAddr`的合约。 管理员可以通过调用 `AdminControl.setAdmin(contractAddr, new_admin)`来更改管理员，并调用`AdminControl.destroy(contractAddr)`销毁合约。
+假设你已经部署了一个地址为 `contractAddr`的合约。管理员可以通过调用 `AdminControl.setAdmin(contractAddr, new_admin)`来更改管理员，并调用`AdminControl.destroy(contractAddr)`销毁合约。
 
 ```javascript
 const { Conflux } = require('js-conflux-sdk');

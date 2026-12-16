@@ -23,7 +23,7 @@ keywords:
 tags: [ Hardhat, Conflux Plugin ]
 ---
 
-[Hardhat](https://hardhat.org/) 是构建智能合约的卓越工具。 它为像以太坊这样的区块链（比如 Conflux）提供了开发环境、测试框架和资产管理流程。 [Hardhat Conflux 插件](https://github.com/conflux-chain/hardhat-conflux) 为 Hardhat 添加了对 Conflux Core Space 的支持。
+[Hardhat](https://hardhat.org/) 是构建智能合约的卓越工具。它为像以太坊这样的区块链（比如 Conflux）提供了开发环境、测试框架和资产管理流程。 [Hardhat Conflux 插件](https://github.com/conflux-chain/hardhat-conflux) 为 Hardhat 添加了对 Conflux Core Space 的支持。
 
 开发者可以使用 Hardhat 编译 Solidity 代码，并使用 Hardhat-Conflux 插件在 Core Space 上部署、交互和测试合约。
 
@@ -76,7 +76,7 @@ module.exports = {
 
 如果您的配置文件是 `hardhat.config.ts`，设置是类似的。
 
-确保您使用的私钥账户有足够的余额与 Core Space 互动。 如果没有的话，您可以使用[水龙头](https://faucet.confluxnetwork.org/)获取一些测试代币。
+确保您使用的私钥账户有足够的余额与 Core Space 互动。如果没有的话，您可以使用[水龙头](https://faucet.confluxnetwork.org/)获取一些测试代币。
 
 ## Hardhat-Conflux 插件提供的功能
 
@@ -210,7 +210,7 @@ npx hardhat verifyCfxContract Greeter cfxtest:acba7cvb1k6bhctzsfshybg5zgch39gnpu
 
 ### 我可以在 Conflux Core 上使用 Hardhat 网络测试合约吗？
 
-如果您的合约不使用任何 Conflux 特定功能（如内部合约、1820、create2），您可以使用 Hardhat 网络测试您的合约。 有关 Hardhat 网络和 Conflux Core 之间的 VM 差异，请参阅 [VM 差异](../core-space-basics/vm-difference.md)。
+如果您的合约不使用任何 Conflux 特定功能（如内部合约、1820、create2），您可以使用 Hardhat 网络测试您的合约。有关 Hardhat 网络和 Conflux Core 之间的 VM 差异，请参阅 [VM 差异](../core-space-basics/vm-difference.md)。
 
 ### 我可以在 Conflux Core 上使用 Hardhat 的分叉功能吗？
 
@@ -218,4 +218,4 @@ npx hardhat verifyCfxContract Greeter cfxtest:acba7cvb1k6bhctzsfshybg5zgch39gnpu
 
 ### 当我在 TypeScript 中使用助手方法时，出现类似 `Property 'getContractFactory' does not exist on 'hre.conflux'` 的错误
 
-目前，此插件没有提供 TypeScript 的类型定义。 您可以使用 `// @ts-ignore ` 来避免错误信息的提示；这并不会对代码执行产生影响。 我们计划未来提供 TypeScript 类型定义。
+目前，此插件没有提供 TypeScript 的类型定义。您可以使用 `// @ts-ignore ` 来避免错误信息的提示；这并不会对代码执行产生影响。我们计划未来提供 TypeScript 类型定义。

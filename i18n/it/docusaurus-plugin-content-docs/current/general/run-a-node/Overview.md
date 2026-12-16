@@ -2,25 +2,7 @@
 title: Overview
 sidebar_position: 0
 displayed_sidebar: generalSidebar
-keywords:
-  [
-    Conflux Network,
-    node operation,
-    decentralization,
-    PoW mining,
-    PoS staking,
-    RPC node,
-    Conflux-rust,
-    client software,
-    network security,
-    transaction validation,
-    block verification,
-    node types,
-    node setup,
-    node configuration,
-    snapshot tool,
-    troubleshooting
-  ]
+keywords: [ Conflux Network, node operation, decentralization, PoW mining, PoS staking, RPC node, Conflux-rust, client software, network security, transaction validation, block verification, node types, node setup, node configuration, snapshot tool, troubleshooting ]
 tags: [ node ]
 ---
 
