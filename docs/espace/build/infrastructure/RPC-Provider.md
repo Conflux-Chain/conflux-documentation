@@ -91,6 +91,12 @@ Network  | Chain ID                | RPC Endpoint URL | Explorer
 
 Check BlockPi's [documentation](https://docs.blockpi.io/) for more details on how to use their service.
 
+## [node101](https://node101.io/en/rpc/conflux)
+
+node101 runs dedicated Conflux nodes on paid plans. Each node serves eSpace JSON-RPC and Core Space JSON-RPC, both over HTTPS and WebSocket. There is no free tier or public endpoint: access is enabled on request, and the endpoint addresses then appear in the node101 dashboard.
+
+Check node101's [Conflux documentation](https://node101.io/en/rpc/docs/network/conflux) for the supported interfaces and request examples.
+
 ## FAQs
 
 ### Does Infura, Alchemy, Quick, etc. support Conflux eSpace network?
